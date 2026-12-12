@@ -389,7 +389,7 @@ async function renderLive(body) {
     const f = songFile.files[0]; songFile.value = ''; if (!f) return;
     try { const r = await api.uploadSong(f); toast('Piesa e încărcată.'); loadSongs(r.file); } catch (e) { toast('Piesa nu s-a încărcat: ' + e.message); }
   });
-  const STAGES = {queued: 'În așteptare', sync: 'Sincronizez după sunet', analyze: 'Notez claritatea și stabilitatea', choose: 'Aleg unghiurile', render: 'Randez clipul vertical', done: 'Gata'};
+  const STAGES = {queued: 'În așteptare', sync: 'Sincronizez după sunet', analyze: 'Notez claritatea și stabilitatea', vision: 'AI-ul se uită la cadre', choose: 'Aleg unghiurile', render: 'Randez clipul vertical', done: 'Gata'};
   startBtn.addEventListener('click', async () => {
     busy = true; refreshBtn();
     const bar = h('i'), label = h('span', {text: STAGES.queued}), pct = h('span', {text: '0%'});
@@ -433,23 +433,36 @@ function showRealResult(box, job) {
   const placed = r.clips.filter(c => c.status === 'ok');
   const covered = r.windows.filter(w => Object.keys(w.scores).length);
   const lo = Math.min(...r.windows.map(w => w.t0)), hi = Math.max(...r.windows.map(w => w.t1)), span = Math.max(hi - lo, 1e-3);
-  const detail = h('p', {class: 'small', 'aria-live': 'polite', text: 'Apasă pe un segment ca să vezi notele.'});
+  const detail = h('div', {'aria-live': 'polite'}, h('p', {class: 'small muted', text: 'Apasă pe un segment ca să vezi notele.'}));
+  const showWhy = (w, file) => {
+    const s = w.scores[file];
+    clear(detail, h('div', {class: 'why', style: {marginTop: '10px'}},
+      h('div', {class: 'when', text: `${num(w.t0)}–${num(w.t1)} s · ${shortName(file)}${w.chosen === file ? ' · ales de AI' : ''}`}),
+      s.motiv ? h('q', {text: s.motiv}) : null,
+      scoreRows([['Artist', s.artist, true], ['Public', s.public, true], ['Cadru', s.cadru, true],
+        ['Claritate', s.sharpness_n * 10], ['Stabilitate', s.stability_n * 10]]),
+      h('div', {class: 'alts', text: `Scor total ${num(s.score * 10)} / 10`})));
+  };
+  const firstChosen = r.windows.find(w => w.chosen && Object.keys(w.scores).length > 1) || r.windows.find(w => w.chosen);
   const tl = h('div', {class: 'real-tl'}, placed.map(c => h('div', {class: 'track'},
     h('span', {class: 'small', text: shortName(c.file), title: c.file}),
     h('div', {class: 'line'}, covered.filter(w => w.scores[c.file]).map(w => {
       const s = w.scores[c.file];
-      const label = `${num(w.t0)}–${num(w.t1)} s · ${shortName(c.file)}: claritate ${num(s.sharpness_n * 10)}, stabilitate ${num(s.stability_n * 10)}${w.chosen === c.file ? ' · ales' : ''}`;
+      const label = `${num(w.t0)}–${num(w.t1)} s · ${shortName(c.file)}${w.chosen === c.file ? ' · ales' : ''}`;
       return h('button', {type: 'button', class: w.chosen === c.file ? 'best' : '', title: label, 'aria-label': label,
-        style: {left: ((w.t0 - lo) / span * 100) + '%', width: ((w.t1 - w.t0) / span * 100) + '%'}, onclick: () => { detail.textContent = label; }});
+        style: {left: ((w.t0 - lo) / span * 100) + '%', width: ((w.t1 - w.t0) / span * 100) + '%'}, onclick: () => showWhy(w, c.file)});
     })))));
   const left = r.clips.filter(c => c.status !== 'ok');
   clear(box, h('div', {class: 'row', style: {alignItems: 'flex-start', gap: '16px', marginTop: '14px', flexWrap: 'wrap'}},
     h('video', {class: 'result-video', src: job.video_url, controls: true, playsinline: true}),
     h('div', {style: {flex: '1 1 300px'}},
-      h('div', {class: 'row'}, h('b', {text: `Montaj live · ${num(r.duration_s)} s`}), realTag('Rezultat real')),
+      h('div', {class: 'row'}, h('b', {text: `Montaj live · ${num(r.duration_s)} s`}), realTag('Rezultat real'), r.ai && r.ai.used ? tag('ai', 'Notat de AI') : null),
       h('p', {class: 'small muted', text: `${r.segments.length} segmente · ${r.grid === 'beats' ? 'tăieturi pe ritm' : 'tăieturi la 2 s'} · procesat în ${num(r.timings.total)} s`}),
       tl, detail,
-      h('p', {class: 'tiny muted', text: 'Aici notele sunt doar claritate și stabilitate (OpenCV). Notele de artist și public de la AI vision: în curând.'}),
+      r.ai && r.ai.used ? h('p', {class: 'tiny muted', text: `AI vision (Claude) a notat ${r.ai.windows} momente: artist, public, cadru. Claritate și stabilitate: OpenCV.`})
+        : h('p', {class: 'tiny muted', text: 'AI vision nu a rulat (fără cheie Anthropic sau un singur unghi pe moment): notele sunt doar claritate și stabilitate.'}),
+      r.warnings.filter(x => x.startsWith('AI vision')).map(x => h('p', {class: 'tiny err', text: x})),
       left.length ? h('p', {class: 'tiny muted', text: 'Lăsate deoparte: ' + left.map(c => `${shortName(c.file)} (${statusRo(c.status)})`).join(', ')}) : null,
       h('a', {class: 'btn btn-ghost btn-sm', href: job.video_url, download: true}, 'Descarcă'))));
+  if (firstChosen) showWhy(firstChosen, firstChosen.chosen);
 }

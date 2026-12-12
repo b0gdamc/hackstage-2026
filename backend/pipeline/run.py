@@ -7,7 +7,7 @@ This is the integration point for the web app (POST /process):
                           progress=lambda stage, frac: ...)
 
 `progress(stage, frac)` is called with stage in
-    "sync", "analyze", "choose", "render", "done"
+    "sync", "analyze", "vision", "choose", "render", "done"
 and frac in 0..1 (overall), so the page can show a live status.
 
 The returned dict (also written to out_dir/result.json) is:
@@ -17,7 +17,9 @@ The returned dict (also written to out_dir/result.json) is:
   "reference": "song" | "<anchor clip>",
   "grid": "beats" | "fixed",
   "clips":    [{file, status, start_s, duration_s, score, message, used_s}],
-  "windows":  [{t0, t1, chosen, scores: {file: {score, sharpness_n, stability_n, sharpness, shake}}}],
+  "windows":  [{t0, t1, chosen, scores: {file: {score, sharpness_n, stability_n, sharpness, shake,
+                                               artist?, public?, cadru?, motiv?, score_cv?}}}],
+  "ai":       {used, windows, calls, cached}   # AI vision notes (pipeline/vision.py)
   "segments": [{file, t0, t1, src_t0, src_t1}],
   "warnings": [...],
   "timings":  {sync, analyze, choose, render, total}   # seconds
@@ -33,7 +35,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 
-from . import edit, score
+from . import edit, score, vision
 from .audio import SR, MediaError, extract_audio
 from .render import render
 from .sync import sync_clips
@@ -115,6 +117,8 @@ def run_pipeline(clip_paths: list[str], song: str | None = None, out_dir: str = 
             w.candidates[f] = m
             raw.append(m)
     score.combine(raw)
+    progress("vision", 0.6)
+    ai = vision.score_windows(windows, by_name, starts, warnings)
     edit.choose_angles(windows, switch_penalty)
     segs = edit.segments(windows, starts)
     t = lap("choose", t)
@@ -142,6 +146,7 @@ def run_pipeline(clip_paths: list[str], song: str | None = None, out_dir: str = 
                     for w in windows],
         "segments": segs,
         "warnings": warnings,
+        "ai": ai,
         "timings": timings,
     }
     with open(os.path.join(out_dir, "result.json"), "w", encoding="utf-8") as fh:

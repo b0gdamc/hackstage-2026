@@ -8,8 +8,8 @@ const SETS = [
   {id: 'bp26-d5-don-toliver', label: 'Don Toliver · Main Stage · 12 iulie, 23:02'},
   {id: 'other', label: 'Alt concert (îl potrivim după sunet)'},
 ];
-const STEPS = ['Clip primit', 'Sincronizat după sunet cu restul sălii', 'Unghiuri notate (claritate, stabilitate)', 'Montaj vertical gata'];
-const STAGE_INDEX = {queued: 1, sync: 1, analyze: 2, choose: 2, render: 3, done: 4};
+const STEPS = ['Clip primit', 'Sincronizat după sunet cu restul sălii', 'Unghiuri notate (AI + claritate, stabilitate)', 'Montaj vertical gata'];
+const STAGE_INDEX = {queued: 1, sync: 1, analyze: 2, vision: 2, choose: 2, render: 3, done: 4};
 
 let root, tab = 'home', timers = [];
 const picked = [];          // {file, url, state: 'ready'|'uploading'|'done'|'fail', progress, error, server}

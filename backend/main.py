@@ -203,6 +203,7 @@ def _public_result(result: dict, names: dict) -> dict:
                     for w in result["windows"]],
         "segments": [{**s, "file": n(s["file"])} for s in result["segments"]],
         "warnings": [_strip_paths(w, names) for w in result["warnings"]],
+        "ai": result.get("ai", {"used": False}),
         "timings": result["timings"],
     }
 

@@ -115,3 +115,22 @@ curl -F "file=@samples/synth/quality/song_official.wav" localhost:8000/songs
 
 Then open http://localhost:8000, go to "Încarcă clipuri", tick the clips, pick the song, press "Fă montajul".
 Expected: about 3 s, the "Montajul" screen opens, cam1 is used for 16 s, cam2 (blurred) is never used.
+
+## AI vision (Claude)
+
+`pipeline/vision.py` trimite, pentru fiecare moment filmat de cel puțin 2 telefoane, câte un cadru din fiecare unghi la Claude (`claude-opus-5-5`). Primește note 0–10 pentru artist, public și cadru, plus un motiv. Notele intră 60% în scorul final, restul e claritate și stabilitate.
+
+- Pornit automat când există `ANTHROPIC_API_KEY` (în mediu sau în `.env` din rădăcina repo-ului, după `.env.example`). După `ant auth login`: `CROWDCUT_VISION=on`.
+- `CROWDCUT_VISION=off` îl oprește. Testele îl opresc mereu (`tests/conftest.py`) și folosesc un client fals.
+- Cache: `renders/.vision_cache/` (alt folder: `CROWDCUT_VISION_CACHE`). Același clip refăcut nu mai costă nimic.
+- Dacă API-ul nu răspunde, momentul respectiv se alege doar după claritate și stabilitate, iar rezultatul are un avertisment.
+- Rezultatul jobului are `ai: {used, windows, calls, cached}`; ferestrele au `artist`, `public`, `cadru`, `motiv`, `score_cv`.
+
+## Set de rezervă (fără Wi-Fi)
+
+```
+python -m tools.demo_set ../samples/synth/quality          # sau folderul cu filmările voastre + piesa
+```
+
+Copiază clipurile în `uploads/` și piesa în `songs/` (prefix `demo_`), apoi randează o dată montajul în `renders/demo_backup/crowdcut.mp4`. În tab-ul Live apar imediat, gata de „Fă montajul”. `--no-render` doar copiază.
+
