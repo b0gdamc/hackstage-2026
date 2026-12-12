@@ -50,12 +50,20 @@ function showNotifications() {
 // ---------------------------------------------------------------- S1 home
 async function viewHome(page) {
   const mine = api.myUploads();
-  page.append(topBar(),
-    h('h1', {text: 'Filmează. Încarcă. Primește concertul din toate unghiurile.'}),
+  page.append(
+    h('div', {class: 'ticker', 'aria-hidden': 'true'}, h('span', {text: ' CROWDCUT ▼ FILMEAZĂ DIN PUBLIC ▼ PRIMEȘTI MONTAJUL DIN TOATE UNGHIURILE ▼ CREDIT PENTRU FIECARE CADRU FOLOSIT ▼'.repeat(2)})),
+    h('section', {class: 'hero'},
+      h('div', {class: 'when'}, h('span', {text: '8 – 12 iulie 2026'}), h('span', {text: 'CrowdCut · nou în aplicație'})),
+      h('div', {class: 'where', text: 'Costinești, Black Sea Coast'}),
+      h('h1', {text: 'Filmează. Încarcă. Primește montajul.'}),
+      h('p', {class: 'lead', text: 'Clipul tău se sincronizează după sunet cu ale celorlalți. AI-ul alege cel mai bun unghi la fiecare moment.'}),
+      h('button', {class: 'big-cta', type: 'button', onclick: () => goTab('upload')}, 'Încarcă un clip'),
+      h('div', {class: 'hero-actions'},
+        h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => goTab('mine')}, 'Clipurile mele'),
+        h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => goTab('result')}, 'Montajul meu'))),
+    topBar(),
     h('div', {class: 'live-banner'}, h('span', {class: 'dot'}),
       h('span', {}, h('b', {text: 'Don Toliver cântă acum pe Main Stage. '}), 'Încarcă ce filmezi.'), h('span', {class: 'spacer'}), demoTag('Demo')),
-    h('button', {class: 'big-cta', type: 'button', onclick: () => goTab('upload')}, 'Încarcă un clip',
-      h('small', {text: 'Îl potrivim după sunet cu clipurile celorlalți și primești montajul.'})),
     h('section', {class: 'glass card'},
       h('div', {class: 'row'}, h('b', {text: 'Clipurile tale'}), h('span', {class: 'spacer'}), mine.length ? realTag('De pe acest telefon') : null),
       mine.length ? h('div', {class: 'list'}, mine.slice(0, 3).map(mineRow)) :
