@@ -40,7 +40,7 @@ from .sync import sync_clips
 
 
 class PipelineError(RuntimeError):
-    """Nothing usable to render; message is safe to show to the user."""
+    """Nothing usable to render; the message (Romanian) is shown to the user as is."""
 
 
 def _noop(stage: str, frac: float) -> None:
@@ -64,7 +64,7 @@ def run_pipeline(clip_paths: list[str], song: str | None = None, out_dir: str = 
         return now
 
     if len(set(clip_paths)) != len(clip_paths):
-        raise PipelineError("the same clip was given twice")
+        raise PipelineError("Același clip a fost ales de două ori.")
     by_name = {p: p for p in clip_paths}   # sync keys clips by the path it was given
 
     # 1. sync
@@ -73,7 +73,11 @@ def run_pipeline(clip_paths: list[str], song: str | None = None, out_dir: str = 
     warnings = list(sync.warnings)
     placed = sync.placed
     if not placed:
-        raise PipelineError("no clip could be placed on the song; check the clips have the song audible")
+        if all(c.status == "error" for c in sync.clips):
+            raise PipelineError("Niciun fișier nu a putut fi citit ca video.")
+        if song:
+            raise PipelineError("Niciun clip nu se potrivește cu piesa. Verifică dacă în filmări se aude piesa.")
+        raise PipelineError("Niciun clip nu a putut fi aliniat. Verifică dacă clipurile au sunet și sunt din aceeași piesă.")
     t = lap("sync", t_start)
 
     # 2. analyze video of placed clips (ffmpeg decodes run in parallel)
@@ -85,10 +89,10 @@ def run_pipeline(clip_paths: list[str], song: str | None = None, out_dir: str = 
             try:
                 frames[f] = fut.result()
             except MediaError as e:
-                warnings.append(f"{f}: video unreadable, skipped ({e})")
+                warnings.append(f"{f}: imaginea nu poate fi citită, clipul a fost sărit.")
     usable = [c for c in placed if c.file in frames]
     if not usable:
-        raise PipelineError("no placed clip has readable video")
+        raise PipelineError("Clipurile aliniate nu au o imagine care să poată fi citită.")
     t = lap("analyze", t)
 
     # 3. windows + scores + choice
@@ -101,7 +105,7 @@ def run_pipeline(clip_paths: list[str], song: str | None = None, out_dir: str = 
         grid = edit.beat_grid(extract_audio(song, SR), SR, lo, hi)
         grid_kind = "beats" if grid else "fixed"
     if hi - lo < 0.5:
-        raise PipelineError("the clips overlap the song for less than half a second")
+        raise PipelineError("Clipurile se suprapun cu piesa mai puțin de o jumătate de secundă.")
     windows = edit.make_windows(usable, lo, hi, grid)
     starts = {c.file: c.start_s for c in usable}
     raw = []

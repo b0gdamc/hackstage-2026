@@ -196,7 +196,7 @@ def _sync_chained(clips, feats, min_score: float) -> SyncResult:
     timeline = max(c.start_s + c.duration_s for c in placed)
     warnings = []
     if len(placed) < len(idx):
-        warnings.append("some clips could not be placed; pass the official song to place every clip")
+        warnings.append("Unele clipuri nu au putut fi aliniate între ele. Cu fișierul piesei, fiecare clip e potrivit separat.")
     return SyncResult(clips, os.path.basename(clips[anchor].file), round(timeline, 4), warnings)
 
 
