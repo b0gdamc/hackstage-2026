@@ -1,30 +1,17 @@
-// Machetă Beach, Please! × CrowdCut. Doar tab-ul CrowdCut e funcțional; restul e decor.
-// Datele vin din regizor/data (servit la /regizor): raport.json, credits.json, plan.json, data/styles/*.json.
+// Machetă Beach, Please! × CrowdCut. Doar CrowdCut e funcțional; restul site-ului e decor.
+// Rute: #acasa · #crowdcut · #crowdcut/<moment> · #crowdcut/urca · #crowdcut/organizator[/ziua-N | /artist/<slug>]
+import { $, el, say, MOMENTS, base, load } from './core.js';
+import { initDetail, showDetail, pauseDetail } from './detail.js';
+import { mountUpload } from './upload.js';
+import { mountOrg } from './org.js';
 
-const $ = (s, r = document) => r.querySelector(s);
-const el = (tag, cls, text) => {
-  const e = document.createElement(tag);
-  if (cls) e.className = cls;
-  if (text != null) e.textContent = text;
-  return e;
-};
-
-// ---------------------------------------------------------------- toast, decor inert
-const toast = $('#toast');
-let toastT;
-function say(msg) {
-  toast.textContent = msg;
-  toast.classList.add('on');
-  clearTimeout(toastT);
-  toastT = setTimeout(() => toast.classList.remove('on'), 2600);
-}
+// ---------------------------------------------------------------- decor inert, meniu, countdown
 document.addEventListener('click', e => {
   const a = e.target.closest('[data-inert]');
   if (!a) return;
   e.preventDefault();
   say('Machetă de concept: aici funcționează doar CrowdCut.');
 });
-
 const burger = $('.burger');
 const mm = $('.mobile-menu');
 burger.addEventListener('click', () => {
@@ -33,7 +20,6 @@ burger.addEventListener('click', () => {
   burger.setAttribute('aria-expanded', String(open));
 });
 
-// countdown decorativ (ca pe site), către o dată fixă
 const target = new Date('2026-12-14T00:00:00');
 function tick() {
   let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
@@ -46,7 +32,6 @@ function tick() {
 tick();
 setInterval(tick, 1000);
 
-// line-up (decor, dar tab-urile pe ani merg) și banda cu artiști
 const LINEUP = {
   2027: 'Lil Uzi Vert, Yeat, Swae Lee, Trippie Redd, Ken Carson',
   2026: 'Playboi Carti, Future, Don Toliver, Tyla, Yeat, Quavo, Ski Mask the Slump God, Nemzzz, Sheck Wes',
@@ -72,44 +57,13 @@ const stars = ['TRAVIS SCOTT', 'PLAYBOI CARTI', 'FUTURE', 'A$AP ROCKY', '21 SAVA
   'DON TOLIVER', 'TYLA', 'YEAT', 'QUAVO', 'WIZ KHALIFA', 'ANITTA', 'CENTRAL CEE', 'DABABY'];
 [...stars, ...stars].forEach(n => $('#mq').append(el('span', null, n)));
 
-// videourile mici pornesc doar cât sunt pe ecran
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) e.target.play().catch(() => {});
   else e.target.pause();
 }), { threshold: 0.35 });
 io.observe($('.cc-band-vid'));
 
-// ---------------------------------------------------------------- CrowdCut: date
-const MOMENTS = [
-  { id: 'apt', artist: 'Bruno Mars × ROSÉ', song: 'APT.', place: 'SoFi Stadium, Los Angeles', date: '13.07.2025',
-    style: 'bruno-mars', director: true },
-  { id: 'ye_intro', artist: 'Ye', song: 'Homecoming', place: 'Soldier Field, Chicago', date: 'intrarea în scenă',
-    style: 'ye', director: true },
-  { id: 'ye_clique', artist: 'Ye', song: 'Clique', place: 'Soldier Field, Chicago', date: 'același show',
-    style: 'ye', director: false },
-];
-const base = id => `/regizor/events/${id}`;
-const getJSON = url => fetch(url).then(r => (r.ok ? r.json() : null)).catch(() => null);
-const cache = {};
-async function load(m) {
-  if (cache[m.id]) return cache[m.id];
-  const [rep, credits, plan, style] = await Promise.all([
-    getJSON(`${base(m.id)}/out/raport.json`),
-    getJSON(`${base(m.id)}/credits.json`),
-    m.director ? getJSON(`${base(m.id)}/out/director/plan.json`) : null,
-    getJSON(`/regizor/styles/${m.style}.json`),
-  ]);
-  return (cache[m.id] = { rep, credits: credits || {}, plan, style: style && style.style });
-}
-
-const PAL = ['#1fe83f', '#ff3d8b', '#ffd23f', '#3fd2ff', '#b18cff', '#ff8f3f', '#7dffb0', '#ff6b6b', '#f5f5f5'];
-const colorOf = (() => {
-  const map = {};
-  return clip => (map[clip] ??= PAL[Object.keys(map).length % PAL.length]);
-})();
-const handle = (d, clip) => (d.credits[clip] ? '@' + d.credits[clip] : `telefonul ${clip}`);
-
-// ---------------------------------------------------------------- CrowdCut: listă de momente
+// ---------------------------------------------------------------- CrowdCut: lista de momente
 async function renderMoments() {
   const box = $('#moments');
   if (box.childElementCount) return;
@@ -144,205 +98,44 @@ async function renderMoments() {
   });
 }
 
-// ---------------------------------------------------------------- CrowdCut: detaliul unui moment
-let cur = null; // {m, d, t_lo, dur}
-const video = $('#dVideo');
-
-async function showDetail(id) {
-  const m = MOMENTS.find(x => x.id === id);
-  if (!m) return;
-  const d = await load(m);
-  if (!d.rep) { say('Nu găsesc datele momentului.'); return; }
-  document.querySelectorAll('.moment').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === id)));
-  const [t_lo, t_hi] = d.rep.interval;
-  cur = { m, d, t_lo, dur: t_hi - t_lo };
-  $('#detail').hidden = false;
-  $('#dKicker').textContent = `${m.artist} · ${m.place}`;
-  $('#dTitle').textContent = m.song;
-
-  const tabs = $('#dTabs');
-  tabs.textContent = '';
-  const srcs = [['montaj', 'Montaj multi-unghi', `${base(id)}/out/montaj.mp4`]];
-  if (m.director) {
-    srcs.push(['postare', 'Postare @beachplease', `${base(id)}/out/director/postare.mp4`]);
-    srcs.push(['artist', 'Pentru artist', `${base(id)}/out/director/artist.mp4`]);
-  }
-  const pick = (key, src) => {
-    const t = video.currentTime || 0;
-    video.src = src;
-    video.currentTime = t;
-    video.play().catch(() => {});
-    tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.k === key)));
-  };
-  srcs.forEach(([k, label, src]) => {
-    const b = el('button', null, label);
-    b.type = 'button'; b.dataset.k = k; b.setAttribute('role', 'tab');
-    b.addEventListener('click', () => pick(k, src));
-    tabs.append(b);
-  });
-  video.src = srcs[srcs.length > 1 ? 1 : 0][2];
-  tabs.querySelectorAll('button')[srcs.length > 1 ? 1 : 0].setAttribute('aria-selected', 'true');
-  tabs.querySelectorAll('button').forEach(b => b.hasAttribute('aria-selected') || b.setAttribute('aria-selected', 'false'));
-
-  // linia de timp cu unghiurile alese
-  const tl = $('#dTimeline');
-  tl.textContent = '';
-  d.rep.cadre.forEach(c => {
-    const s = el('div', 's', handle(d, c.clip).replace('telefonul ', ''));
-    s.style.flex = String(c.t1 - c.t0);
-    s.style.background = colorOf(c.clip);
-    s.title = `${handle(d, c.clip)} · ${(c.t1 - c.t0).toFixed(1)} s`;
-    tl.append(s);
-  });
-  const ph = el('div', 'ph');
-  tl.append(ph);
-  tl.onclick = e => {
-    const r = tl.getBoundingClientRect();
-    video.currentTime = ((e.clientX - r.left) / r.width) * cur.dur;
-  };
-  $('#dLegend').textContent = `${d.rep.cadre.length} tăieturi din ${new Set(d.rep.cadre.map(c => c.clip)).size} telefoane · `
-    + `${Math.round(d.rep.tempo_bpm)} BPM · apasă pe bară ca să sari la un unghi`;
-
-  renderStyle(d.style);
-  renderPlan(m, d.plan);
-  renderCredits(d);
-  updateWhy(0);
-  $('#detail').scrollIntoView({ behavior: 'smooth', block: 'start' });
-}
-
-function updateWhy(t) {
-  if (!cur) return;
-  const { d, t_lo, dur } = cur;
-  const T = t_lo + t;
-  $('#dTimeline .ph').style.left = `${Math.min(100, (t / dur) * 100)}%`;
-  const c = d.rep.cadre.find(x => T >= x.t0 && T < x.t1) || d.rep.cadre[d.rep.cadre.length - 1];
-  const w = d.rep.ferestre.find(x => T >= x.t0 && T < x.t1) || d.rep.ferestre[d.rep.ferestre.length - 1];
-  if (updateWhy.last === `${c.clip}|${w.i}`) return;
-  updateWhy.last = `${c.clip}|${w.i}`;
-  $('#whyClip').textContent = handle(d, c.clip);
-  $('#whyClip').style.color = colorOf(c.clip);
-  const note = (w.note || {})[w.ales || c.clip] || (w.note || {})[c.clip];
-  $('#whyText').textContent = (note && note.motiv) || c.de_ce.split(';')[0];
-  const bars = $('#whyBars');
-  bars.textContent = '';
-  if (note) {
-    [['Artist', note.artist, true], ['Public', note.public, true], ['Cadru', note.cadru, true],
-     ['Claritate', note.claritate, false], ['Stabilitate', note.stabilitate, false]].forEach(([k, v, ai]) => {
-      if (v == null) return;
-      const row = el('div', ai ? 'bar ai' : 'bar');
-      const i = el('i');
-      const fill = el('b');
-      fill.style.width = `${Math.max(0, Math.min(10, v)) * 10}%`;
-      i.append(fill);
-      row.append(el('span', null, k), i, el('span', null, (+v).toFixed(v % 1 ? 1 : 0)));
-      bars.append(row);
-    });
-  }
-  const others = Object.entries(w.note || {}).filter(([k]) => k !== c.clip)
-    .sort((a, b) => b[1].total - a[1].total).slice(0, 2);
-  let alt = '';
-  if (note && others.length) {
-    const [bk, bv] = others[0];
-    alt = bv.total > note.total + 0.05
-      ? `Notă ${note.total.toFixed(1)}. Aici ${handle(d, bk)} avea ${bv.total.toFixed(1)}, dar AI-ul a rămas pe unghiul ăsta `
-        + `ca să nu taie la fiecare beat: un cadru ține minimum câteva bătăi.`
-      : `Notă ${note.total.toFixed(1)}, cea mai bună din momentul ăsta. Urmau `
-        + others.map(([k, v]) => `${handle(d, k)} (${v.total.toFixed(1)})`).join(' și ') + '.';
-    alt += ' Roz = notat de AI, verde = măsurat din imagine.';
-  }
-  $('#whyAlt').textContent = alt;
-}
-video.addEventListener('timeupdate', () => updateWhy(video.currentTime));
-
-function renderStyle(st) {
-  const card = $('#styleCard');
-  card.hidden = !st;
-  if (!st) return;
-  $('#styleTitle').textContent = st.estetic;
-  const sw = $('#styleSw');
-  sw.textContent = '';
-  (st.paleta || []).forEach(c => { const i = el('i'); i.style.background = c; i.title = c; sw.append(i); });
-  const kv = $('#styleKv');
-  kv.textContent = '';
-  const ty = st.tipografie || {};
-  [['Fonturi', [ty.font_titlu, ty.font_text].filter(Boolean).join(' + ')],
-   ['Tranziții', (st.tranzitii || []).join(', ').replace('taietura', 'tăietură seacă').replace('fade_negru', 'fade la negru')],
-   ['Ritm', st.ritm]].forEach(([k, v]) => { if (v) kv.append(el('dt', null, k), el('dd', null, v)); });
-}
-
-function renderPlan(m, plan) {
-  $('#postGrid').hidden = !plan;
-  if (!plan) return;
-  $('#postDesc').textContent = plan.descriere_postare;
-  $('#postTags').textContent = (plan.hashtaguri || []).join(' ');
-  $('#artistMsg').textContent = plan.mesaj_artist;
-  $('#explain').textContent = plan.explicatie;
-}
-
-function renderCredits(d) {
-  const box = $('#creditList');
-  box.textContent = '';
-  const secs = {};
-  d.rep.cadre.forEach(c => { secs[c.clip] = (secs[c.clip] || 0) + (c.t1 - c.t0); });
-  Object.entries(secs).sort((a, b) => b[1] - a[1]).forEach(([clip, s]) => {
-    const sp = el('span', null, handle(d, clip));
-    sp.style.boxShadow = `inset 3px 0 0 ${colorOf(clip)}`;
-    sp.append(el('small', null, `${s.toFixed(1)} s pe ecran`));
-    box.append(sp);
-  });
-}
-
-// ---------------------------------------------------------------- simulările de postare / trimitere
-const modal = $('#modal');
-function openModal(kind) {
-  if (!cur || !cur.d.plan) return;
-  const post = kind === 'post';
-  $('#mTitle').textContent = post ? 'Postează pe @beachplease' : `Trimite echipei ${cur.m.artist}`;
-  $('#mText').textContent = post
-    ? `${cur.d.plan.descriere_postare}\n\n${(cur.d.plan.hashtaguri || []).join(' ')}`
-    : cur.d.plan.mesaj_artist;
-  $('#mText').style.whiteSpace = 'pre-line';
-  $('#mVideo').src = `${base(cur.m.id)}/out/director/${post ? 'postare' : 'artist'}.mp4`;
-  $('#mOk').textContent = post ? 'POSTEAZĂ' : 'TRIMITE';
-  $('#mOk').onclick = () => {
-    modal.hidden = true;
-    $('#mVideo').pause();
-    say(post ? 'Simulare: postarea ar pleca acum pe @beachplease. Fanii din credite primesc notificare.'
-             : 'Simulare: pachetul (clip curat + mesaj) ar pleca acum la echipa artistului.');
-  };
-  modal.hidden = false;
-}
-$('#explain').addEventListener('click', e => e.currentTarget.classList.toggle('open'));
-$('#btnPost').addEventListener('click', () => openModal('post'));
-$('#btnSend').addEventListener('click', () => openModal('send'));
-$('#mCancel').addEventListener('click', () => { modal.hidden = true; $('#mVideo').pause(); });
-modal.addEventListener('click', e => { if (e.target === modal) { modal.hidden = true; $('#mVideo').pause(); } });
-
 // ---------------------------------------------------------------- rutare
-function route() {
-  const h = location.hash.replace(/^#/, '');
-  const cc = h.startsWith('crowdcut');
-  $('#view-acasa').hidden = cc;
-  $('#view-crowdcut').hidden = !cc;
-  document.querySelectorAll('[data-nav="crowdcut"]').forEach(a => {
-    if (a.classList.contains('cc-link')) a.toggleAttribute('aria-current', cc);
-    if (cc) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-  });
+const VIEWS = ['acasa', 'crowdcut', 'urca', 'org'];
+function show(view) {
+  VIEWS.forEach(v => { $(`#view-${v}`).hidden = v !== view; });
+  const cc = view !== 'acasa';
+  document.querySelectorAll('.cc-link').forEach(a => (cc ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   mm.hidden = true;
   burger.setAttribute('aria-expanded', 'false');
   const hv = $('.hero-vid');
-  if (cc) {
-    hv.pause();
-    renderMoments().then(() => {
-      const id = h.split('/')[1];
-      if (id) showDetail(id);
-      else { $('#detail').hidden = true; video.pause(); window.scrollTo(0, 0); }
-    });
+  if (view === 'acasa') hv.play().catch(() => {}); else hv.pause();
+}
+
+function route() {
+  const parts = location.hash.replace(/^#/, '').split('/');
+  if (parts[0] !== 'crowdcut') {
+    show('acasa');
+    pauseDetail();
+    window.scrollTo(0, 0);
+    return;
+  }
+  const sub = parts[1];
+  if (sub === 'urca') {
+    show('urca');
+    pauseDetail();
+    mountUpload();
+    window.scrollTo(0, 0);
+  } else if (sub === 'organizator') {
+    show('org');
+    mountOrg(parts.slice(2));
   } else {
-    video.pause();
-    hv.play().catch(() => {});
-    if (h === 'acasa' || !h) window.scrollTo(0, 0);
+    show('crowdcut');
+    renderMoments().then(() => {
+      document.querySelectorAll('.moment').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === sub)));
+      if (sub && MOMENTS.some(m => m.id === sub)) showDetail(sub, $('#ccSlot'));
+      else { $('#detail').hidden = true; pauseDetail(); window.scrollTo(0, 0); }
+    });
   }
 }
+initDetail();
 window.addEventListener('hashchange', route);
 route();

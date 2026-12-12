@@ -63,7 +63,7 @@
         <p class="kicker">NOU · CROWDCUT</p>
         <h2>CONCERTUL, FILMAT DE TINE.<br><em>MONTAT DE AI.</em></h2>
         <p class="muted">Urcă ce ai filmat la show. Îl sincronizăm după sunet cu telefoanele din jurul tău, AI-ul alege cel mai bun unghi la fiecare moment, iar clipul tău poate ajunge pe @beachplease, cu numele tău pe el.</p>
-        <a href="#crowdcut" class="btn-green" data-nav="crowdcut">DESCOPERĂ CROWDCUT</a>
+        <div class="row-btns"><a href="#crowdcut/urca" class="btn-green">URCĂ CLIPUL TĂU</a><a href="#crowdcut" class="btn-ghost">DESCOPERĂ CROWDCUT</a></div>
       </div>
       <video class="cc-band-vid" src="/regizor/events/apt/out/director/postare.mp4#t=1.6" muted loop playsinline preload="metadata"></video>
     </div>
@@ -115,8 +115,8 @@
     <h1 class="cc-h">CROWD<em>CUT</em></h1>
     <p class="cc-sub">Concertul, filmat din toate telefoanele publicului, montat automat de AI.</p>
     <div class="row-btns">
-      <a class="btn-green" href="/?rol=spectator">URCĂ CLIPUL TĂU</a>
-      <a class="btn-ghost" href="/?rol=organizator">CONSOLA ORGANIZATORULUI</a>
+      <a class="btn-green" href="#crowdcut/urca">URCĂ CLIPUL TĂU</a>
+      <a class="btn-ghost" href="#crowdcut/organizator">CONSOLA ORGANIZATORULUI</a>
     </div>
     <div class="cc-stats" id="ccStats"></div>
   </section>
@@ -133,6 +133,7 @@
     <div class="moments" id="moments"></div>
   </section>
 
+  <div id="ccSlot">
   <section class="sec detail" id="detail" hidden>
     <div class="detail-head">
       <div><p class="kicker" id="dKicker"></p><h2 id="dTitle"></h2></div>
@@ -182,6 +183,71 @@
       <div class="credit-list" id="creditList"></div>
     </div>
   </section>
+  </div>
+</main>
+
+<!-- ======================================================= CROWDCUT · URCĂ (fan) -->
+<main id="view-urca" class="view" hidden>
+  <section class="up-hero">
+    <p class="kicker">CROWDCUT · PENTRU FANI</p>
+    <h1 class="up-h">FILMAREA TA POATE AJUNGE PE <em>@BEACHPLEASE</em></h1>
+    <p class="cc-sub">Urcă ce ai filmat din public. Dacă unghiul tău e printre cele mai bune, intră în recap-ul oficial, iar festivalul și artistul te dau tag.</p>
+  </section>
+  <section class="sec up-grid">
+    <div class="up-main">
+      <label class="drop" id="drop" for="file">
+        <input type="file" id="file" accept="video/*" multiple hidden>
+        <span class="plus" aria-hidden="true">+</span>
+        <b>TRAGE CLIPURILE AICI</b>
+        <span class="muted">sau apasă pe + · MP4 sau MOV, direct de pe telefon</span>
+      </label>
+      <ul class="files" id="files"></ul>
+      <div class="up-fields">
+        <label class="field"><span>La ce show ai filmat?</span><select id="show"></select></label>
+        <label class="field"><span>Instagram sau TikTok <em class="muted">(ca să-ți dăm tag)</em></span><input id="handle" placeholder="@numele.tau" autocomplete="off" spellcheck="false"></label>
+      </div>
+      <label class="consent"><input type="checkbox" id="consent"><span>Sunt de acord ca Beach, Please! și artistul să folosească filmarea mea în montaje și postări, cu credit pentru mine.</span></label>
+      <div class="row-btns"><button class="btn-green" id="send" type="button" disabled>URCĂ ÎN CROWDCUT</button></div>
+      <p class="muted small" id="upNote"></p>
+      <div class="card done" id="upDone" hidden>
+        <p class="kicker">GATA</p>
+        <h3 id="doneTitle"></h3>
+        <p id="doneText"></p>
+        <a class="btn-ghost" href="#crowdcut">VEZI CE A MONTAT AI-UL</a>
+      </div>
+    </div>
+    <aside class="perks">
+      <div class="live-count"><b id="liveN">0</b><span>fani au urcat deja de la show-ul ăsta</span></div>
+      <div class="perk"><b>@</b><div><h3>Tag de la @beachplease</h3><p class="muted">Fiecare unghi folosit apare în credite, pe ecran și în descrierea postării.</p></div></div>
+      <div class="perk"><b>★</b><div><h3>Ajungi la artist</h3><p class="muted">Montajul curat pleacă la echipa artistului, cu numele tău pe el. Unii îl repostează.</p></div></div>
+      <div class="perk"><b>+</b><div><h3>Puncte în aplicație</h3><p class="muted">Pentru fiecare cadru folosit: upgrade-uri, merch și Fast Lane la ediția următoare.</p></div></div>
+      <div class="perk"><b>✓</b><div><h3>Doar ce alegi tu</h3><p class="muted">Urci voluntar. AI-ul păstrează doar cadrele clare, restul nu apare nicăieri.</p></div></div>
+    </aside>
+  </section>
+</main>
+
+<!-- ======================================================= CROWDCUT · CONSOLA ORGANIZATORULUI -->
+<main id="view-org" class="view" hidden>
+  <section class="org-head">
+    <p class="kicker">CONSOLA ORGANIZATORULUI · CROWDCUT</p>
+    <h1 class="org-h">BEACH, PLEASE! <em>2027</em></h1>
+    <div class="kpis" id="kpis"></div>
+  </section>
+  <section class="sec org-chart">
+    <div class="sec-head"><h2>CLIPURI URCATE DE PUBLIC</h2><span class="muted small">pe ore, 14:00–04:00 · date demo, în afară de montajele reale din Ziua 3</span></div>
+    <div class="chart" id="chart"></div>
+    <div class="days" id="days"></div>
+  </section>
+  <section class="sec" id="dayPanel" hidden>
+    <div class="sec-head"><h2 id="dayTitle"></h2><span class="muted small" id="daySub"></span></div>
+    <div class="artists" id="artists"></div>
+  </section>
+  <section class="sec" id="artistPanel" hidden>
+    <div class="sec-head"><div><p class="kicker" id="aKicker"></p><h2 id="aTitle"></h2></div>
+      <div class="a-actions"><button class="btn-green" type="button" id="aPost">POSTEAZĂ PE @BEACHPLEASE</button><button class="btn-ghost" type="button" id="aSend">TRIMITE ARTISTULUI</button></div></div>
+    <div class="seg a-moments" id="aMoments"></div>
+    <div id="detailSlot"></div>
+  </section>
 </main>
 
 <footer class="foot">
@@ -194,7 +260,7 @@
     <h3 id="mTitle"></h3>
     <div class="modal-body">
       <video id="mVideo" muted loop playsinline autoplay></video>
-      <div><p id="mText"></p><p class="muted small">Simulare pentru demo: nimic nu pleacă din pagină.</p></div>
+      <div id="mBody"></div>
     </div>
     <div class="row-btns"><button class="btn-green" type="button" id="mOk"></button><button class="btn-ghost" type="button" id="mCancel">ANULEAZĂ</button></div>
   </div>

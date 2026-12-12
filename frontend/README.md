@@ -34,4 +34,6 @@ Acasă → Încarcă (camera or gallery, concert picker, **mandatory consent che
 - Acasă: hero cu montajul nostru APT în tentă verde, plus o bandă „NOU · CrowdCut”.
 - `#crowdcut`: ce e CrowdCut, cum funcționează, momentele montate (Bruno Mars APT., Ye Homecoming, Ye Clique) din `regizor/data` (servit de backend la `/regizor`).
 - `#crowdcut/<moment>`: player cu Montaj multi-unghi / Postare @beachplease / Pentru artist, linia de timp cu telefonul ales și „de ce unghiul ăsta” sincronizat cu video, stilul artistului, descrierea postării, mesajul pentru artist, creditele fanilor. „Postează” și „Trimite artistului” sunt simulări.
-- „Urcă clipul tău” și „Consola organizatorului” duc în aplicația reală (`/?rol=spectator`, `/?rol=organizator`).
+- `#crowdcut/urca` (fan): zonă mare cu „+” / drag & drop, alegerea show-ului, handle pentru tag, acord obligatoriu, apoi **upload real** (`POST /upload`, cu progres). Lângă: ce câștigă fanul (tag de la @beachplease, ajunge la artist, puncte).
+- `#crowdcut/organizator`: clipuri urcate pe ore pe toată lățimea (5 zile), cutii pe zile cu creșterea față de ziua anterioară, artiștii zilei, apoi pagina artistului cu „Postează pe @beachplease” și „Trimite artistului” (popup cu emailul echipei, mesajul AI editabil și atașamentele). Cifrele sunt **date demo**; în Ziua 3, Ye și Bruno Mars × ROSÉ au montajele reale din `regizor/`.
+- Module: `bp/core.js` (date comune), `bp/detail.js` (player, „de ce”, popup-uri), `bp/upload.js`, `bp/org.js`, `bp/bp.js` (decor și rutare).
