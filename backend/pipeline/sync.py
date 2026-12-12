@@ -119,7 +119,8 @@ def match(ref: np.ndarray, x: np.ndarray, sr: int = SR,
         denom = a - 2 * b + c
         if denom != 0:
             frac = float(np.clip(0.5 * (a - c) / denom, -0.5, 0.5))
-    return float((lags[i] + frac) * HOP / sr), float(max(corr[i], 0.0))
+    # per-band z-scores come from whole clips, so a perfect match can read slightly above 1
+    return float((lags[i] + frac) * HOP / sr), float(np.clip(corr[i], 0.0, 1.0))
 
 
 def _load(path: str) -> tuple[SyncedClip, np.ndarray | None]:

@@ -16,3 +16,8 @@ ffmpeg is found via `FFMPEG` env var, PATH, or the winget install folder.
 - With `--song` (official track): every clip is placed in song time, even clips from different moments that do not overlap each other. Use this in the demo.
 - Without it: clips are chained through each other; strict, so a clip that cannot be placed safely is marked `unmatched` instead of being placed wrong.
 - Each clip gets a status: `ok`, `unmatched`, `silent`, `no_audio`, `error`.
+
+## Semi-real test (`tools/semi_real_test.py`)
+Cuts a real concert recording into "phone" clips at known times (EQ, room echo, noise, 64k AAC) and reports the sync error per clip.
+Tested with "Layal Abboud - Maimes Festival, Lebanon - August 8, 2017 (1).ogv" (Wikimedia Commons, CC BY-SA 4.0; not committed).
+Result on 12 Dec: song mode worst error 4.6 ms on all 7 clips; chain mode places only clips with 6+ s clear overlap and flags the rest.

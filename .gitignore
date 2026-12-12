@@ -16,3 +16,6 @@ cache/
 *.wav
 samples/synth/
 .pytest_cache/
+*.ogv
+*.webm
+samples/real/
