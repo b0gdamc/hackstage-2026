@@ -6,3 +6,4 @@ scipy
 librosa
 opencv-python-headless
 anthropic
+pytest

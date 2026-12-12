@@ -13,3 +13,6 @@ build/
 .DS_Store
 Thumbs.db
 cache/
+*.wav
+samples/synth/
+.pytest_cache/

@@ -103,6 +103,20 @@
 - Trimiteți link-ul **înainte de 10:00**.
 - Repetați pitch-ul de 3 ori, pe cronometru (4 minute).
 
+## Funcții extra (decise pe 12 decembrie)
+- **Sunetul oficial:** montajul folosește audio-ul oficial al piesei, sincronizat, nu sunetul de pe telefon (Bogdan, Etapa 3).
+- **Rezultat progresiv:** statusul și notele apar în timp ce AI-ul lucrează, nu doar la final (Lucas, Etapa 3).
+- **Stiluri de montaj din aceleași clipuri** (după Etapa 3, înainte de freeze):
+  - „Hype”: tăieturi dese, publicul în cadru
+  - „Artist”: doar artistul în cadru
+  - „Fan POV”: tăieturi rare, cadre lungi
+  - Bogdan: ponderi diferite la notare pentru fiecare stil.
+  - Lucas: butoane pentru stil pe pagina de rezultat.
+- **Doar dacă rămâne timp:**
+  - subtitrare automată cu versurile;
+  - credit pentru fani pe clip („filmat de @x, @y”);
+  - highlight automat (cele mai bune 10 s).
+
 ## Dacă rămâneți fără timp, păstrați în ordinea asta
 - 1. Sincronizarea și montajul care merg
 - 2. Notarea AI vizibilă pe ecran
