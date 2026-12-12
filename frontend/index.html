@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b10">
+<title>CrowdCut · Urcă clipul tău</title>
+<style>
+  :root { --bg:#0b0b10; --card:#16161f; --line:#2a2a38; --text:#f2f2f7; --muted:#9a9aae; --accent:#ff3d6e; --ok:#3ddc84; --err:#ff6b6b; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--bg); color:var(--text); font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:28px 20px calc(28px + env(safe-area-inset-bottom)); }
+  h1 { font-size:34px; margin:0 0 4px; letter-spacing:-0.5px; }
+  h1 span { color:var(--accent); }
+  .sub { color:var(--muted); margin:0 0 28px; }
+  .pick { display:block; width:100%; padding:22px; border:0; border-radius:16px; background:var(--accent); color:#fff; font-size:19px; font-weight:700; cursor:pointer; }
+  .hint { color:var(--muted); font-size:14px; margin:12px 0 24px; text-align:center; }
+  ul { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+  li { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .row { display:flex; justify-content:space-between; gap:10px; font-size:15px; }
+  .name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .state { flex:none; color:var(--muted); }
+  .bar { height:6px; background:var(--line); border-radius:3px; margin-top:8px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
+  li.done .state { color:var(--ok); } li.done .bar i { background:var(--ok); }
+  li.fail .state { color:var(--err); } li.fail .bar i { background:var(--err); }
+  .retry { margin-top:8px; background:none; border:1px solid var(--line); color:var(--text); border-radius:8px; padding:6px 12px; font-size:14px; }
+  .thanks { display:none; margin-top:24px; text-align:center; color:var(--ok); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Crowd<span>Cut</span></h1>
+  <p class="sub">Urcă ce ai filmat la concert. AI-ul îl pune în montajul final, alături de unghiurile celorlalți.</p>
+
+  <input id="file" type="file" accept="video/*" multiple hidden>
+  <button id="pick" class="pick" type="button">🎥 Alege clipul</button>
+  <p class="hint">Merge și cu mai multe clipuri. Ideal 15–30 de secunde.</p>
+
+  <ul id="list"></ul>
+  <p id="thanks" class="thanks">Gata! Clipul tău e în montaj. Urmărește ecranul. 🎉</p>
+</main>
+
+<script>
+const MAX_MB = 300;
+const input = document.getElementById('file');
+const pick = document.getElementById('pick');
+const list = document.getElementById('list');
+const thanks = document.getElementById('thanks');
+const queue = [];
+let busy = false;
+
+pick.addEventListener('click', () => input.click());
+input.addEventListener('change', () => {
+  for (const f of input.files) addItem(f);
+  input.value = '';            // allow picking the same file again
+  runQueue();
+});
+
+function addItem(file) {
+  const li = document.createElement('li');
+  li.innerHTML = '<div class="row"><span class="name"></span><span class="state">în așteptare</span></div><div class="bar"><i></i></div>';
+  li.querySelector('.name').textContent = file.name;
+  list.prepend(li);
+  const item = { file, li };
+  if (file.size > MAX_MB * 1024 * 1024) return fail(item, `prea mare (max ${MAX_MB} MB)`, false);
+  queue.push(item);
+}
+
+function setState(item, text, pct) {
+  item.li.querySelector('.state').textContent = text;
+  if (pct !== undefined) item.li.querySelector('.bar i').style.width = pct + '%';
+}
+
+function fail(item, msg, canRetry = true) {
+  item.li.className = 'fail';
+  setState(item, msg, 100);
+  if (canRetry && !item.li.querySelector('.retry')) {
+    const b = document.createElement('button');
+    b.className = 'retry'; b.textContent = 'Încearcă din nou';
+    b.onclick = () => { b.remove(); item.li.className = ''; setState(item, 'în așteptare', 0); queue.push(item); runQueue(); };
+    item.li.appendChild(b);
+  }
+}
+
+async function runQueue() {
+  if (busy) return;
+  busy = true;
+  while (queue.length) await send(queue.shift());
+  busy = false;
+}
+
+function send(item) {
+  return new Promise(resolve => {
+    const xhr = new XMLHttpRequest();
+    const form = new FormData();
+    form.append('file', item.file, item.file.name);
+    xhr.open('POST', '/upload');
+    xhr.timeout = 10 * 60 * 1000;
+    xhr.upload.onprogress = e => {
+      if (e.lengthComputable) setState(item, Math.round(e.loaded / e.total * 100) + '%', e.loaded / e.total * 100);
+    };
+    xhr.onload = () => {
+      if (xhr.status === 201) {
+        item.li.className = 'done'; setState(item, 'urcat ✓', 100); thanks.style.display = 'block';
+      } else {
+        let msg = 'eroare ' + xhr.status;
+        try { msg = JSON.parse(xhr.responseText).detail || msg; } catch (_) {}
+        fail(item, msg, xhr.status >= 500);
+      }
+      resolve();
+    };
+    xhr.onerror = () => { fail(item, 'fără conexiune'); resolve(); };
+    xhr.ontimeout = () => { fail(item, 'a durat prea mult'); resolve(); };
+    setState(item, '0%', 0);
+    xhr.send(form);
+  });
+}
+</script>
+</body>
+</html>

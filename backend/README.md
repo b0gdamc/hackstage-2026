@@ -21,3 +21,15 @@ ffmpeg is found via `FFMPEG` env var, PATH, or the winget install folder.
 Cuts a real concert recording into "phone" clips at known times (EQ, room echo, noise, 64k AAC) and reports the sync error per clip.
 Tested with "Layal Abboud - Maimes Festival, Lebanon - August 8, 2017 (1).ogv" (Wikimedia Commons, CC BY-SA 4.0; not committed).
 Result on 12 Dec: song mode worst error 4.6 ms on all 7 clips; chain mode places only clips with 6+ s clear overlap and flags the rest.
+
+## Server (upload)
+
+```
+cd backend
+uvicorn main:app --host 0.0.0.0 --port 8000
+```
+
+- `GET /`: upload page (`frontend/index.html`)
+- `POST /upload`: one video per request (mp4/mov/m4v/webm/3gp/mkv, max 300 MB, checked by magic bytes). Saved atomically to `uploads/<time>-<id>_<name>.<ext>`.
+- `GET /uploads`: list of clips received
+- Env: `CROWDCUT_UPLOAD_DIR`, `CROWDCUT_MAX_MB`

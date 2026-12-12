@@ -7,3 +7,4 @@ librosa
 opencv-python-headless
 anthropic
 pytest
+httpx
