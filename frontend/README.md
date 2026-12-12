@@ -27,3 +27,15 @@ Acasă → Încarcă (camera or gallery, concert picker, **mandatory consent che
 - `media/montaj_demo.mp4` is shown with "Imagini generate cu AI · artist fictiv" everywhere it appears.
 - Consent is required in the UI before upload; the demo server does not store it yet (said on screen).
 - Artist/public/cadru scores exist only in the demo edit. The live montage shows sharpness and stability only, until AI vision scoring is added.
+
+## Macheta Beach, Please! × CrowdCut (`/bp`)
+`bp.html` + `bp/`: site-ul Beach, Please! reconstruit ca decor (bara de sus, hero, line-up, pass-uri, VIP, FAQ), cu un tab nou **CrowdCut** în meniu. Doar tab-ul CrowdCut funcționează; restul arată un toast „machetă”. Nu folosește codul, logo-ul sau imaginile lor, e marcată „machetă de concept” și `noindex`.
+
+- Acasă: hero cu montajul nostru APT în tentă verde, plus o bandă „NOU · CrowdCut”.
+- `#crowdcut`: ce e CrowdCut, cum funcționează, momentele montate (Bruno Mars APT., Ye Homecoming, Ye Clique) din `regizor/data` (servit de backend la `/regizor`).
+- `#crowdcut/<moment>`: player cu Montaj multi-unghi / Postare @beachplease / Pentru artist, linia de timp cu telefonul ales și „de ce unghiul ăsta” sincronizat cu video, stilul artistului, descrierea postării, mesajul pentru artist, creditele fanilor. „Postează” și „Trimite artistului” sunt simulări.
+- `#crowdcut/urca` (fan): zonă mare cu „+” / drag & drop, alegerea show-ului, handle pentru tag, acord obligatoriu, apoi **upload real** (`POST /upload`, cu progres). Lângă: ce câștigă fanul (tag de la @beachplease, ajunge la artist, puncte).
+- `#crowdcut/organizator`: clipuri urcate pe ore pe toată lățimea (5 zile), cutii pe zile cu creșterea față de ziua anterioară, artiștii zilei, apoi pagina artistului cu „Postează pe @beachplease” și „Trimite artistului” (popup cu emailul echipei, mesajul AI editabil și atașamentele). Cifrele sunt **date demo**; în Ziua 3, Ye și Bruno Mars × ROSÉ au montajele reale din `regizor/`.
+- Module: `bp/core.js` (date comune), `bp/detail.js` (player, „de ce”, popup-uri), `bp/upload.js`, `bp/org.js`, `bp/bp.js` (decor și rutare).
+- Fonturi: textul e Geist (Vercel, OFL), exact ca pe site-ul lor. Titlurile lor sunt ABC Gravity (Dinamo, comercial, nu se copiază), așa că folosim League Gothic (OFL) la wdth 90 cu un contur de 0,02em, care îi potrivește lățimea și grosimea. Ambele sunt în `bp/fonts/`, cu licențele.
+- Fundalul de sus din tab-ul CrowdCut e un perete de clipuri reale ale fanilor (APT, Ye) care curge spre dreapta: `bp/wall.js` desenează în canvas 3 benzi video din `regizor/data/wall/` (generate cu `python regizor/tools/make_wall.py regizor/data/events regizor/data/wall`).
