@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f4fb"><meta name="description" content="CrowdCut adună clipurile fanilor și creează un video de concert din cele mai bune cadre.">
+<title>CrowdCut · clipuri de la concert, un singur montaj</title>
+<style>
+:root{--ink:#f4f1ed;--muted:#a9a7aa;--bg:#101114;--panel:rgba(255,255,255,.075);--line:rgba(255,255,255,.12);--lime:#d8ff6a;--pink:#ff597c;--violet:#8e83ff;--radius:24px;--max:1180px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.015em}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(calc(100% - 44px),var(--max));margin:auto}.grain{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}.top{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.075)}.brand{font-weight:760;letter-spacing:-.06em;font-size:21px;display:flex;align-items:center;gap:10px}.brand-mark{width:26px;height:26px;border-radius:9px;background:var(--lime);display:grid;place-items:center;color:#161812;font-size:14px;transform:rotate(-8deg)}.nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#c5c2c3}.nav a:hover{color:white}.nav-cta{padding:10px 16px;border:1px solid var(--line);border-radius:100px;background:rgba(255,255,255,.07);backdrop-filter:blur(16px);color:var(--ink)!important}.nav-cta:hover{background:rgba(255,255,255,.14)}.menu{display:none;background:none;border:0;color:white;font-size:23px}.hero{padding:85px 0 80px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:520px;height:520px;right:-80px;top:-210px;border-radius:50%;background:radial-gradient(circle,rgba(142,131,255,.18),transparent 67%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1fr .95fr;gap:58px;align-items:center;position:relative}.eyebrow{display:flex;gap:9px;align-items:center;color:#c8c7c7;font-size:12px;letter-spacing:.11em;text-transform:uppercase}.live-dot{height:7px;width:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #d8ff6a}.hero h1{font-size:clamp(54px,7vw,88px);line-height:.98;letter-spacing:-.075em;font-weight:650;margin:24px 0}.hero h1 span{color:var(--lime)}.hero-copy{font-size:17px;color:#aaa9ad;max-width:455px;line-height:1.65}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:100px;padding:14px 21px;font-weight:650;font-size:14px;cursor:pointer;transition:.2s}.btn-primary{background:var(--lime);color:#161811}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(216,255,106,.18)}.btn-glass{color:var(--ink);border:1px solid var(--line);background:rgba(255,255,255,.065);backdrop-filter:blur(18px)}.btn-glass:hover{background:rgba(255,255,255,.12)}.microcopy{color:#77767c;font-size:12px;margin-top:15px}.hero-art{min-height:475px;display:grid;place-items:center;position:relative}.visual-glow{position:absolute;width:370px;height:370px;border-radius:50%;background:radial-gradient(circle,rgba(255,89,124,.2),rgba(142,131,255,.12) 45%,transparent 72%);filter:blur(10px)}.phone{width:236px;height:433px;border-radius:36px;border:1px solid rgba(255,255,255,.25);padding:9px;background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.035));box-shadow:0 30px 90px rgba(0,0,0,.4),inset 0 0 0 1px rgba(255,255,255,.07);backdrop-filter:blur(18px);position:relative;z-index:2;transform:rotate(3deg)}.phone-screen{height:100%;border-radius:28px;overflow:hidden;background:#17151e;position:relative}.stage-image{height:76%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 45% 28%,rgba(255,92,122,.8),transparent 22%),radial-gradient(ellipse at 73% 37%,rgba(112,91,255,.8),transparent 29%),radial-gradient(ellipse at 20% 45%,rgba(255,180,79,.7),transparent 27%),linear-gradient(160deg,#32213e 0%,#171321 50%,#090a0d 100%)}.stage-image:before{content:"";position:absolute;inset:0;background:linear-gradient(65deg,transparent 28%,rgba(251,187,115,.16) 29%,transparent 52%),linear-gradient(115deg,transparent 48%,rgba(132,114,255,.19) 49%,transparent 72%)}.spot{position:absolute;top:-30px;width:2px;height:240px;background:linear-gradient(#fff9,transparent);filter:blur(10px);transform:rotate(20deg);left:28%}.artist{position:absolute;width:42px;height:115px;bottom:26%;left:47%;background:linear-gradient(#e9b59f 0 20%,#20202d 20%);border-radius:22px 22px 5px 5px;filter:drop-shadow(0 0 22px rgba(255,220,180,.2))}.artist:before{content:"";position:absolute;top:-20px;left:11px;width:22px;height:22px;border-radius:50%;background:#dfad97}.crowd{position:absolute;bottom:-4px;left:0;right:0;height:26%;background:radial-gradient(ellipse at 50% 100%,#08090d 52%,transparent 53%);background-size:45px 55px;background-position:0 0,20px 15px;filter:drop-shadow(0 -10px 15px rgba(4,4,8,.35))}.phone-ui{position:absolute;inset:0;padding:13px;display:flex;flex-direction:column;justify-content:space-between}.phone-head{display:flex;align-items:center;justify-content:space-between;font-size:10px}.tag-live{padding:5px 8px;border-radius:20px;background:#ff4d66;color:white;font-size:8px;font-weight:700;letter-spacing:.08em}.play{position:absolute;top:41%;left:50%;transform:translate(-50%,-50%);height:42px;width:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(12px);padding-left:2px}.phone-bottom{background:linear-gradient(transparent,rgba(10,10,14,.9));padding:45px 4px 3px}.song{font-size:11px;font-weight:650}.subsong{font-size:9px;color:#c2bdc7}.scrub{height:3px;border-radius:4px;background:#ffffff55;margin:10px 0 5px}.scrub:before{content:"";display:block;width:46%;height:100%;border-radius:4px;background:var(--lime)}.time{display:flex;justify-content:space-between;font-size:8px;color:#c4c0c6}.float-card{position:absolute;border:1px solid rgba(255,255,255,.16);background:rgba(26,25,32,.68);backdrop-filter:blur(22px);border-radius:18px;box-shadow:0 15px 44px #0005;z-index:3;padding:14px}.score-card{left:2%;top:90px;transform:rotate(-5deg);width:170px}.score-label{font-size:9px;color:#a8a4ac;letter-spacing:.08em;text-transform:uppercase}.score-title{font-size:13px;font-weight:650;margin:5px 0 10px}.bars{height:38px;display:flex;gap:4px;align-items:end}.bars i{display:block;width:11px;border-radius:5px 5px 2px 2px;background:linear-gradient(var(--pink),#8d71ff)}.bars i:nth-child(1){height:43%}.bars i:nth-child(2){height:68%}.bars i:nth-child(3){height:54%}.bars i:nth-child(4){height:95%;background:var(--lime)}.bars i:nth-child(5){height:74%}.bars i:nth-child(6){height:50%}.bars i:nth-child(7){height:80%}.pick-card{right:1%;bottom:88px;transform:rotate(4deg);display:flex;gap:10px;align-items:center}.pick-icon{height:33px;width:33px;border-radius:11px;background:rgba(216,255,106,.14);display:grid;place-items:center;color:var(--lime)}.pick-card b{display:block;font-size:11px}.pick-card small{display:block;color:#a7a4aa;font-size:9px;margin-top:2px}.trust{padding:18px 0 25px;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;color:#828087;font-size:12px}.trust strong{color:#dedbe0;font-size:13px;font-weight:580}.trust span{display:flex;align-items:center;gap:8px}.trust-mark{color:var(--lime);font-size:17px}.section{padding:104px 0}.section-head{max-width:630px;margin-bottom:42px}.kicker{color:var(--lime);font-size:11px;letter-spacing:.14em;text-transform:uppercase}.section h2{font-size:clamp(35px,5vw,57px);line-height:1.05;letter-spacing:-.06em;font-weight:600;margin:15px 0}.section-head p{color:var(--muted);max-width:500px;line-height:1.7}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));backdrop-filter:blur(16px);border-radius:var(--radius);padding:24px;min-height:220px;position:relative;overflow:hidden}.step-num{font-size:11px;color:#8f8c94}.step-icon{margin:24px 0 17px;color:var(--lime);font-size:22px}.step h3{font-size:17px;letter-spacing:-.035em;margin:0 0 7px}.step p{font-size:13px;color:#99969f;line-height:1.6;margin:0}.step:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;right:-65px;bottom:-80px;background:rgba(142,131,255,.12);filter:blur(10px)}.story{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.story-card{border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025));overflow:hidden;padding:32px;position:relative;min-height:410px}.story-card h3{font-size:25px;letter-spacing:-.05em;line-height:1.15;max-width:390px;margin:12px 0}.story-card p{color:var(--muted);font-size:14px;max-width:390px}.timeline{position:absolute;left:32px;right:32px;bottom:34px}.track{display:grid;grid-template-columns:46px 1fr;gap:10px;align-items:center;margin-top:9px}.track label{font-size:10px;color:#9e9aa4}.trackline{height:22px;border-radius:7px;background:rgba(255,255,255,.055);padding:4px;display:flex;gap:3px}.trackline i{border-radius:3px;flex:1;background:rgba(255,255,255,.16)}.trackline i.on{background:linear-gradient(90deg,#ff7187,#ffb26d)}.trackline i.best{background:var(--lime)}.result-box{position:absolute;left:32px;right:32px;bottom:34px;border:1px solid rgba(216,255,106,.23);border-radius:18px;background:rgba(216,255,106,.06);padding:16px}.result-top{display:flex;justify-content:space-between;font-size:11px;color:#c4c1c6}.result-preview{height:122px;margin:13px 0;border-radius:12px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#ed6e7c,transparent 20%),radial-gradient(ellipse at 22% 30%,#9179ff,transparent 24%),linear-gradient(#37243c,#08090c)}.result-preview:after{content:"";position:absolute;bottom:-20px;left:0;right:0;height:50%;background:radial-gradient(ellipse at 50% 100%,#09090d 54%,transparent 56%);background-size:50px 35px}.result-meta{display:flex;justify-content:space-between;font-size:10px;color:#b1adb5}.result-meta b{color:var(--lime)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.feature{border-top:1px solid var(--line);padding:20px 4px}.feature h4{margin:0 0 7px;font-size:15px}.feature p{margin:0;color:#96939b;font-size:13px;line-height:1.6}.upload-section{padding:0 0 110px}.upload-panel{border:1px solid rgba(255,255,255,.15);border-radius:32px;background:radial-gradient(ellipse at 100% 0,rgba(142,131,255,.14),transparent 40%),linear-gradient(130deg,rgba(255,255,255,.08),rgba(255,255,255,.035));backdrop-filter:blur(22px);padding:50px;display:grid;grid-template-columns:1fr .85fr;gap:45px;align-items:center}.upload-panel h2{margin-top:13px}.upload-panel p{max-width:480px;color:var(--muted);line-height:1.7}.upload-control{border:1px dashed rgba(255,255,255,.24);border-radius:22px;background:rgba(0,0,0,.13);padding:27px;text-align:center}.upload-control .cloud{font-size:24px;color:var(--lime)}.upload-control strong{display:block;margin:9px 0 4px}.upload-control small{display:block;color:#898690;margin-bottom:17px}.upload-control input{display:none}.files{margin-top:12px;text-align:left}.file-row{font-size:12px;color:#d4d1d6;padding:10px;border-radius:10px;background:rgba(255,255,255,.06);margin-top:6px;display:flex;justify-content:space-between;gap:12px}.file-row em{color:var(--lime);font-style:normal}.foot{border-top:1px solid rgba(255,255,255,.08);padding:27px 0 36px;color:#85828a;font-size:12px;display:flex;justify-content:space-between;align-items:center}.foot-brand{font-weight:700;color:#e3e1e3;font-size:15px}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);padding:12px 18px;border-radius:14px;border:1px solid var(--line);background:rgba(24,24,29,.92);backdrop-filter:blur(18px);color:#fff;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero{padding-top:64px}.hero-copy{max-width:600px}.hero-art{min-height:460px;margin-top:10px}.score-card{left:10%}.pick-card{right:9%}.steps{grid-template-columns:repeat(2,1fr)}.upload-panel{grid-template-columns:1fr;padding:36px}.story-card{padding:26px;min-height:380px}.timeline,.result-box{left:26px;right:26px;bottom:27px}}
+@media(max-width:560px){.wrap{width:min(calc(100% - 32px),var(--max))}.top{height:66px}.nav a:not(.nav-cta){display:none}.nav{gap:9px}.nav-cta{padding:9px 12px;font-size:12px}.hero{padding:52px 0 60px}.hero h1{font-size:57px;margin:20px 0}.hero-copy{font-size:15px}.actions .btn{width:100%}.hero-art{min-height:405px;margin-left:-12px;margin-right:-12px;transform:scale(.94)}.phone{width:210px;height:395px}.score-card{left:0;top:62px;transform:scale(.9) rotate(-5deg);transform-origin:left top}.pick-card{right:0;bottom:67px;transform:scale(.9) rotate(4deg);transform-origin:right bottom}.trust{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:20px 0}.trust span:last-child{grid-column:1/-1}.section{padding:76px 0}.section-head{margin-bottom:28px}.steps{gap:9px}.step{padding:17px;min-height:205px;border-radius:20px}.step-icon{margin:19px 0 12px}.story{grid-template-columns:1fr}.story-card{min-height:365px;border-radius:24px}.features{grid-template-columns:1fr;gap:0}.feature{padding:16px 3px}.upload-section{padding-bottom:75px}.upload-panel{padding:27px 19px;border-radius:24px;gap:24px}.upload-control{padding:22px 14px}.foot{display:grid;gap:12px}.foot>span:last-child{line-height:1.6}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Light glass theme: airy lavender surface, soft borders and readable ink. */
+:root{--ink:#211b36;--muted:#716d82;--bg:#f6f4fb;--panel:rgba(255,255,255,.62);--line:rgba(93,74,153,.14);--lime:#7959ee;--pink:#ff8c76;--violet:#a48af7}
+body{background:radial-gradient(ellipse at 87% 2%,rgba(197,184,255,.42),transparent 30%),radial-gradient(ellipse at 8% 30%,rgba(255,220,211,.30),transparent 27%),#f7f6fb;color:var(--ink)}
+.grain{opacity:.018}
+.top{border-color:rgba(80,63,131,.11)}
+.brand-mark{color:#fff;background:linear-gradient(145deg,#a58afa,#7959ee);box-shadow:0 6px 18px rgba(121,89,238,.22)}
+.nav{color:#615b75}.nav a:hover{color:#2c2445}.nav-cta{color:#32284e!important;border-color:rgba(93,74,153,.16);background:rgba(255,255,255,.52);box-shadow:0 7px 24px rgba(55,40,103,.06)}.nav-cta:hover{background:rgba(255,255,255,.8)}
+.hero:before{background:radial-gradient(circle,rgba(164,138,247,.25),transparent 68%)}
+.eyebrow{color:#655e78}.live-dot{background:#7cdeaa;box-shadow:0 0 12px rgba(83,198,139,.55)}
+.hero h1 span{color:#7959ee}.hero-copy{color:#716d82}.microcopy{color:#8a8698}
+.btn-primary{background:linear-gradient(135deg,#987cf8,#7959ee);color:#fff;box-shadow:0 9px 24px rgba(121,89,238,.18)}.btn-primary:hover{box-shadow:0 11px 30px rgba(121,89,238,.28)}.btn-glass{color:#342b4c;border-color:rgba(93,74,153,.16);background:rgba(255,255,255,.58);box-shadow:0 8px 26px rgba(55,40,103,.055)}.btn-glass:hover{background:rgba(255,255,255,.88)}
+.visual-glow{background:radial-gradient(circle,rgba(255,155,167,.20),rgba(164,138,247,.22) 46%,transparent 73%)}
+.phone{border-color:rgba(255,255,255,.88);background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(224,215,255,.35));box-shadow:0 32px 85px rgba(77,59,132,.20),inset 0 0 0 1px rgba(255,255,255,.8)}
+.float-card{border-color:rgba(255,255,255,.88);background:rgba(255,255,255,.72);box-shadow:0 16px 42px rgba(63,47,114,.13);color:#29213f}.score-label{color:#817b91}.score-title{color:#2c2442}.bars i{background:linear-gradient(#ad94ff,#8162ee)}.bars i:nth-child(4){background:#ff9b83}.pick-icon{background:rgba(121,89,238,.11);color:#7959ee}.pick-card small{color:#7d788c}
+.trust{border-color:rgba(80,63,131,.12);color:#837e91}.trust strong{color:#3f3658}.trust-mark{color:#7959ee}
+.kicker{color:#7959ee}.section-head p{color:#716d82}.step{border-color:rgba(93,74,153,.13);background:linear-gradient(145deg,rgba(255,255,255,.76),rgba(255,255,255,.48));box-shadow:0 12px 35px rgba(67,49,121,.055);backdrop-filter:blur(20px)}.step-num{color:#817b91}.step-icon{color:#7959ee}.step p{color:#777287}.step:after{background:rgba(164,138,247,.14)}
+.story-card{border-color:rgba(93,74,153,.13);background:linear-gradient(145deg,rgba(255,255,255,.79),rgba(255,255,255,.48));box-shadow:0 15px 40px rgba(67,49,121,.055)}.story-card p{color:#716d82}.track label{color:#777287}.trackline{background:rgba(108,89,165,.07)}.trackline i{background:rgba(108,89,165,.16)}.trackline i.on{background:linear-gradient(90deg,#ff9e92,#ffc57d)}.trackline i.best{background:#8c71f3}.result-box{border-color:rgba(121,89,238,.20);background:rgba(121,89,238,.055)}.result-top{color:#716d82}.result-meta{color:#777287}.result-meta b{color:#7959ee}.feature{border-color:rgba(80,63,131,.13)}.feature p{color:#777287}
+.upload-panel{border-color:rgba(255,255,255,.92);background:radial-gradient(ellipse at 100% 0,rgba(164,138,247,.18),transparent 40%),linear-gradient(130deg,rgba(255,255,255,.78),rgba(255,255,255,.50));box-shadow:0 20px 55px rgba(67,49,121,.075)}.upload-panel p{color:#716d82}.upload-control{border-color:rgba(93,74,153,.22);background:rgba(255,255,255,.38)}.upload-control .cloud{color:#7959ee}.upload-control small{color:#817b91}.file-row{color:#3b3254;background:rgba(121,89,238,.075)}.file-row em{color:#6c4ce2}
+.foot{border-color:rgba(80,63,131,.13);color:#817b91}.foot-brand{color:#302647}.toast{border-color:rgba(93,74,153,.15);background:rgba(255,255,255,.9);color:#302647;box-shadow:0 12px 34px rgba(67,49,121,.16)}
+
+
+/* Brighter accents: violet, coral and turquoise, balanced against the light glass base. */
+:root{--lime:#7250ea;--pink:#ff7189;--violet:#8e70f5}
+body{background:radial-gradient(ellipse at 86% 4%,rgba(177,154,255,.52),transparent 30%),radial-gradient(ellipse at 5% 23%,rgba(255,172,151,.37),transparent 25%),radial-gradient(ellipse at 92% 61%,rgba(102,224,208,.16),transparent 24%),#f8f6ff}
+.brand-mark{background:linear-gradient(145deg,#a286ff 4%,#7a54f4 58%,#6542e8);box-shadow:0 7px 21px rgba(121,81,238,.32)}
+.hero h1 span{background:linear-gradient(100deg,#754de9 4%,#a05ce8 47%,#f273a4 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-primary{background:linear-gradient(105deg,#7e58f0,#9859eb 58%,#bd66df);box-shadow:0 10px 28px rgba(129,82,229,.27)}.btn-primary:hover{box-shadow:0 13px 34px rgba(129,82,229,.36)}
+.live-dot{background:#43cfaa;box-shadow:0 0 0 4px rgba(67,207,170,.13),0 0 15px rgba(67,207,170,.5)}
+.visual-glow{background:radial-gradient(circle at 34% 45%,rgba(255,122,151,.26),rgba(160,129,255,.28) 46%,rgba(82,222,207,.12) 63%,transparent 75%)}
+.score-card{background:linear-gradient(145deg,rgba(255,255,255,.86),rgba(246,239,255,.74))}.bars i:nth-child(odd){background:linear-gradient(#ff91a5,#ffb774)}.bars i:nth-child(even){background:linear-gradient(#a78bff,#7152e8)}.bars i:nth-child(4){background:linear-gradient(#53d6c6,#29bfae)}
+.pick-icon{background:linear-gradient(145deg,rgba(255,119,150,.15),rgba(150,112,246,.16));color:#825ce8}
+.trust-mark{color:#8c64ee}.trust span:nth-child(2) .trust-mark{color:#f0789b}.trust span:nth-child(3) .trust-mark{color:#22bfae}
+.step{box-shadow:0 14px 36px rgba(67,49,121,.07),inset 0 1px 0 rgba(255,255,255,.9)}.step-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:14px;background:linear-gradient(145deg,rgba(157,129,255,.15),rgba(255,255,255,.75));box-shadow:inset 0 1px 2px #fff,0 5px 16px rgba(79,57,139,.08)}.step:nth-child(2) .step-icon{color:#ed7092;background:linear-gradient(145deg,rgba(255,139,164,.2),rgba(255,255,255,.8))}.step:nth-child(3) .step-icon{color:#20bca9;background:linear-gradient(145deg,rgba(80,212,196,.19),rgba(255,255,255,.8))}.step:nth-child(4) .step-icon{color:#f1944f;background:linear-gradient(145deg,rgba(255,184,108,.24),rgba(255,255,255,.8))}
+.step:nth-child(1){background:linear-gradient(145deg,rgba(245,240,255,.88),rgba(255,255,255,.65))}.step:nth-child(2){background:linear-gradient(145deg,rgba(255,241,245,.87),rgba(255,255,255,.64))}.step:nth-child(3){background:linear-gradient(145deg,rgba(236,251,249,.9),rgba(255,255,255,.64))}.step:nth-child(4){background:linear-gradient(145deg,rgba(255,247,233,.92),rgba(255,255,255,.65))}
+.kicker{color:#815be9}.story-card:first-child{background:radial-gradient(ellipse at 100% 0,rgba(188,163,255,.20),transparent 48%),linear-gradient(145deg,rgba(255,255,255,.86),rgba(255,255,255,.59))}.story-card:last-child{background:radial-gradient(ellipse at 100% 0,rgba(255,174,157,.19),transparent 48%),linear-gradient(145deg,rgba(255,255,255,.86),rgba(255,255,255,.59))}
+.trackline i.on{background:linear-gradient(90deg,#ff7c91,#ffb66d)}.trackline i.best{background:linear-gradient(90deg,#36c9b8,#70dfba)}.result-meta b{color:#21a998}.result-box{border-color:rgba(44,190,170,.24);background:linear-gradient(135deg,rgba(57,207,187,.07),rgba(127,87,236,.06))}
+.upload-panel{background:radial-gradient(ellipse at 100% 0,rgba(164,138,247,.26),transparent 38%),radial-gradient(ellipse at 0% 100%,rgba(255,166,151,.14),transparent 42%),linear-gradient(130deg,rgba(255,255,255,.84),rgba(255,255,255,.57))}.upload-control .cloud{color:#7650e9}.file-row em{color:#14a998}
+
+
+/* Keep detailed views out of the landing screen; open them from the top navigation. */
+body:not(.app-view) main>#cum-merge,body:not(.app-view) main>#montaj,body:not(.app-view) main>#upload{display:none!important}
+/* App-like internal screens: swap views instead of jumping to anchors. */
+body.app-view{min-height:100vh}
+body.app-view main>section:not(.active-view){display:none!important}
+body.app-view .hero,body.app-view .trust,body.app-view .foot{display:none!important}
+body.app-view main>section.active-view{display:block!important;min-height:calc(100vh - 78px);padding-top:46px;padding-bottom:72px;animation:viewIn .28s ease both}
+.back-home{display:none;border:1px solid rgba(93,74,153,.16);background:rgba(255,255,255,.62);color:#625778;border-radius:999px;padding:9px 14px;margin:0 0 34px;font:inherit;font-size:13px;cursor:pointer;box-shadow:0 5px 17px rgba(67,49,121,.05);backdrop-filter:blur(16px)}
+body.app-view .active-view .back-home{display:inline-flex;align-items:center;gap:8px}
+.nav a.current{color:#714de0!important;background:rgba(133,101,236,.10);border-radius:999px;padding:9px 13px}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){.top{position:relative;z-index:15}.menu{display:block}.nav{display:none}.nav.is-open{display:flex;position:absolute;top:60px;left:0;right:0;z-index:30;padding:14px;border:1px solid rgba(255,255,255,.85);border-radius:19px;background:rgba(255,255,255,.88);box-shadow:0 16px 38px rgba(67,49,121,.16);backdrop-filter:blur(24px);flex-direction:column;align-items:stretch;gap:5px}.nav.is-open a:not(.nav-cta){display:block;padding:11px 12px}.nav.is-open .nav-cta{margin-top:5px;text-align:center}body.app-view main>section.active-view{min-height:calc(100vh - 66px);padding-top:28px}.back-home{margin-bottom:25px}}
+
+
+/* Subtle glossy glass treatment for the in-page navigation controls. */
+.nav{gap:9px}
+.nav a:not(.nav-cta){position:relative;isolation:isolate;overflow:hidden;padding:10px 15px;border:1px solid rgba(255,255,255,.82);border-radius:999px;background:linear-gradient(155deg,rgba(255,255,255,.78),rgba(255,255,255,.34));box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 5px 16px rgba(90,69,157,.07);backdrop-filter:blur(18px);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.nav a:not(.nav-cta):before{content:"";position:absolute;inset:0 12% 56%;z-index:-1;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.68),rgba(255,255,255,0));pointer-events:none}
+.nav a:not(.nav-cta):hover{transform:translateY(-1px);color:#6745d5;background:linear-gradient(155deg,rgba(255,255,255,.96),rgba(244,239,255,.72));box-shadow:inset 0 1px 0 #fff,0 8px 20px rgba(104,77,188,.13)}
+.nav a:not(.nav-cta).current{color:#6844d6!important;border-color:rgba(143,112,230,.38);background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(228,216,255,.76));box-shadow:inset 0 1px 0 #fff,0 6px 20px rgba(121,89,238,.17),0 0 0 3px rgba(151,119,246,.07)}
+.nav-cta{border-color:rgba(255,255,255,.9);background:linear-gradient(150deg,rgba(255,255,255,.96),rgba(231,221,255,.78));box-shadow:inset 0 1px 0 #fff,0 7px 21px rgba(93,67,177,.13)}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 #fff,0 10px 25px rgba(93,67,177,.19)}
+@media(max-width:560px){.nav.is-open a:not(.nav-cta){border-radius:13px}.nav.is-open a:not(.nav-cta):before{border-radius:13px}}
+
+
+/* ---- App screens wired to the backend (upload, processing, real results). ---- */
+[hidden]{display:none!important}
+.small{font-size:13px;color:#716d82}.err{color:#d6455f!important}
+.empty-card{border:1px solid rgba(255,255,255,.9);border-radius:24px;padding:28px;background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(255,255,255,.55));box-shadow:0 14px 36px rgba(67,49,121,.07);backdrop-filter:blur(18px);display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}.empty-card p{margin:0;color:#4b4362}
+#montajResult .story-card{min-height:0}
+.timeline.real{position:static;margin-top:22px}
+.trackline.real{position:relative;display:block;height:26px}
+.trackline.real button{position:absolute;top:4px;bottom:4px;border:0;padding:0;border-radius:3px;cursor:pointer;min-width:2px}
+.trackline.real button.on{background:linear-gradient(90deg,#ff9aa9,#ffc58f);opacity:.75}
+.trackline.real button.best{background:linear-gradient(90deg,#36c9b8,#70dfba)}
+.trackline.real button:focus-visible{outline:2px solid #7250ea;outline-offset:1px}
+.track label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.timeline.real .track{grid-template-columns:86px 1fr}
+.axis{display:flex;justify-content:space-between;margin:6px 0 0 96px;font-size:10px;color:#8a8698}
+.score-detail{margin-top:14px;font-size:13px;color:#3b3254;min-height:20px}
+.result-box.real{position:static;margin-top:18px}
+.result-box.real video{display:block;width:100%;max-width:300px;aspect-ratio:9/16;max-height:62vh;margin:13px auto;border-radius:12px;background:#1b1626;object-fit:contain}
+.result-meta a{text-decoration:none}
+.segments,.unused{margin-top:22px;border:1px solid rgba(255,255,255,.9);border-radius:22px;padding:20px 22px;background:rgba(255,255,255,.62);backdrop-filter:blur(16px)}
+.segments h3,.unused h3{margin:0 0 10px;font-size:16px}.unused p{margin:6px 0;font-size:13px;color:#716d82}
+.seg-row{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 0;border-top:1px solid rgba(80,63,131,.1);font-size:13px}
+.seg-row b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.seg-time{color:#7250ea;font-variant-numeric:tabular-nums}.seg-score{color:#716d82;font-size:12px}
+.process-panel{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.process-col{border:1px solid rgba(255,255,255,.92);border-radius:26px;padding:26px;background:linear-gradient(140deg,rgba(255,255,255,.82),rgba(255,255,255,.55));box-shadow:0 16px 44px rgba(67,49,121,.07);backdrop-filter:blur(20px);display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.process-col h3{margin:0;font-size:18px;letter-spacing:-.03em}.process-col p{margin:0}
+.clip-pick{width:100%;display:grid;gap:6px;max-height:260px;overflow:auto}
+.clip-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:rgba(121,89,238,.07);font-size:13px;cursor:pointer}
+.clip-item span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.clip-item small{color:#817b91}.clip-item input{accent-color:#7250ea;width:17px;height:17px}
+select{width:100%;font:inherit;font-size:14px;padding:11px 12px;border-radius:12px;border:1px solid rgba(93,74,153,.2);background:rgba(255,255,255,.8);color:#2c2442}
+.btn-sm{padding:9px 14px;font-size:13px}.btn-wide{width:100%;margin-top:6px;padding:16px}.btn:disabled{opacity:.5;cursor:default;transform:none!important;box-shadow:none!important}
+.job{width:100%;margin-top:4px}.job-top{display:flex;justify-content:space-between;font-size:13px;color:#3b3254;margin-bottom:7px}
+.bar{height:6px;border-radius:4px;background:rgba(108,89,165,.12);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7e58f0,#bd66df);transition:width .25s}
+.job-error{margin-top:10px;font-size:13px;color:#d6455f}
+.file-row{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:6px}.file-row .fname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-row .bar{grid-column:1/-1;height:4px}
+.file-row.done em{color:#14a998}.file-row.done .bar i{background:#36c9b8}.file-row.fail em{color:#d6455f}.file-row.fail .bar i{background:#ff7189}
+.retry{grid-column:1/-1;justify-self:start;border:1px solid rgba(93,74,153,.2);background:rgba(255,255,255,.7);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:#3b3254}
+.qr-card{margin-top:18px;display:flex;gap:24px;align-items:center;border:1px solid rgba(255,255,255,.92);border-radius:26px;padding:22px 26px;background:radial-gradient(ellipse at 0 0,rgba(82,222,207,.16),transparent 45%),linear-gradient(140deg,rgba(255,255,255,.86),rgba(255,255,255,.58));box-shadow:0 16px 44px rgba(67,49,121,.07);backdrop-filter:blur(20px)}
+.qr-card img{flex:none;width:180px;height:180px;border-radius:14px;background:#fff;padding:6px}.qr-card h3{margin:6px 0;font-size:22px;letter-spacing:-.04em}.qr-card p{margin:0}
+.qr-url{margin-top:10px!important;font-size:15px;font-weight:650;color:#7250ea;word-break:break-all}
+.row-btns{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:850px){.process-panel{grid-template-columns:1fr}}
+@media(max-width:560px){.qr-card{flex-direction:column;text-align:center}.process-col{padding:20px 17px;border-radius:22px}.seg-row{grid-template-columns:1fr auto}.seg-row .seg-score{grid-column:1/-1}.timeline.real .track{grid-template-columns:64px 1fr}.axis{margin-left:74px}.empty-card{padding:22px}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="wrap top"><a class="brand" href="#top" aria-label="CrowdCut acasă"><span class="brand-mark">↗</span>crowdcut</a><nav class="nav" aria-label="Navigare principală"><a href="#cum-merge">Cum merge</a><a href="#montaj">Montajul</a><a class="nav-cta" href="#upload">Încarcă clipuri <span aria-hidden="true">↗</span></a></nav><button class="menu" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button></header>
+<main id="top">
+<section class="wrap hero"><div class="hero-grid"><div><div class="eyebrow"><i class="live-dot"></i> Clipuri de la aceeași piesă</div><h1>Mai multe telefoane.<br><span>Un clip din seara aia.</span></h1><p class="hero-copy">Unul prinde refrenul, altul scena. CrowdCut aliniază filmările după muzică, apoi alege segmentele mai clare și mai stabile pentru un singur video vertical.</p><div class="actions"><a class="btn btn-primary" href="#upload">Încarcă filmările <span>↗</span></a><a class="btn btn-glass" href="#cum-merge"><span>▶</span> Cum funcționează</a></div><div class="microcopy">Alege clipurile făcute în timpul aceleiași piese.</div></div>
+<div class="hero-art" aria-label="Ilustrație: previzualizare CrowdCut pe telefon"><div class="visual-glow"></div><div class="float-card score-card"><div class="score-label">Ilustrație</div><div class="score-title">Claritate și mișcare</div><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="phone"><div class="phone-screen"><div class="stage-image"><i class="spot"></i><div class="artist"></div><div class="crowd"></div><div class="play">▶</div></div><div class="phone-ui"><div class="phone-head"><span>crowdcut</span><span class="tag-live">ILUSTRAȚIE</span></div><div class="phone-bottom"><div class="song">Montaj vertical 9:16</div><div class="subsong">Exemplu de interfață</div><div class="scrub"></div><div class="time"><span>00:12</span><span>00:28</span></div></div></div></div></div><div class="float-card pick-card"><div class="pick-icon">✦</div><div><b>Unghi selectat</b><small>Cadru mai clar și mai stabil</small></div></div></div></div></section>
+<div class="wrap trust"><span><i class="trust-mark">✳</i><strong>Mai multe clipuri</strong> un singur montaj</span><span><i class="trust-mark">⌁</i><strong>Aliniere</strong> după muzică</span><span><i class="trust-mark">▯</i><strong>Vertical 9:16</strong> pentru telefon</span></div>
+
+<section id="cum-merge" class="wrap section"><button class="back-home" type="button" data-appback>← Înapoi la CrowdCut</button><div class="section-head"><div class="kicker">Cum se face montajul</div><h2>Clipuri separate.<br>Același moment.</h2><p>Încarci filmările de la aceeași piesă. CrowdCut caută momentele comune în sunet, compară imaginea și compune montajul.</p></div><div class="steps"><article class="step"><div class="step-num">01 / Adună</div><div class="step-icon">＋</div><h3>Încarcă filmările</h3><p>Clipurile tale și ale prietenilor, din timpul aceleiași piese. Opțional, și fișierul audio al piesei.</p></article><article class="step"><div class="step-num">02 / Aliniază</div><div class="step-icon">⌁</div><h3>Le aliniază după muzică</h3><p>Compară sunetul din filmări ca să găsească același moment al piesei. Clipurile care nu se potrivesc sunt lăsate deoparte.</p></article><article class="step"><div class="step-num">03 / Alege</div><div class="step-icon">✳</div><h3>Alege un cadru clar</h3><p>Pe intervale de aproximativ două secunde, pe ritmul piesei, compară claritatea și mișcarea camerei între clipuri.</p></article><article class="step"><div class="step-num">04 / Redă</div><div class="step-icon">▶</div><h3>Redă montajul</h3><p>Segmentele alese sunt unite într-un singur clip vertical, pe care îl poți reda și descărca.</p></article></div><div class="features"><div class="feature"><h4>Sunet curat</h4><p>Dacă încarci piesa, montajul folosește sunetul ei. Altfel, sunetul vine din filmarea aleasă în fiecare moment.</p></div><div class="feature"><h4>Tăieturi rare</h4><p>Unghiul se schimbă doar când alt clip e clar mai bun pentru o vreme, ca să nu sară imaginea.</p></div><div class="feature"><h4>Momente lipsă</h4><p>Dacă nimeni n-a filmat o parte din piesă, montajul trece peste ea.</p></div></div></section>
+
+<section id="montaj" class="wrap section"><button class="back-home" type="button" data-appback>← Înapoi la CrowdCut</button><div class="section-head"><div class="kicker">Montajul</div><h2>Imaginea se schimbă.<br>Piesa continuă.</h2><p id="montajLead">Aici apare montajul după ce îl pornești din ecranul de încărcare, cu unghiurile alese și scorurile fiecărui clip.</p></div>
+<div id="montajEmpty" class="empty-card"><p><b>Încă nu există un montaj.</b> Încarcă cel puțin un clip, apoi apasă „Fă montajul”.</p><a class="btn btn-primary" href="#upload">Încarcă clipuri <span>↗</span></a></div>
+<div id="montajResult" hidden><div class="story"><article class="story-card"><div class="kicker">Unghiurile alese</div><h3>Ce clip a fost folosit în fiecare moment.</h3><p>Fiecare bandă e un clip pe linia de timp a piesei. Turcoaz: segmentul folosit. Coral: clipul filmase și el momentul, dar a avut scor mai mic. Atinge un segment ca să vezi scorurile.</p><div class="timeline real" id="timeline"></div><div class="score-detail" id="scoreDetail" aria-live="polite"></div></article>
+<article class="story-card"><div class="kicker">Fișierul rezultat</div><h3>Un clip vertical, gata de redat.</h3><p id="resultMeta"></p><div class="result-box real"><div class="result-top"><span>crowdcut.mp4</span><span id="resultDims">9:16</span></div><video id="resultVideo" controls playsinline preload="metadata"></video><div class="result-meta"><span id="resultTimings"></span><a id="resultDownload" download><b>Descarcă ↓</b></a></div></div></article></div>
+<div class="segments" id="segments"></div><div class="unused" id="unused"></div></div></section>
+
+<section id="upload" class="wrap upload-section"><button class="back-home" type="button" data-appback>← Înapoi la CrowdCut</button><div class="upload-panel"><div><div class="kicker">Încarcă filmările</div><h2>Ai filmări din aceeași piesă?<br>Încarcă-le aici.</h2><p>Selectează una sau mai multe filmări. Se încarcă pe rând; păstrează pagina deschisă până se termină transferul.</p><p class="small">Fișierul audio al piesei e opțional, dar ajută la aliniere și dă un sunet curat.</p></div>
+<div class="upload-control"><div class="cloud">↑</div><strong>Alege filmările</strong><small>MP4, MOV sau WebM · mai multe fișiere odată · max 100 MB fiecare</small><label class="btn btn-primary" for="videoFiles">Selectează clipuri</label><input id="videoFiles" type="file" accept="video/*,.mov,.m4v,.mp4,.webm" multiple><div class="files" id="fileList" aria-live="polite"></div></div></div>
+
+<div class="qr-card" id="qrCard" hidden><img id="qrImg" alt="Cod QR pentru pagina de încărcare" width="180" height="180"><div><div class="kicker">De pe telefon</div><h3>Scanează și încarcă</h3><p class="small">Deschide camera telefonului și scanează codul. Clipurile apar aici în câteva secunde.</p><p class="qr-url" id="qrUrl"></p></div></div>
+<div class="process-panel"><div class="process-col"><h3>Clipuri pentru montaj</h3><p class="small">Toate clipurile primite de server, inclusiv de pe alte telefoane. Cele încărcate de tine sunt bifate.</p><div id="serverClips" class="clip-pick"><p class="small">Se încarcă lista…</p></div><div class="row-btns"><button class="btn btn-glass btn-sm" type="button" id="checkAll">Bifează toate</button><button class="btn btn-glass btn-sm" type="button" id="refreshClips">↻ Reîmprospătează</button></div></div>
+<div class="process-col"><h3>Piesa (opțional)</h3><select id="songSelect" aria-label="Piesa oficială"><option value="">Fără piesă: aliniez clipurile între ele</option></select><label class="btn btn-glass btn-sm" for="songFile">Încarcă fișierul piesei</label><input id="songFile" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg" hidden><div id="songStatus" class="small" aria-live="polite"></div>
+<button class="btn btn-primary btn-wide" type="button" id="processBtn" disabled>Fă montajul</button><div id="jobBox" class="job" hidden aria-live="polite"><div class="job-top"><span id="jobStage">În așteptare</span><span id="jobPct">0%</span></div><div class="bar"><i id="jobBar"></i></div><div id="jobError" class="job-error" hidden></div></div></div></div></section>
+</main><footer class="wrap foot"><span class="foot-brand">crowdcut</span><span>Un montaj din clipurile filmate de public.</span><span>Hackstage 2026 · Live & Festivals</span></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const viewIds = new Set(['cum-merge', 'montaj', 'upload']);
+const nav = document.querySelector('.nav'), menuBtn = document.querySelector('.menu');
+function showAppView(id) {
+  const target = id === 'top' || id === 'home' ? 'home' : id;
+  if (target !== 'home' && !viewIds.has(target)) return;
+  document.body.classList.toggle('app-view', target !== 'home');
+  document.querySelectorAll('main>section').forEach(s => s.classList.toggle('active-view', s.id === target));
+  document.querySelectorAll('.nav a').forEach(link => {
+    const active = link.getAttribute('href') === '#' + target;
+    link.classList.toggle('current', active);
+    if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
+  });
+  nav.classList.remove('is-open'); menuBtn.setAttribute('aria-expanded', 'false');
+  window.scrollTo({top: 0});
+  if (target === 'upload') { loadClips(); loadSongs(); loadQr(); }
+}
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link) return;
+  const id = link.getAttribute('href').slice(1);
+  if (id === 'top' || viewIds.has(id)) { e.preventDefault(); showAppView(id); }
+});
+document.querySelectorAll('[data-appback]').forEach(b => b.addEventListener('click', () => showAppView('home')));
+menuBtn.addEventListener('click', () => menuBtn.setAttribute('aria-expanded', String(nav.classList.toggle('is-open'))));
+
+const $ = id => document.getElementById(id);
+const toast = $('toast'); let toastTimer;
+function say(s) { toast.textContent = s; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('show'), 3500); }
+const shortName = f => (f || '').replace(/^\d{6}-[0-9a-f]{8}_/, '');
+const fmt = t => { const m = Math.floor(t / 60), s = t - m * 60; return String(m).padStart(2, '0') + ':' + s.toFixed(1).padStart(4, '0'); };
+async function api(url, opts) {
+  const r = await fetch(url, opts);
+  let body = null; try { body = await r.json(); } catch (_) {}
+  if (!r.ok) throw new Error((body && (typeof body.detail === 'string' ? body.detail : 'Cerere invalidă.')) || `Eroare ${r.status}`);
+  return body;
+}
+
+// ---------- upload (POST /upload), one file at a time, per-file progress and errors
+const MAX_MB = 100, mine = new Set(), queue = []; let uploading = false;
+const input = $('videoFiles'), list = $('fileList');
+input.addEventListener('change', () => { for (const f of input.files) addFile(f); input.value = ''; runQueue(); });
+function addFile(file) {
+  const el = document.createElement('div'); el.className = 'file-row';
+  el.innerHTML = '<span class="fname"></span><em>în așteptare</em><div class="bar"><i></i></div>';
+  el.querySelector('.fname').textContent = file.name; list.append(el);
+  const item = {file, el, st: el.querySelector('em'), bar: el.querySelector('.bar i')};
+  if (file.size > MAX_MB * 1024 * 1024) return failFile(item, `prea mare (max ${MAX_MB} MB)`, false);
+  queue.push(item);
+}
+function failFile(item, msg, retry = true) {
+  item.el.classList.add('fail'); item.st.textContent = msg; item.bar.style.width = '100%';
+  if (retry && !item.el.querySelector('.retry')) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'retry'; b.textContent = 'Reîncearcă';
+    b.onclick = () => { b.remove(); item.el.classList.remove('fail'); item.st.textContent = 'în așteptare'; item.bar.style.width = '0'; queue.push(item); runQueue(); };
+    item.el.append(b);
+  }
+}
+async function runQueue() {
+  if (uploading) return; uploading = true;
+  while (queue.length) await sendFile(queue.shift());
+  uploading = false; loadClips();
+}
+function sendFile(item) {
+  return new Promise(resolve => {
+    const xhr = new XMLHttpRequest(), form = new FormData();
+    form.append('file', item.file, item.file.name);
+    xhr.open('POST', '/upload'); xhr.timeout = 10 * 60 * 1000;
+    xhr.upload.onprogress = e => { if (e.lengthComputable) { const p = e.loaded / e.total * 100; item.st.textContent = Math.round(p) + '%'; item.bar.style.width = p + '%'; } };
+    xhr.onload = () => {
+      if (xhr.status === 201) {
+        const r = JSON.parse(xhr.responseText); mine.add(r.file);
+        item.el.classList.add('done'); item.st.textContent = 'încărcat ✓'; item.bar.style.width = '100%';
+      } else {
+        let msg = 'eroare ' + xhr.status; try { msg = JSON.parse(xhr.responseText).detail || msg; } catch (_) {}
+        failFile(item, msg, xhr.status >= 500);
+      }
+      resolve();
+    };
+    xhr.onerror = () => { failFile(item, 'fără conexiune'); resolve(); };
+    xhr.ontimeout = () => { failFile(item, 'a durat prea mult'); resolve(); };
+    item.st.textContent = '0%'; xhr.send(form);
+  });
+}
+
+// ---------- clip + song pickers
+async function loadClips() {
+  const box = $('serverClips');
+  const checked = new Set([...box.querySelectorAll('input:checked')].map(i => i.value));
+  try {
+    const {clips} = await api('/uploads');
+    if (!clips.length) { box.innerHTML = '<p class="small">Niciun clip încărcat încă.</p>'; updateBtn(); return; }
+    box.innerHTML = '';
+    for (const c of clips.slice().reverse()) {
+      const lab = document.createElement('label'); lab.className = 'clip-item';
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = c.file;
+      cb.checked = checked.has(c.file) || mine.has(c.file); cb.onchange = updateBtn;
+      const name = document.createElement('span'); name.textContent = shortName(c.file);
+      const meta = document.createElement('small'); meta.textContent = (c.bytes / 1048576).toFixed(1) + ' MB' + (mine.has(c.file) ? ' · tu' : '');
+      lab.append(cb, name, meta); box.append(lab);
+    }
+  } catch (e) { box.innerHTML = ''; const p = document.createElement('p'); p.className = 'small err'; p.textContent = 'Nu pot citi lista: ' + e.message; box.append(p); }
+  updateBtn();
+}
+$('refreshClips').onclick = loadClips;
+$('checkAll').onclick = () => { document.querySelectorAll('#serverClips input').forEach(b => { b.checked = true; }); updateBtn(); };
+// on the laptop screen, new clips from phones show up by themselves
+setInterval(() => { if (!busy && !uploading && document.querySelector('#upload.active-view')) loadClips(); }, 4000);
+
+// QR code: only on the laptop (localhost) and only when tools/tunnel.py is running
+const onLaptop = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+async function loadQr() {
+  if (!onLaptop) return;
+  try {
+    const {url} = await api('/public-url');
+    $('qrCard').hidden = !url;
+    if (url) { $('qrImg').src = '/qr.svg?u=' + encodeURIComponent(url); $('qrUrl').textContent = url.replace('https://', ''); }
+  } catch (_) { $('qrCard').hidden = true; }
+}
+const selected = () => [...document.querySelectorAll('#serverClips input:checked')].map(i => i.value);
+let busy = false;
+function updateBtn() { const n = selected().length; const b = $('processBtn'); b.disabled = busy || !n; b.textContent = busy ? 'Se face montajul…' : n ? `Fă montajul (${n} ${n === 1 ? 'clip' : 'clipuri'})` : 'Fă montajul'; }
+
+async function loadSongs(pick) {
+  const sel = $('songSelect'), keep = pick || sel.value;
+  try {
+    const {songs} = await api('/songs');
+    sel.length = 1;
+    for (const s of songs.slice().reverse()) sel.add(new Option(shortName(s.file), s.file));
+    sel.value = [...sel.options].some(o => o.value === keep) ? keep : '';
+  } catch (_) {}
+}
+$('songFile').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  const st = $('songStatus'); st.textContent = 'Se încarcă piesa…'; st.className = 'small';
+  const form = new FormData(); form.append('file', f, f.name);
+  try { const r = await api('/songs', {method: 'POST', body: form}); st.textContent = 'Piesa e încărcată ✓'; loadSongs(r.file); }
+  catch (err) { st.textContent = 'Piesa nu s-a încărcat: ' + err.message; st.className = 'small err'; }
+});
+
+// ---------- processing (POST /process + GET /jobs/{id})
+const STAGES = {queued: 'În așteptare', sync: 'Aliniez clipurile după sunet', analyze: 'Verific claritatea și stabilitatea', choose: 'Aleg unghiurile', render: 'Randez clipul vertical', done: 'Gata'};
+$('processBtn').onclick = async () => {
+  const clips = selected(); if (!clips.length) return;
+  busy = true; updateBtn();
+  $('jobBox').hidden = false; $('jobError').hidden = true; setJob('queued', 0);
+  try {
+    const {job_id} = await api('/process', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({clips, song: $('songSelect').value || null})});
+    pollJob(job_id);
+  } catch (e) { jobFailed(e.message); }
+};
+function setJob(stage, frac) { $('jobStage').textContent = STAGES[stage] || stage; $('jobPct').textContent = Math.round(frac * 100) + '%'; $('jobBar').style.width = frac * 100 + '%'; }
+function jobFailed(msg) { busy = false; updateBtn(); const e = $('jobError'); e.hidden = false; e.textContent = msg + ' Poți încerca din nou.'; $('jobStage').textContent = 'Montajul nu s-a făcut'; }
+async function pollJob(id) {
+  let fails = 0;
+  for (;;) {
+    await new Promise(r => setTimeout(r, 800));
+    let j;
+    try { j = await api('/jobs/' + id); fails = 0; }
+    catch (e) { if (++fails >= 5) return jobFailed('Am pierdut legătura cu serverul.'); continue; }
+    setJob(j.stage, j.progress);
+    if (j.status === 'error') return jobFailed(j.error || 'Montajul a eșuat.');
+    if (j.status === 'done') { busy = false; updateBtn(); showResult(id, j); say('Montajul e gata.'); showAppView('montaj'); return; }
+  }
+}
+
+// ---------- result: real timeline, scores, video
+const STATUS_TXT = {unmatched: 'nu s-a potrivit cu piesa sau cu celelalte clipuri', silent: 'nu are sunet', no_audio: 'nu are pistă audio', error: 'fișierul nu a putut fi citit'};
+function showResult(id, job) {
+  const r = job.result;
+  $('montajEmpty').hidden = true; $('montajResult').hidden = false;
+  $('montajLead').textContent = `Montaj din ${r.clips.filter(c => c.used_s > 0).length} clipuri, ${r.duration_s.toFixed(1)} s. ` + (r.reference === 'song' ? 'Aliniat după piesa încărcată; sunetul e al piesei.' : 'Aliniat între clipuri; sunetul e din clipul ales.');
+  const v = $('resultVideo'); v.src = job.video_url; $('resultDownload').href = job.video_url;
+  $('resultDims').textContent = '9:16 · ' + fmt(r.duration_s);
+  $('resultTimings').textContent = `procesat în ${r.timings.total.toFixed(1)} s`;
+  $('resultMeta').textContent = `Tăieturile cad ${r.grid === 'beats' ? 'pe ritmul piesei' : 'la intervale fixe de 2 s'}. ${r.segments.length} ${r.segments.length === 1 ? 'segment' : 'segmente'}.`;
+
+  const placed = r.clips.filter(c => c.status === 'ok');
+  const covered = r.windows.filter(w => Object.keys(w.scores).length);
+  const lo = Math.min(...r.windows.map(w => w.t0)), hi = Math.max(...r.windows.map(w => w.t1)), span = Math.max(hi - lo, 0.001);
+  const tl = $('timeline'); tl.innerHTML = '';
+  placed.forEach(c => {
+    const row = document.createElement('div'); row.className = 'track';
+    const lab = document.createElement('label'); lab.textContent = shortName(c.file); lab.title = c.file;
+    const line = document.createElement('div'); line.className = 'trackline real';
+    for (const w of covered) {
+      const m = w.scores[c.file]; if (!m) continue;
+      const b = document.createElement('button'); b.type = 'button';
+      b.className = w.chosen === c.file ? 'best' : 'on';
+      b.style.left = ((w.t0 - lo) / span * 100) + '%'; b.style.width = ((w.t1 - w.t0) / span * 100) + '%';
+      const label = `${fmt(w.t0)}–${fmt(w.t1)} · ${shortName(c.file)}: scor ${m.score.toFixed(2)} (claritate ${m.sharpness_n.toFixed(2)}, stabilitate ${m.stability_n.toFixed(2)})${w.chosen === c.file ? ' · ales' : ''}`;
+      b.title = label; b.setAttribute('aria-label', label);
+      b.onclick = () => { $('scoreDetail').textContent = label; };
+      line.append(b);
+    }
+    row.append(lab, line); tl.append(row);
+  });
+  const axis = document.createElement('div'); axis.className = 'axis'; axis.innerHTML = `<span>${fmt(lo)}</span><span>${fmt(hi)}</span>`; tl.append(axis);
+  $('scoreDetail').textContent = 'Atinge un segment ca să vezi scorurile.';
+
+  const segs = $('segments'); segs.innerHTML = '<h3>Segmentele montajului</h3>';
+  let outT = 0;
+  for (const s of r.segments) {
+    const ws = r.windows.filter(w => w.chosen === s.file && w.t0 >= s.t0 - 1e-6 && w.t1 <= s.t1 + 1e-6);
+    const avg = k => ws.reduce((a, w) => a + w.scores[s.file][k], 0) / Math.max(ws.length, 1);
+    const row = document.createElement('div'); row.className = 'seg-row';
+    const len = s.t1 - s.t0;
+    row.innerHTML = '<span class="seg-time"></span><b></b><span class="seg-score"></span>';
+    row.children[0].textContent = `${fmt(outT)}–${fmt(outT + len)}`;
+    row.children[1].textContent = shortName(s.file);
+    row.children[2].textContent = `scor ${avg('score').toFixed(2)} · claritate ${avg('sharpness_n').toFixed(2)} · stabilitate ${avg('stability_n').toFixed(2)}`;
+    segs.append(row); outT += len;
+  }
+  const un = $('unused'); un.innerHTML = '';
+  const left = r.clips.filter(c => c.status !== 'ok');
+  if (left.length || r.warnings.length) {
+    un.innerHTML = '<h3>Lăsate deoparte</h3>';
+    for (const c of left) { const p = document.createElement('p'); p.textContent = `${shortName(c.file)}: ${STATUS_TXT[c.status] || c.status}`; un.append(p); }
+    for (const w of r.warnings) { const p = document.createElement('p'); p.textContent = w; un.append(p); }
+  }
+}
+</script></body></html>

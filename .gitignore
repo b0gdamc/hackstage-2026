@@ -8,6 +8,7 @@ renders/
 *.mp4
 *.mov
 !docs/**/*.mp4
+!frontend/demo/media/*.mp4
 dist/
 build/
 .DS_Store

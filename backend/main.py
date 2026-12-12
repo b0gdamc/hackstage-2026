@@ -10,6 +10,7 @@ Routes:
     POST /songs               optional official song (audio), saved to songs/
     GET  /songs               list of songs
     POST /process             start a montage job from uploaded clip names
+    GET  /jobs/latest         the most recent job (same shape as /jobs/{job_id})
     GET  /jobs/{job_id}       job status; result (segments, scores) when done
     GET  /jobs/{job_id}/video the rendered MP4 (only when the job is done)
     GET  /public-url          tunnel address (from tools/tunnel.py) or null
@@ -233,7 +234,7 @@ def process(req: ProcessRequest) -> dict:
     song = str(_resolve(SONG_DIR, SONG_EXT, req.song)) if req.song else None
     job_id = uuid.uuid4().hex[:12]
     with _jobs_lock:
-        _jobs[job_id] = {"job_id": job_id, "status": "queued", "stage": "queued", "progress": 0.0,
+        _jobs[job_id] = {"job_id": job_id, "seq": len(_jobs), "status": "queued", "stage": "queued", "progress": 0.0,
                          "clips": names, "song": req.song, "error": None, "result": None,
                          "created": datetime.now().isoformat(timespec="seconds")}
     _executor.submit(_run_job, job_id, paths, song)
@@ -248,6 +249,16 @@ def _get_job(job_id: str) -> dict:
         if job is None:
             raise HTTPException(404, "Job necunoscut.")
         return dict(job)
+
+
+@app.get("/jobs/latest")
+def latest_job() -> dict:
+    """Most recent job (any status), for the live screen and the fan's result page."""
+    with _jobs_lock:
+        if not _jobs:
+            raise HTTPException(404, "Niciun montaj încă.")
+        job_id = max(_jobs.values(), key=lambda j: j["seq"])["job_id"]
+    return job_status(job_id)
 
 
 @app.get("/jobs/{job_id}")

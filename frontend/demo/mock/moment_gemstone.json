@@ -1,0 +1,275 @@
+{
+ "_real": "pozițiile vin din sincronizarea reală a 20 de clipuri de la fani (Beach, Please! 2026); autorii sunt anonimizați",
+ "id": "gemstone",
+ "title": "Gemstone",
+ "set_id": "bp26-d5-don-toliver",
+ "duration": 158.0,
+ "clips": [
+  {
+   "id": "c01",
+   "author": "fan_01",
+   "start": 0.0,
+   "duration": 157.94,
+   "orientation": "landscape",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c01.jpg"
+  },
+  {
+   "id": "c02",
+   "author": "fan_02",
+   "start": 2.13,
+   "duration": 98.78,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c02.jpg"
+  },
+  {
+   "id": "c03",
+   "author": "fan_03",
+   "start": 3.89,
+   "duration": 85.7,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c03.jpg"
+  },
+  {
+   "id": "c04",
+   "author": "fan_04",
+   "start": 5.29,
+   "duration": 39.52,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c04.jpg"
+  },
+  {
+   "id": "c05",
+   "author": "fan_05",
+   "start": 7.83,
+   "duration": 59.95,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c05.jpg"
+  },
+  {
+   "id": "c06",
+   "author": "fan_06",
+   "start": 7.88,
+   "duration": 99.33,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c06.jpg"
+  },
+  {
+   "id": "c07",
+   "author": "fan_07",
+   "start": 13.13,
+   "duration": 32.16,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c07.jpg"
+  },
+  {
+   "id": "c08",
+   "author": "fan_08",
+   "start": 13.31,
+   "duration": 16.46,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c08.jpg"
+  },
+  {
+   "id": "c09",
+   "author": "fan_09",
+   "start": 44.8,
+   "duration": 99.89,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c09.jpg"
+  },
+  {
+   "id": "c10",
+   "author": "fan_10",
+   "start": 59.13,
+   "duration": 87.56,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c10.jpg"
+  },
+  {
+   "id": "c11",
+   "author": "fan_11",
+   "start": 60.31,
+   "duration": 27.82,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c11.jpg"
+  },
+  {
+   "id": "c12",
+   "author": "fan_12",
+   "start": 64.33,
+   "duration": 47.58,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c12.jpg"
+  },
+  {
+   "id": "c13",
+   "author": "fan_13",
+   "start": 68.81,
+   "duration": 28.65,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c13.jpg"
+  },
+  {
+   "id": "c14",
+   "author": "fan_14",
+   "start": 68.94,
+   "duration": 29.75,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c14.jpg"
+  },
+  {
+   "id": "c15",
+   "author": "fan_15",
+   "start": 72.57,
+   "duration": 26.31,
+   "orientation": "landscape",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c15.jpg"
+  },
+  {
+   "id": "c16",
+   "author": "fan_16",
+   "start": 74.42,
+   "duration": 79.81,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c16.jpg"
+  },
+  {
+   "id": "c17",
+   "author": "fan_17",
+   "start": 75.99,
+   "duration": 20.94,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c17.jpg"
+  },
+  {
+   "id": "c18",
+   "author": "fan_18",
+   "start": 80.72,
+   "duration": 18.99,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c18.jpg"
+  },
+  {
+   "id": "c19",
+   "author": "fan_19",
+   "start": 116.27,
+   "duration": 25.45,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c19.jpg"
+  },
+  {
+   "id": "c20",
+   "author": "fan_20",
+   "start": 136.16,
+   "duration": 21.83,
+   "orientation": "portrait",
+   "video_url": null,
+   "thumb_url": "media/thumbs/c20.jpg"
+  }
+ ],
+ "rejected_count": 10,
+ "rejected_reason_example": "nu se potrivește cu niciun alt clip (alt moment din set)",
+ "density": [
+  {
+   "t0": 0,
+   "t1": 10,
+   "phones": 3
+  },
+  {
+   "t0": 10,
+   "t1": 20,
+   "phones": 8
+  },
+  {
+   "t0": 20,
+   "t1": 30,
+   "phones": 8
+  },
+  {
+   "t0": 30,
+   "t1": 40,
+   "phones": 7
+  },
+  {
+   "t0": 40,
+   "t1": 50,
+   "phones": 7
+  },
+  {
+   "t0": 50,
+   "t1": 60,
+   "phones": 6
+  },
+  {
+   "t0": 60,
+   "t1": 70,
+   "phones": 9
+  },
+  {
+   "t0": 70,
+   "t1": 80,
+   "phones": 12
+  },
+  {
+   "t0": 80,
+   "t1": 90,
+   "phones": 14
+  },
+  {
+   "t0": 90,
+   "t1": 100,
+   "phones": 12
+  },
+  {
+   "t0": 100,
+   "t1": 110,
+   "phones": 6
+  },
+  {
+   "t0": 110,
+   "t1": 120,
+   "phones": 4
+  },
+  {
+   "t0": 120,
+   "t1": 130,
+   "phones": 5
+  },
+  {
+   "t0": 130,
+   "t1": 140,
+   "phones": 5
+  },
+  {
+   "t0": 140,
+   "t1": 150,
+   "phones": 4
+  },
+  {
+   "t0": 150,
+   "t1": 160,
+   "phones": 2
+  }
+ ],
+ "edit_id": "demo-ai-v1",
+ "style_profile_id": "don-toliver"
+}

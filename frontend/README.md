@@ -1,9 +1,29 @@
 # frontend
 
-`index.html` is the whole web app, served by `backend/main.py` at `/`. Design from the CrowdCut landing prototype (light glass theme).
+CrowdCut app UI, served by `backend/main.py` at `/`. Pitched as a new section of the Beach, Please! app (mock-up for the pitch). No build step, no dependencies: plain ES modules.
 
-Screens swap in place (no scroll, no URL change): home, "Cum merge", "Montajul", "Încarcă clipuri"; each has a back button. Mobile menu below 560 px.
+- `index.html`: shell with the **Spectator / Organizator** switch. Phones (< 760 px) open the spectator side, laptops the organizer side; `?rol=spectator` or `?rol=organizator` forces one. The choice is remembered.
+- `app/services.js`: the only place that decides real vs. demo data (see below).
+- `app/organizer.js`: organizer flow, desktop first (min. 1280 px).
+- `app/fan.js`: spectator flow, mobile first.
+- `app/ui.js`, `app/styles.css`: DOM helpers (text only, no HTML injection) and the light glass theme.
+- `demo/`: data and media from the UI brief (`mock/*.json`, `media/montaj_demo.mp4`, `media/thumbs/`).
+- `classic.html`: the previous single-page app (upload + montage), kept working at `/static/classic.html`.
 
-- Încarcă clipuri: multiple videos to `POST /upload` one at a time, per-file progress, error and retry; checklist of all server clips (`GET /uploads`, other phones included); optional song (`GET/POST /songs`); "Fă montajul" calls `POST /process` and polls `GET /jobs/{id}`, showing the real stage and errors.
-- Montajul: empty until a job is done; then the MP4 (`/jobs/{id}/video`), a timeline per clip from `result.windows` (chosen window vs. other candidates, tap for scores), segment list with mean scores, and clips left out with the reason.
-- The hero phone and score card are labelled "Ilustrație": they are decoration, not results.
+## Organizer flow
+Festival → Ziua 5 → Don Toliver → reaction heatmap (bar per minute, magenta = peak, song labels, hover/tap for minute details) → Gemstone → three zones: synced angle grid with one shared time slider, AI montage with cut line + scored windows + "de ce" card (artist, public, cadru, claritate, stabilitate), artist style profile. Actions: "Postează pe @beachplease" and "Trimite artistului" open a preview and a confirmation; **both are simulations, nothing leaves the page**. "Descarcă" downloads the demo MP4.
+
+Tab **Live · QR** is fully real: QR for the tunnel URL, clips arriving from phones (`GET /uploads`, refreshed every 4 s), optional song, "Fă montajul" (`POST /process`, polls `GET /jobs/{id}`), then the MP4 and a per-clip timeline with the real sharpness/stability scores.
+
+## Spectator flow
+Acasă → Încarcă (camera or gallery, concert picker, **mandatory consent checkbox** before "Trimite") → per-file progress, error and "Reîncearcă" → "Montajul tău": processing steps from the real job (`GET /jobs/latest`, polled every 2 s) → personal result: the MP4, "Unghiul tău apare de N ori", a timeline with the fan's segments in magenta, download and share. Clips uploaded from this phone are remembered in `localStorage` (`crowdcut.mine`).
+
+## Real vs. demo
+| Real (backend routes) | Demo data (`demo/mock`, labelled on screen) |
+| --- | --- |
+| upload, clip list, songs, montage job, status, MP4, QR, tunnel URL | festival lineup, set heatmap (Gemstone peak is real), Gemstone angle positions (real sync of 20 fan clips, authors anonymised), demo edit + "de ce" scores, style profile (format example), points, notifications, live banner |
+
+- The brief's `/api/...` routes do not exist; `services.js` maps each screen to an existing route or to a mock file.
+- `media/montaj_demo.mp4` is shown with "Imagini generate cu AI · artist fictiv" everywhere it appears.
+- Consent is required in the UI before upload; the demo server does not store it yet (said on screen).
+- Artist/public/cadru scores exist only in the demo edit. The live montage shows sharpness and stability only, until AI vision scoring is added.

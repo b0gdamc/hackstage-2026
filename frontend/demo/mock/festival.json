@@ -1,0 +1,191 @@
+{
+ "_mock": "lineup-ul e placeholder, în afară de Don Toliver (ziua 5, 12 iulie 2026)",
+ "festival": {
+  "name": "Beach, Please! 2026",
+  "place": "Costinești",
+  "dates": "8–12 iulie 2026"
+ },
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-08",
+   "label": "Ziua 1",
+   "artists": [
+    {
+     "id": "d1-artist-1",
+     "name": "Artist 1 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-08T20:00:00+03:00",
+     "clips_count": 77,
+     "angles_peak": 4,
+     "_mock": true
+    },
+    {
+     "id": "d1-artist-2",
+     "name": "Artist 2 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-08T21:00:00+03:00",
+     "clips_count": 114,
+     "angles_peak": 5,
+     "_mock": true
+    },
+    {
+     "id": "d1-artist-3",
+     "name": "Artist 3 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-08T22:00:00+03:00",
+     "clips_count": 151,
+     "angles_peak": 6,
+     "_mock": true
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "date": "2026-07-09",
+   "label": "Ziua 2",
+   "artists": [
+    {
+     "id": "d2-artist-1",
+     "name": "Artist 1 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-09T20:00:00+03:00",
+     "clips_count": 77,
+     "angles_peak": 4,
+     "_mock": true
+    },
+    {
+     "id": "d2-artist-2",
+     "name": "Artist 2 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-09T21:00:00+03:00",
+     "clips_count": 114,
+     "angles_peak": 5,
+     "_mock": true
+    },
+    {
+     "id": "d2-artist-3",
+     "name": "Artist 3 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-09T22:00:00+03:00",
+     "clips_count": 151,
+     "angles_peak": 6,
+     "_mock": true
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2026-07-10",
+   "label": "Ziua 3",
+   "artists": [
+    {
+     "id": "d3-artist-1",
+     "name": "Artist 1 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-10T20:00:00+03:00",
+     "clips_count": 77,
+     "angles_peak": 4,
+     "_mock": true
+    },
+    {
+     "id": "d3-artist-2",
+     "name": "Artist 2 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-10T21:00:00+03:00",
+     "clips_count": 114,
+     "angles_peak": 5,
+     "_mock": true
+    },
+    {
+     "id": "d3-artist-3",
+     "name": "Artist 3 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-10T22:00:00+03:00",
+     "clips_count": 151,
+     "angles_peak": 6,
+     "_mock": true
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "date": "2026-07-11",
+   "label": "Ziua 4",
+   "artists": [
+    {
+     "id": "d4-artist-1",
+     "name": "Artist 1 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-11T20:00:00+03:00",
+     "clips_count": 77,
+     "angles_peak": 4,
+     "_mock": true
+    },
+    {
+     "id": "d4-artist-2",
+     "name": "Artist 2 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-11T21:00:00+03:00",
+     "clips_count": 114,
+     "angles_peak": 5,
+     "_mock": true
+    },
+    {
+     "id": "d4-artist-3",
+     "name": "Artist 3 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-11T22:00:00+03:00",
+     "clips_count": 151,
+     "angles_peak": 6,
+     "_mock": true
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "date": "2026-07-12",
+   "label": "Ziua 5",
+   "artists": [
+    {
+     "id": "d5-artist-1",
+     "name": "Artist 1 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-12T20:00:00+03:00",
+     "clips_count": 77,
+     "angles_peak": 4,
+     "_mock": true
+    },
+    {
+     "id": "d5-artist-2",
+     "name": "Artist 2 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-12T21:00:00+03:00",
+     "clips_count": 114,
+     "angles_peak": 5,
+     "_mock": true
+    },
+    {
+     "id": "d5-artist-3",
+     "name": "Artist 3 (de completat din lineup)",
+     "stage": "Main Stage",
+     "start": "2026-07-12T22:00:00+03:00",
+     "clips_count": 151,
+     "angles_peak": 6,
+     "_mock": true
+    },
+    {
+     "id": "don-toliver",
+     "set_id": "bp26-d5-don-toliver",
+     "name": "Don Toliver",
+     "stage": "Main Stage",
+     "start": "2026-07-12T22:10:00+03:00",
+     "end": "2026-07-12T23:25:00+03:00",
+     "clips_count": 312,
+     "angles_peak": 14,
+     "peak_moment": "Gemstone"
+    }
+   ]
+  }
+ ]
+}

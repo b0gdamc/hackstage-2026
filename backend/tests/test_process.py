@@ -99,3 +99,13 @@ def test_job_error_is_reported(app_env):
 def test_song_upload_rejects_non_audio(app_env):
     c, _, _ = app_env
     assert c.post("/songs", files={"file": ("x.mp3", b"hello world, not audio", "audio/mpeg")}).status_code == 415
+
+
+def test_latest_job_is_the_newest(app_env):
+    c, _, _ = app_env
+    junk = b"\x00\x00\x00\x18ftypmp42" + b"\x00" * 200
+    name = c.post("/upload", files={"file": ("junk2.mp4", junk, "video/mp4")}).json()["file"]
+    jid = c.post("/process", json={"clips": [name]}).json()["job_id"]
+    wait(c, jid)
+    latest = c.get("/jobs/latest").json()
+    assert latest["job_id"] == jid and name in latest["clips"]

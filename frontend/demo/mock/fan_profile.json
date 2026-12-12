@@ -1,0 +1,59 @@
+{
+ "_mock": true,
+ "handle": "fan_07",
+ "points": 320,
+ "rank_tonight": 14,
+ "history": [
+  {
+   "what": "Clip sincronizat · Gemstone",
+   "points": 50
+  },
+  {
+   "what": "Unghiul tău a fost ales în montajul oficial",
+   "points": 200
+  },
+  {
+   "what": "Clip sincronizat · E85",
+   "points": 50
+  },
+  {
+   "what": "Bonus prima încărcare",
+   "points": 20
+  }
+ ],
+ "perks": [
+  {
+   "title": "Acces cu 24 h mai devreme la bilete 2027",
+   "cost": 500
+  },
+  {
+   "title": "-20% la merch",
+   "cost": 300
+  },
+  {
+   "title": "Intră la tragerea pentru meet & greet",
+   "cost": 1000
+  }
+ ],
+ "uploads": [
+  {
+   "id": "u1",
+   "moment": "Gemstone · Don Toliver",
+   "status": "synced",
+   "angles": 19,
+   "used_official": true,
+   "thumb_url": "media/thumbs/c07.jpg"
+  },
+  {
+   "id": "u2",
+   "moment": "E85 · Don Toliver",
+   "status": "processing"
+  },
+  {
+   "id": "u3",
+   "moment": "—",
+   "status": "rejected",
+   "reason": "nu l-am putut potrivi cu niciun set"
+  }
+ ]
+}

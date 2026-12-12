@@ -1,0 +1,326 @@
+{
+ "_real": "montaj real produs de CrowdCut pe clipurile demo generate cu AI (artist fictiv)",
+ "id": "demo-ai-v1",
+ "video_url": "media/montaj_demo.mp4",
+ "aspect": "9:16",
+ "shots": [
+  {
+   "clip": "D",
+   "t0": 0.0,
+   "t1": 5.58,
+   "why": "Artist centrat, ecran neon simetric, fum luminos frumos"
+  },
+  {
+   "clip": "B",
+   "t0": 5.58,
+   "t1": 9.296,
+   "why": "Artist centrat, ecran roz-albastru vibrant, fum și reflectoare"
+  },
+  {
+   "clip": "A",
+   "t0": 9.296,
+   "t1": 11.153,
+   "why": "Artist arată spre public, mâini și telefoane ridicate"
+  },
+  {
+   "clip": "C",
+   "t0": 11.153,
+   "t1": 16.726,
+   "why": "Artist frontal zâmbind, fața clară, raze aurii deasupra"
+  },
+  {
+   "clip": "F",
+   "t0": 16.726,
+   "t1": 19.906,
+   "why": "Brațe ridicate, ploaie densă de confetti, mulțime sărind"
+  }
+ ],
+ "windows": [
+  {
+   "t0": 0.0,
+   "t1": 1.865,
+   "chosen": "D",
+   "peak": false,
+   "scores": {
+    "D": {
+     "total": 7.71,
+     "artist": 6,
+     "public": 7,
+     "cadru": 7,
+     "claritate": 10.0,
+     "stabilitate": 9.8,
+     "motiv": "Artist în stânga, fum și raze calde, telefoane ridicate"
+    }
+   }
+  },
+  {
+   "t0": 1.865,
+   "t1": 3.723,
+   "chosen": "D",
+   "peak": false,
+   "scores": {
+    "D": {
+     "total": 7.35,
+     "artist": 6,
+     "public": 6,
+     "cadru": 6,
+     "claritate": 9.9,
+     "stabilitate": 9.8,
+     "motiv": "Artist central mic, raze diagonale, public cu telefoane"
+    }
+   }
+  },
+  {
+   "t0": 3.723,
+   "t1": 5.58,
+   "chosen": "D",
+   "peak": false,
+   "scores": {
+    "B": {
+     "total": 7.66,
+     "artist": 6,
+     "public": 7,
+     "cadru": 7,
+     "claritate": 9.8,
+     "stabilitate": 9.7,
+     "motiv": "Artist cu braț ridicat, lumini calde, telefoane ridicate în public"
+    },
+    "D": {
+     "total": 7.98,
+     "artist": 7,
+     "public": 6,
+     "cadru": 8,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "motiv": "Artist centrat, ecran neon simetric, fum luminos frumos"
+    }
+   }
+  },
+  {
+   "t0": 5.58,
+   "t1": 7.438,
+   "chosen": "B",
+   "peak": true,
+   "scores": {
+    "A": {
+     "total": 7.02,
+     "artist": 7,
+     "public": 4,
+     "cadru": 7,
+     "claritate": 8.4,
+     "stabilitate": 9.8,
+     "motiv": "Artist întreg, mai mic, reflector puternic în spate, câteva capete"
+    },
+    "B": {
+     "total": 7.87,
+     "artist": 7,
+     "public": 6,
+     "cadru": 8,
+     "claritate": 9.7,
+     "stabilitate": 9.8,
+     "motiv": "Artist centrat, ecran roz-albastru vibrant, fum și reflectoare"
+    },
+    "D": {
+     "total": 7.76,
+     "artist": 6,
+     "public": 7,
+     "cadru": 7,
+     "claritate": 10.0,
+     "stabilitate": 9.8,
+     "motiv": "Artist dreapta, mâini și telefoane multe, lumini roz"
+    }
+   }
+  },
+  {
+   "t0": 7.438,
+   "t1": 9.296,
+   "chosen": "B",
+   "peak": true,
+   "scores": {
+    "A": {
+     "total": 7.62,
+     "artist": 8,
+     "public": 5,
+     "cadru": 8,
+     "claritate": 8.2,
+     "stabilitate": 9.7,
+     "motiv": "Artist apropiat cu microfon, confetti, mâini ridicate jos"
+    },
+    "B": {
+     "total": 7.73,
+     "artist": 6,
+     "public": 7,
+     "cadru": 7,
+     "claritate": 9.8,
+     "stabilitate": 9.8,
+     "motiv": "Artist cu microfon spre public, confetti, mulțime filmând"
+    },
+    "E": {
+     "total": -2.86,
+     "artist": 0,
+     "public": 0,
+     "cadru": 2,
+     "claritate": 0.0,
+     "stabilitate": 4.2,
+     "motiv": "Mai mult negru, doar lumini de scenă estompate jos"
+    }
+   }
+  },
+  {
+   "t0": 9.296,
+   "t1": 11.153,
+   "chosen": "A",
+   "peak": true,
+   "scores": {
+    "A": {
+     "total": 7.95,
+     "artist": 8,
+     "public": 6,
+     "cadru": 8,
+     "claritate": 8.6,
+     "stabilitate": 9.8,
+     "motiv": "Artist arată spre public, mâini și telefoane ridicate"
+    },
+    "E": {
+     "total": 1.17,
+     "artist": 6,
+     "public": 6,
+     "cadru": 6,
+     "claritate": 0.6,
+     "stabilitate": 5.9,
+     "motiv": "Artiști cu microfon, hexagoane neon, mâini ridicate în față"
+    }
+   }
+  },
+  {
+   "t0": 11.153,
+   "t1": 13.011,
+   "chosen": "C",
+   "peak": true,
+   "scores": {
+    "A": {
+     "total": 8.04,
+     "artist": 9,
+     "public": 6,
+     "cadru": 7,
+     "claritate": 8.7,
+     "stabilitate": 9.7,
+     "motiv": "Braț întins spre mulțime, reflector orbitor lângă cap"
+    },
+    "C": {
+     "total": 7.29,
+     "artist": 7,
+     "public": 6,
+     "cadru": 6,
+     "claritate": 7.9,
+     "stabilitate": 9.8,
+     "motiv": "Artist din profil, braț ridicat, contralumină puternică, mâini în față"
+    },
+    "E": {
+     "total": -0.31,
+     "artist": 4,
+     "public": 5,
+     "cadru": 4,
+     "claritate": 0.0,
+     "stabilitate": 4.2,
+     "motiv": "Artiști mici, imagine încețoșată, suprapusă, public vag jos"
+    }
+   }
+  },
+  {
+   "t0": 13.011,
+   "t1": 14.868,
+   "chosen": "C",
+   "peak": false,
+   "scores": {
+    "C": {
+     "total": 7.82,
+     "artist": 8,
+     "public": 6,
+     "cadru": 7,
+     "claritate": 8.1,
+     "stabilitate": 9.8,
+     "motiv": "Artist central cu mâna sus, fum roz, telefoane ridicate"
+    },
+    "E": {
+     "total": 0.34,
+     "artist": 5,
+     "public": 7,
+     "cadru": 6,
+     "claritate": 0.0,
+     "stabilitate": 2.7,
+     "motiv": "Siluete de fani cu mâini sus, artiști în dreapta"
+    },
+    "F": {
+     "total": 6.26,
+     "artist": 1,
+     "public": 9,
+     "cadru": 8,
+     "claritate": 7.6,
+     "stabilitate": 9.1,
+     "motiv": "Cuplu strigând extaziat, confetti, scena doar ca lumini îndepărtate"
+    }
+   }
+  },
+  {
+   "t0": 14.868,
+   "t1": 16.726,
+   "chosen": "C",
+   "peak": false,
+   "scores": {
+    "C": {
+     "total": 8.04,
+     "artist": 9,
+     "public": 5,
+     "cadru": 8,
+     "claritate": 8.0,
+     "stabilitate": 9.7,
+     "motiv": "Artist frontal zâmbind, fața clară, raze aurii deasupra"
+    },
+    "F": {
+     "total": 6.09,
+     "artist": 1,
+     "public": 8,
+     "cadru": 7,
+     "claritate": 8.4,
+     "stabilitate": 9.4,
+     "motiv": "Cuplu zâmbind spre cameră, mâini ridicate, fum luminat"
+    }
+   }
+  },
+  {
+   "t0": 16.726,
+   "t1": 18.584,
+   "chosen": "F",
+   "peak": false,
+   "scores": {
+    "F": {
+     "total": 5.58,
+     "artist": 0,
+     "public": 6,
+     "cadru": 8,
+     "claritate": 8.5,
+     "stabilitate": 9.5,
+     "motiv": "Moment tandru între cei doi, confetti, fără scenă vizibilă"
+    }
+   }
+  },
+  {
+   "t0": 18.584,
+   "t1": 19.906,
+   "chosen": "F",
+   "peak": false,
+   "scores": {
+    "F": {
+     "total": 6.43,
+     "artist": 1,
+     "public": 10,
+     "cadru": 7,
+     "claritate": 8.7,
+     "stabilitate": 8.9,
+     "motiv": "Brațe ridicate, ploaie densă de confetti, mulțime sărind"
+    }
+   }
+  }
+ ]
+}

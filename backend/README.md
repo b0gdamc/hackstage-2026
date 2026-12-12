@@ -54,6 +54,7 @@ Jobs run one at a time in a background thread. Job state is in memory: a restart
 | GET | `/songs` | | `{songs: [{file, bytes}]}` |
 | POST | `/process` | JSON `{clips: [file, ...], song: file or null}`, names from `/uploads` and `/songs`, max 12 clips | `202 {job_id, status: "queued"}`; `400` bad name or empty list, `404` unknown file |
 | GET | `/jobs/{job_id}` | | job object (below); `404` unknown |
+| GET | `/jobs/latest` | | newest job, same shape (used by the fan result screen and the Live screen); `404` none yet |
 | GET | `/jobs/{job_id}/video` | | `video/mp4` when done, else `404` |
 | GET | `/public-url` | | `{url}`: tunnel address from `tunnel_url.txt`, or `null` |
 | GET | `/qr.svg` | | QR code (SVG) of that address; `404` when no tunnel |
