@@ -22,12 +22,12 @@ XF = 0.28  # crossfade length between shots
 SHOTS = [
     ("g_intro.webm", 1.08, 7.35, 1.0, 0.00, None),
     ("home.webm", 2.3, 14.6, 1.3, 0.035, "fade"),
-    ("upload.webm", 0.9, 14.0, 1.42, 0.035, "slideleft"),
+    ("upload.webm", 0.9, 13.5, 1.42, 0.035, "slideleft"),
     ("g_sync.webm", 0.90, 6.45, 1.0, 0.0, "fade"),
     ("moment.webm", 2.0, 10.0, 1.2, 0.03, "slideleft"),
     ("moment.webm", 10.0, 17.6, 1.3, 0.03, None),
     ("moment.webm", 17.6, 29.8, 1.45, 0.03, None),
-    ("org.webm", 1.0, 15.6, 1.45, 0.035, "slideleft"),
+    ("org.webm", 1.0, 16.4, 1.45, 0.035, "slideleft"),
     ("g_outro.webm", 0.93, 8.2, 1.0, 0.0, "fade"),
 ]
 
@@ -214,9 +214,11 @@ def render():
         args += ["-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(RAW / f)]
     args += ["-i", str(music)]
     framed = [i for i, sh in enumerate(SHOTS) if sh[4]]
-    args += ["-loop", "1", "-i", str(mask)]
-    MI = len(SHOTS) + 1
-    parts = [f"[{MI}:v]format=gray," + "split=" + str(len(framed)) + "".join(f"[m{i}]" for i in framed)]
+    mask_in = {}
+    for i in framed:
+        mask_in[i] = len(SHOTS) + 1 + len(mask_in)
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur(SHOTS[i]) + 0.5:.3f}", "-i", str(mask)]
+    parts = []
     for i, (f, a, b, sp, push, tr) in enumerate(SHOTS):
         d = dur(SHOTS[i])
         chain = f"[{i}:v]setpts=(PTS-STARTPTS)/{sp},fps={FPS},format=yuv420p"
@@ -225,7 +227,7 @@ def render():
                       f"crop=1920:1080:(iw-1920)/2:(ih-1080)/2")
         if push:
             chain += (f",split[a{i}][b{i}];[a{i}]scale=480:270,boxblur=12:2,eq=brightness=-0.28:saturation=1.3,scale=1920:1080[bg{i}];"
-                      f"[b{i}]scale={SW}:{SH}:flags=lanczos,format=rgba[s{i}];[m{i}]trim=duration={d:.3f}[mm{i}];[s{i}][mm{i}]alphamerge[r{i}];"
+                      f"[b{i}]scale={SW}:{SH}:flags=lanczos,format=rgba[s{i}];[{mask_in[i]}:v]format=gray,trim=duration={d:.3f}[mm{i}];[s{i}][mm{i}]alphamerge[r{i}];"
                       f"[bg{i}][r{i}]overlay={SX}:{SY}:shortest=1,format=yuv420p")
         chain += f",setsar=1,trim=duration={d:.3f},setpts=PTS-STARTPTS,settb=1/{FPS}[v{i}]"
         parts.append(chain)
