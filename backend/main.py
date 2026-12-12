@@ -314,4 +314,13 @@ def index() -> FileResponse:
     return FileResponse(FRONTEND_DIR / "index.html")
 
 
+@app.get("/bp")
+def bp_mock() -> FileResponse:
+    """Macheta site-ului Beach, Please! cu tab-ul CrowdCut (doar CrowdCut e funcțional)."""
+    return FileResponse(FRONTEND_DIR / "bp.html")
+
+
+REGIZOR_DATA = ROOT / "regizor" / "data"
+if REGIZOR_DATA.is_dir():  # montajele și editurile regizorului AI (Ye, Bruno Mars), doar citire
+    app.mount("/regizor", StaticFiles(directory=REGIZOR_DATA), name="regizor")
 app.mount("/static", StaticFiles(directory=FRONTEND_DIR), name="static")

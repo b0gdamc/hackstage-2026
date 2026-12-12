@@ -27,3 +27,11 @@ Acasă → Încarcă (camera or gallery, concert picker, **mandatory consent che
 - `media/montaj_demo.mp4` is shown with "Imagini generate cu AI · artist fictiv" everywhere it appears.
 - Consent is required in the UI before upload; the demo server does not store it yet (said on screen).
 - Artist/public/cadru scores exist only in the demo edit. The live montage shows sharpness and stability only, until AI vision scoring is added.
+
+## Macheta Beach, Please! × CrowdCut (`/bp`)
+`bp.html` + `bp/`: site-ul Beach, Please! reconstruit ca decor (bara de sus, hero, line-up, pass-uri, VIP, FAQ), cu un tab nou **CrowdCut** în meniu. Doar tab-ul CrowdCut funcționează; restul arată un toast „machetă”. Nu folosește codul, logo-ul sau imaginile lor, e marcată „machetă de concept” și `noindex`.
+
+- Acasă: hero cu montajul nostru APT în tentă verde, plus o bandă „NOU · CrowdCut”.
+- `#crowdcut`: ce e CrowdCut, cum funcționează, momentele montate (Bruno Mars APT., Ye Homecoming, Ye Clique) din `regizor/data` (servit de backend la `/regizor`).
+- `#crowdcut/<moment>`: player cu Montaj multi-unghi / Postare @beachplease / Pentru artist, linia de timp cu telefonul ales și „de ce unghiul ăsta” sincronizat cu video, stilul artistului, descrierea postării, mesajul pentru artist, creditele fanilor. „Postează” și „Trimite artistului” sunt simulări.
+- „Urcă clipul tău” și „Consola organizatorului” duc în aplicația reală (`/?rol=spectator`, `/?rol=organizator`).

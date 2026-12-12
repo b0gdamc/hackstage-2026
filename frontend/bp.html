@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070a07">
+<title>Beach, Please! × CrowdCut · machetă de concept</title>
+<link rel="stylesheet" href="/static/bp/bp.css">
+</head>
+<body>
+<!--
+  Machetă de concept pentru pitch-ul CrowdCut la Hackstage 2026: arată unde ar sta CrowdCut în site/aplicația
+  Beach, Please!. Restul paginii e reconstruit doar ca decor și nu face nimic (fără bilete, cont sau formulare).
+  Nu e site-ul oficial și nu folosește codul, logo-ul sau imaginile lor.
+-->
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Meniu principal">
+    <a class="logo" href="#acasa" aria-label="Beach, Please! (machetă), acasă">
+      <span class="logo-t">BEACH,<br>PLEASE!</span><span class="logo-tri" aria-hidden="true"></span>
+    </a>
+    <ul class="links">
+      <li><a href="#" data-inert>Tickets</a></li>
+      <li><a href="#" data-inert>Line-up</a></li>
+      <li><a href="#" data-inert>VIP</a></li>
+      <li><a href="#" data-inert>Camping</a></li>
+      <li><a href="#" data-inert>Need to know <i class="chev"></i></a></li>
+      <li><a href="#" data-inert>Discover <i class="chev"></i></a></li>
+      <li><a href="#" data-inert>My ticket <i class="chev"></i></a></li>
+      <li><a href="#crowdcut" class="cc-link" data-nav="crowdcut">CrowdCut <span class="new">NOU</span></a></li>
+    </ul>
+    <span class="spacer"></span>
+    <a href="#" class="acct" data-inert aria-label="Contul meu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+    <a href="#" class="btn-green small" data-inert>TICKETS</a>
+    <button class="burger" type="button" aria-label="Deschide meniul" aria-expanded="false"><i></i><i></i></button>
+  </nav>
+  <div class="mobile-menu" hidden>
+    <a href="#crowdcut" class="cc-link" data-nav="crowdcut">CrowdCut <span class="new">NOU</span></a>
+    <a href="#" data-inert>Tickets</a><a href="#" data-inert>Line-up</a><a href="#" data-inert>VIP</a>
+    <a href="#" data-inert>Camping</a><a href="#" data-inert>Need to know</a><a href="#" data-inert>Discover</a>
+    <a href="#" data-inert>My ticket</a>
+  </div>
+</header>
+
+<!-- ======================================================= ACASĂ (decor) -->
+<main id="view-acasa" class="view">
+  <section class="hero">
+    <video class="hero-vid" src="/regizor/events/apt/out/montaj.mp4" autoplay muted loop playsinline preload="auto"></video>
+    <div class="hero-tint"></div>
+    <div class="hero-in">
+      <p class="hero-meta">7–11 JULY 2027 <span class="tri-s"></span> NIBIRU, COSTINEȘTI, ROMANIA</p>
+      <h1 class="hero-h">THE WORLD’S <em>LARGEST</em><br>HIP-HOP FESTIVAL</h1>
+      <div class="hero-cta">
+        <a href="#" class="btn-green" data-inert>GET TICKETS · FROM €189</a>
+        <a href="#" class="countdown" data-inert><span class="cd-ic"></span>PRICES GO UP IN <b id="cd"></b></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cc-band" aria-label="CrowdCut, nou în Beach, Please!">
+    <div class="cc-band-in">
+      <div>
+        <p class="kicker">NOU · CROWDCUT</p>
+        <h2>CONCERTUL, FILMAT DE TINE.<br><em>MONTAT DE AI.</em></h2>
+        <p class="muted">Urcă ce ai filmat la show. Îl sincronizăm după sunet cu telefoanele din jurul tău, AI-ul alege cel mai bun unghi la fiecare moment, iar clipul tău poate ajunge pe @beachplease, cu numele tău pe el.</p>
+        <a href="#crowdcut" class="btn-green" data-nav="crowdcut">DESCOPERĂ CROWDCUT</a>
+      </div>
+      <video class="cc-band-vid" src="/regizor/events/apt/out/director/postare.mp4#t=1.6" muted loop playsinline preload="metadata"></video>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>LINE-UP 2027</h2>
+      <div class="years" role="tablist">
+        <button type="button" aria-selected="true">2027</button><button type="button">2026</button><button type="button">2025</button><button type="button">2024</button><button type="button">2023</button><button type="button">2022</button>
+      </div>
+    </div>
+    <p class="lineup" id="lineup"></p>
+    <div class="row-btns"><a href="#" class="btn-ghost" data-inert>FULL LINE-UP</a><a href="#" class="btn-ghost" data-inert>PREVIOUS EDITIONS</a></div>
+  </section>
+
+  <section class="marquee" aria-label="Already on our stages">
+    <div class="mq-track" id="mq"></div>
+  </section>
+
+  <section class="sec">
+    <h2>PICK YOUR PASS</h2>
+    <p class="muted">5-day passes for 7–11 July 2027. Every pass can be paid in up to 8 interest-free monthly installments.</p>
+    <div class="passes">
+      <div class="pass best"><span class="tag">BEST OPTION</span><h3>GOLDEN CIRCLE</h3><b class="price">€349</b><ul><li>Golden Circle area</li><li>Best view</li><li>Fast Lane</li></ul><a href="#" class="btn-green" data-inert>CHOOSE PASS</a></div>
+      <div class="pass"><h3>GENERAL ACCESS PLUS</h3><b class="price">€199</b><ul><li>Entry on all 5 days</li><li>Fast Lane</li></ul><a href="#" class="btn-ghost" data-inert>CHOOSE PASS</a></div>
+      <div class="pass"><h3>GENERAL ACCESS</h3><b class="price">€189</b><ul><li>Entry on all 5 days</li></ul><a href="#" class="btn-ghost" data-inert>CHOOSE PASS</a></div>
+    </div>
+  </section>
+
+  <section class="sec split">
+    <div class="tile"><p class="kicker">VIP &amp; ULTRA VIP</p><h3>WATCH FROM THE ELEVATED PLATFORMS</h3><p class="muted">Private bars, private restrooms, tables for your group.</p><a href="#" class="btn-ghost" data-inert>GET VIP TICKETS</a></div>
+    <div class="tile"><p class="kicker">THE BEACH, PLEASE! APP</p><h3>LINE-UP, TIMETABLE, MAP. ACUM ȘI CROWDCUT.</h3><p class="muted">Build your own schedule, get a reminder before every set, and upload what you filmed.</p><div class="row-btns"><a href="#" class="btn-ghost" data-inert>APP STORE</a><a href="#" class="btn-ghost" data-inert>GOOGLE PLAY</a></div></div>
+  </section>
+
+  <section class="sec">
+    <h2>GOOD TO KNOW</h2>
+    <div class="faq">
+      <a href="#" data-inert>When is Beach, Please! 2027?</a><a href="#" data-inert>Where is the festival?</a>
+      <a href="#" data-inert>How do I get there from abroad?</a><a href="#" data-inert>How old do I need to be?</a>
+      <a href="#" data-inert>Are tickets nominal?</a><a href="#" data-inert>Can I pay in installments?</a>
+    </div>
+  </section>
+</main>
+
+<!-- ======================================================= CROWDCUT (funcțional) -->
+<main id="view-crowdcut" class="view" hidden>
+  <section class="cc-hero">
+    <p class="kicker">NOU ÎN BEACH, PLEASE!</p>
+    <h1 class="cc-h">CROWD<em>CUT</em></h1>
+    <p class="cc-sub">Concertul, filmat din toate telefoanele publicului, montat automat de AI.</p>
+    <div class="row-btns">
+      <a class="btn-green" href="/?rol=spectator">URCĂ CLIPUL TĂU</a>
+      <a class="btn-ghost" href="/?rol=organizator">CONSOLA ORGANIZATORULUI</a>
+    </div>
+    <div class="cc-stats" id="ccStats"></div>
+  </section>
+
+  <section class="sec steps">
+    <div class="step"><b>01</b><h3>Urci ce ai filmat</h3><p class="muted">Din aplicație, după show. Voluntar, cu acordul tău.</p></div>
+    <div class="step"><b>02</b><h3>Sincronizăm după sunet</h3><p class="muted">Toate telefoanele, pe o singură linie de timp.</p></div>
+    <div class="step"><b>03</b><h3>AI-ul alege unghiul</h3><p class="muted">Clar, nemișcat, cu artistul în cadru, când se rupe publicul.</p></div>
+    <div class="step"><b>04</b><h3>Regizorul AI montează</h3><p class="muted">În stilul artistului: pentru @beachplease și pentru artist.</p></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><h2>MOMENTE MONTATE DIN PUBLIC</h2><span class="muted small">Filmări reale de fani, cu credit</span></div>
+    <div class="moments" id="moments"></div>
+  </section>
+
+  <section class="sec detail" id="detail" hidden>
+    <div class="detail-head">
+      <div><p class="kicker" id="dKicker"></p><h2 id="dTitle"></h2></div>
+      <div class="seg" role="tablist" id="dTabs"></div>
+    </div>
+    <div class="detail-grid">
+      <div class="player-col">
+        <div class="player"><video id="dVideo" controls playsinline preload="auto"></video></div>
+        <div class="tl" id="dTimeline" aria-label="Unghiurile alese, pe timp"></div>
+        <div class="tl-legend muted small" id="dLegend"></div>
+      </div>
+      <aside class="side">
+        <div class="card" id="whyCard">
+          <p class="kicker">DE CE UNGHIUL ĂSTA</p>
+          <h3 id="whyClip"></h3>
+          <p id="whyText"></p>
+          <div class="bars" id="whyBars"></div>
+          <p class="muted small" id="whyAlt"></p>
+        </div>
+        <div class="card" id="styleCard">
+          <p class="kicker">REGIZORUL AI · STILUL ARTISTULUI</p>
+          <h3 id="styleTitle"></h3>
+          <div class="swatches" id="styleSw"></div>
+          <dl class="kv" id="styleKv"></dl>
+        </div>
+      </aside>
+    </div>
+    <div class="post-grid" id="postGrid">
+      <div class="card">
+        <p class="kicker">PENTRU @BEACHPLEASE</p>
+        <p id="postDesc"></p>
+        <p class="tags" id="postTags"></p>
+        <button class="btn-green" type="button" id="btnPost">POSTEAZĂ PE @BEACHPLEASE</button>
+      </div>
+      <div class="card">
+        <p class="kicker">PENTRU ARTIST</p>
+        <p id="artistMsg"></p>
+        <button class="btn-ghost" type="button" id="btnSend">TRIMITE ARTISTULUI</button>
+      </div>
+      <div class="card">
+        <p class="kicker">DE CE A REGIZAT AȘA <span class="muted">· click pentru tot</span></p>
+        <p class="muted" id="explain"></p>
+      </div>
+    </div>
+    <div class="card credits">
+      <p class="kicker">FILMAT DE PUBLIC</p>
+      <div class="credit-list" id="creditList"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><b>Machetă de concept CrowdCut</b> pentru Hackstage 2026. Nu e site-ul oficial Beach, Please!: pagina e reconstruită doar ca decor și numai secțiunea CrowdCut funcționează. Filmările sunt clipuri publice ale fanilor, folosite cu credit, doar pentru demo.</p>
+</footer>
+<div class="concept-pill" aria-hidden="true">machetă · CrowdCut</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h3 id="mTitle"></h3>
+    <div class="modal-body">
+      <video id="mVideo" muted loop playsinline autoplay></video>
+      <div><p id="mText"></p><p class="muted small">Simulare pentru demo: nimic nu pleacă din pagină.</p></div>
+    </div>
+    <div class="row-btns"><button class="btn-green" type="button" id="mOk"></button><button class="btn-ghost" type="button" id="mCancel">ANULEAZĂ</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/static/bp/bp.js"></script>
+</body>
+</html>
