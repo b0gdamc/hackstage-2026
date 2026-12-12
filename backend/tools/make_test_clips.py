@@ -1,11 +1,16 @@
 """Generate synthetic "phone concert clips" with a known sync truth.
 
-A fake song (drums, bass, random melody) is cut into overlapping 20 s clips.
-Each clip gets its own phone-like degradation (EQ, gain, crowd noise,
-clipping) and a test-pattern video that burns in CAM n + song time, so a
-render can be checked by eye. Truth goes to truth.json.
+A fake song (drums, random melody) is cut into clips. Each clip gets its own
+phone-like degradation (EQ, gain, crowd noise, clipping) and a test-pattern
+video that burns in CAM n + song time, so a render can be checked by eye.
 
-Run from backend/:  python -m tools.make_test_clips [out_dir]
+Scenarios (used by the tests):
+  overlap   4 clips of 20 s that overlap (same moment, several angles)
+  spread    4 clips of 6 s from different parts of the song, no overlap
+  edge      overlap + a clip of another song, a silent clip, a clip with no
+            audio track, a 2 s clip
+
+Run from backend/:  python -m tools.make_test_clips [scenario] [out_dir]
 """
 from __future__ import annotations
 
@@ -24,12 +29,18 @@ from pipeline.audio import find_bin  # noqa: E402
 
 SR = 22050
 SONG_S = 45.0
-CLIP_S = 20.0
-STARTS = [1.5, 6.37, 11.81, 4.52]  # song time where each cam starts filming
 FONT = "C\\:/Windows/Fonts/arial.ttf"
 
+# (cam, song start s, duration s); start None = special clip, see EDGE_KIND
+SCENARIOS = {
+    "overlap": [(1, 1.5, 20), (2, 6.37, 20), (3, 11.81, 20), (4, 4.52, 20)],
+    "spread": [(1, 2.0, 6), (2, 12.4, 6), (3, 22.73, 6), (4, 33.1, 6)],
+}
+SCENARIOS["edge"] = SCENARIOS["overlap"] + [(5, None, 8), (6, None, 8), (7, None, 8), (8, 9.0, 2)]
+EDGE_KIND = {5: "other_song", 6: "silent", 7: "no_audio"}
 
-def make_song(rng: np.random.Generator) -> np.ndarray:
+
+def make_song(rng: np.random.Generator, tempo: float = 124) -> np.ndarray:
     n = int(SONG_S * SR)
     y = np.zeros(n)
     t = np.arange(int(0.4 * SR)) / SR
@@ -44,9 +55,8 @@ def make_song(rng: np.random.Generator) -> np.ndarray:
         if i < n:
             y[i:j] += gain * sample[: j - i]
 
-    beat = 60 / 124
-    b = 0.0
-    k = 0
+    beat = 60 / tempo
+    b, k = 0.0, 0
     while b < SONG_S:
         add(kick, b, 0.9)
         if k % 2 == 1:
@@ -88,42 +98,54 @@ def write_wav(path: str, x: np.ndarray) -> None:
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
-def make_video(wav: str, out: str, cam: int, start: float) -> None:
+def make_video(wav: str | None, out: str, cam: int, start: float | None, dur: float) -> None:
+    label = f"song %{{pts\\:hms\\:{start}}}" if start is not None else EDGE_KIND.get(cam, "")
     text = (
         f"drawtext=fontfile='{FONT}':text='CAM {cam}':x=20:y=20:fontsize=48:fontcolor=white:box=1:boxcolor=black@0.6,"
-        f"drawtext=fontfile='{FONT}':text='song %{{pts\\:hms\\:{start}}}':x=20:y=h-70:fontsize=36:fontcolor=yellow:box=1:boxcolor=black@0.6"
+        f"drawtext=fontfile='{FONT}':text='{label}':x=20:y=h-70:fontsize=36:fontcolor=yellow:box=1:boxcolor=black@0.6"
     )
-    vf = f"hue=h={cam * 80},{text}"
-    cmd = [
-        find_bin("ffmpeg"), "-v", "error", "-y",
-        "-f", "lavfi", "-i", f"testsrc2=size=640x360:rate=30:duration={CLIP_S}",
-        "-i", wav, "-vf", vf,
-        "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "128k", "-shortest", out,
-    ]
+    cmd = [find_bin("ffmpeg"), "-v", "error", "-y",
+           "-f", "lavfi", "-i", f"testsrc2=size=640x360:rate=30:duration={dur}"]
+    if wav:
+        cmd += ["-i", wav]
+    cmd += ["-vf", f"hue=h={cam * 80},{text}",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p"]
+    cmd += ["-c:a", "aac", "-b:a", "128k", "-shortest", out] if wav else ["-an", out]
     subprocess.run(cmd, check=True)
 
 
-def main(out_dir: str) -> None:
+def main(out_dir: str, scenario: str = "overlap") -> dict:
     os.makedirs(out_dir, exist_ok=True)
     rng = np.random.default_rng(7)
     song = make_song(rng)
     write_wav(os.path.join(out_dir, "song_official.wav"), song)
     truth = []
     with tempfile.TemporaryDirectory() as tmp:
-        for cam, start in enumerate(STARTS, 1):
-            i = int(start * SR)
-            seg = phone_version(song[i : i + int(CLIP_S * SR)], rng)
+        for cam, start, dur in SCENARIOS[scenario]:
             wav = os.path.join(tmp, f"cam{cam}.wav")
-            write_wav(wav, seg)
+            kind = EDGE_KIND.get(cam) if start is None else "song"
+            if kind == "song":
+                i = int(start * SR)
+                write_wav(wav, phone_version(song[i : i + int(dur * SR)], rng))
+            elif kind == "other_song":
+                other = make_song(np.random.default_rng(99), tempo=97)
+                write_wav(wav, phone_version(other[int(5 * SR) : int((5 + dur) * SR)], rng))
+            elif kind == "silent":
+                write_wav(wav, np.zeros(int(dur * SR)))
+            else:  # no_audio
+                wav = None
             name = f"cam{cam}.mp4"
-            make_video(wav, os.path.join(out_dir, name), cam, start)
-            truth.append({"file": name, "start_s": start})
-            print("wrote", name)
+            make_video(wav, os.path.join(out_dir, name), cam, start, dur)
+            truth.append({"file": name, "start_s": start, "kind": kind})
+    data = {"scenario": scenario, "song": "song_official.wav", "clips": truth}
     with open(os.path.join(out_dir, "truth.json"), "w") as f:
-        json.dump({"clips": truth}, f, indent=2)
+        json.dump(data, f, indent=2)
+    return data
 
 
 if __name__ == "__main__":
+    scenario = sys.argv[1] if len(sys.argv) > 1 else "overlap"
     here = os.path.dirname(os.path.abspath(__file__))
-    main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "..", "..", "samples", "synth"))
+    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(here, "..", "..", "samples", "synth", scenario)
+    main(out, scenario)
+    print("wrote", os.path.abspath(out))
