@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist mic pe scena circulară, stadion plin cu lumini roz",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist în galben departe pe scenă, mulțime cu brățări luminoase",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Siluetă mică pe scenă, tribune pline în întuneric",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 4,
+  "public": 2,
+  "cadru": 2,
+  "motiv": "Ecran gigant neclar, fum și lumini supraexpuse",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 8,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Ecran cu artistul cântând la microfon, geacă galbenă",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 5,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Ecran roz înclinat, artist parțial tăiat, fum",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 0,
+  "public": 1,
+  "cadru": 0,
+  "motiv": "Imagine complet mișcată, doar dâre de lumină mov",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Scenă cu figuri mici, public luminat la margine",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 2,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Dansatori minusculi pe scenă, fani aglomerați lângă rampă",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Doi artiști în alb pe scenă, tribune luminate",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiști mici jos în cadru, multe tribune",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Două siluete pe scenă, public cu telefoane aprinse",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artiști pe scenă, fani înghesuiți lângă margine",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artist în alb la marginea scenei, mâini ridicate",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Artist mic, cadru întunecat, mâini ridicate jos",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist pe marginea scenei, mulțime cu lumini roz",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 3,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artist lângă fani, stadion plin în fundal",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Mișcare bruscă, doar dâre colorate",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Neclar total, culori amestecate și scenă mov",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 8,
+  "cadru": 6,
+  "motiv": "Confetti colorate peste stadion, artist mic pe scenă",
+  "ai": true
+ }
+]

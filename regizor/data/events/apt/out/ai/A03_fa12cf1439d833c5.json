@@ -1,0 +1,58 @@
+[
+ {
+  "nr": 1,
+  "artist": 8,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Doi artiști împreună, cântăreț și cântăreață blondă, încadrare bună",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 6,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Cântăreț cu microfon, fum pe scenă, watermark vizibil",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 6,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Cântăreț gesticulând, siluete de public jos, watermark",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Cântăreț cu șapcă cântând, fum în spate, watermark",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Prim-plan cântăreț pe fundal mov, watermark peste imagine",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 5,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Cântăreț aplecat, fundal roz, tăiat jos, watermark",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artist din spate, tăiat la margine, mult roz gol",
+  "ai": true
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 6,
+  "public": 2,
+  "cadru": 6,
+  "motiv": "Doi artiști în geci galbene, ecran uriaș în spate",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 6,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Cântăreața blondă cu microfon, fum, telefon jos",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 1,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Scenă goală cu fum, artiști minusculi, telefoane",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 7,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Cântăreț cu șapcă luminat, telefon ridicat în față",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 4,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artist tăiat la margine, mult negru gol",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Blonda cu microfon, fundal roz, mână ridicată",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Blonda cântând aplecată, ecran roz, mâini din public",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 7,
+  "public": 3,
+  "cadru": 7,
+  "motiv": "Ambii artiști pe scenă, ecran roz luminos",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 6,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Duo dansând, imagine ușor întunecată și neclară",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 5,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Artist la margine dreapta, telefon în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 7,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Cântăreț cu brațul sus, siluete public jos",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 9,
+  "public": 5,
+  "cadru": 8,
+  "motiv": "Cântăreț mare, clar, fundal roz, mâini ridicate",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 8,
+  "public": 5,
+  "cadru": 8,
+  "motiv": "Cântăreț cu microfon, coloane roz, public jos",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artist mic în fața ecranului cu blonda",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 1,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Telefon acoperă scena, aproape totul întunecat",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 4,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Blonda mică jos, cadru întunecat, înclinat",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 5,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Telefon care filmează domină cadrul, ecran roz",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 6,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Confetti, blonda dansează, mișcare neclară",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 4,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Confetti, blonda mică sub ecran colorat",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 0,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Confetti în întuneric, telefon și mâini, fără artist",
+  "ai": true
+ }
+]

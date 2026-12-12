@@ -1,0 +1,66 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 6,
+  "cadru": 3,
+  "motiv": "Artist mic în stânga, ascuns de echipă, mâini în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Artist în costum gri lângă cameraman, telefon în colț",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 6,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artist vizibil, cameraman în față, mână ridicată jos",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 8,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artist întreg pe scenă, public cu lanterne în spate",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 9,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artist mare, pășind, fum și lumini verzi; cap în colț",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 7,
+  "public": 7,
+  "cadru": 7,
+  "motiv": "Artist din spate, fum luminos, stadion plin de lanterne",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artist tăiat la margine, bodyguard în prim-plan, fum",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 0,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Doar fum și mâini ridicate, artistul nu apare",
+  "ai": true
+ }
+]

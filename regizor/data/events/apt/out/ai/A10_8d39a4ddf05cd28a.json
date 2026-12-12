@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane mari violet, scenă departe, mulțime cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane cu artiste în alb, public dens dedesubt",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Dansatoare pe ecrane, stadion întunecat plin",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artistă pe scenă, fum roz, public luminat",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Fum alb peste scenă, mulțime cu beţe luminoase",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Capul unui spectator acoperă aproape tot",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 1,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Imagine mișcată, ecrane supraexpuse",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Ecran cu artistă blondă, public plin de lumini",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Ecran cu artistă și fum, stadion plin",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecran mare cu fum roz, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 4,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ecran roz cu artistă, fum deasupra",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 1,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane roz goale cu fum",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 1,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Panou roz luminos, fum, scenă mică",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 1,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Panouri roz, fum, public întunecat",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 2,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Capete în prim-plan, ecrane mici departe",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Telefoane și beţe roz ridicate, ecrane departe",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Fani cu telefoane, ecrane cu artiste mici",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Beţe roz, ecran alb departe",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Telefoane ridicate, ecran cu artistă mică",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Băț luminos roz, ecrane roz",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Capete întunecate, ecran roz mic",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 1,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Ecrane roz departe, spectatori întunecați",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 1,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Capete în față, ecran roz departe",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 1,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Spectatori din spate blochează scena",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 1,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Lumină puternică, spectatori din spate",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane roz, capete în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane albe departe, spectatori în față",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecran cu artistă blondă, telefon în colț",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 5,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Ecran cu artistă blondă, lumini scenă",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 8,
+  "public": 4,
+  "cadru": 8,
+  "motiv": "Artistă blondă cântând la microfon pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 8,
+  "public": 4,
+  "cadru": 7,
+  "motiv": "Prim-plan artistă blondă pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 6,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artistă pe ecran, imagine mișcată",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 1,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecran alb-roz gol, public jos",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 2,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Confetti peste ecran roz",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 2,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Confetti abundent, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 2,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Ploaie de confetti, imagine neclară",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Confetti și ecrane, ușor mișcat",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 1,
+  "public": 7,
+  "cadru": 3,
+  "motiv": "Panoramă mișcată peste mulțime cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 0,
+  "public": 7,
+  "cadru": 3,
+  "motiv": "Mulțime cu beţe luminoase, neclar",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 0,
+  "public": 8,
+  "cadru": 4,
+  "motiv": "Beţe roz agitate în prim-plan",
+  "ai": true
+ }
+]

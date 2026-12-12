@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 4,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Doi artiști mici în fața ecranului mare",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 6,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Artiștii în prim-plan, ecran cu detaliu jachetă",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 6,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Duo pe scenă, telefon din public acoperă jos",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 7,
+  "public": 3,
+  "cadru": 7,
+  "motiv": "Artista blondă mergând, fum în spate",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artista tăiată la margine, fum și lumini",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artist mic, întunecat, încadrare înclinată",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Artist cu microfon, telefoane ridicate în public",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 6,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Artist cântând, mult spațiu negru deasupra",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 6,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artist cu șapcă cântând, fundal întunecat",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 1,
+  "public": 2,
+  "cadru": 2,
+  "motiv": "Doar ecran neclar cu detaliu jachetă",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 2,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artista tăiată la margine, ecran roz gol",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 6,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artista pe fundal roz, mâini ridicate",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 6,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artista dansând, mână din public în cadru",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 6,
+  "public": 4,
+  "cadru": 7,
+  "motiv": "Artista cu spatele, jachetă Suzuki, fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 6,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artista lângă ecran cu fața partenerului",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 7,
+  "public": 3,
+  "cadru": 7,
+  "motiv": "Duo mergând împreună pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 6,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Duo pe scenă, ecran neclar în spate",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 4,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artist în umbră, ecran pixelat, neclar",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 7,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artist cântând, telefon din public jos",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artist mergând, mâini în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 7,
+  "public": 7,
+  "cadru": 8,
+  "motiv": "Artist cu mâna sus, public siluetat, roz",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 7,
+  "public": 7,
+  "cadru": 8,
+  "motiv": "Artist arătând în sus, mulțime pe fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 8,
+  "public": 4,
+  "cadru": 7,
+  "motiv": "Artist cântând clar, ecran colorat în spate",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 8,
+  "public": 4,
+  "cadru": 7,
+  "motiv": "Artist și chipul lui pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 8,
+  "public": 2,
+  "cadru": 7,
+  "motiv": "Artist mare, ecran cu fața lui",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 7,
+  "public": 3,
+  "cadru": 7,
+  "motiv": "Artist din profil, fundal roz curat",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Artist clar în fața ecranului cu artista",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 4,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artist mic, ecran cu artista, lumini sus",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 1,
+  "public": 2,
+  "cadru": 2,
+  "motiv": "Întuneric, ecran neclar, fără artist",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 2,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Telefon cu interfață acoperă scena",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 4,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artista mică, întunecat, ecran neclar",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecran telefon din public în cadru",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 6,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artista cântând, telefon cu interfață vizibil",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artista mică pe scenă, ecran roz",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Duo îmbrățișat, confetti în aer",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 1,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Siluetă blochează, scena abia vizibilă",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Confetti peste ecran, artiști invizibili",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artista mică printre confetti",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 0,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Siluetă de spectator acoperă ecranul roz",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 0,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Doar confetti în întuneric",
+  "ai": true
+ }
+]

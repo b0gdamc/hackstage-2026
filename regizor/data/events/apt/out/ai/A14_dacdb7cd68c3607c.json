@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiști mici pe scenă, agent de pază în față",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Bodyguard acoperă parțial artiștii, tribune roz pline",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Doi artiști cântând, paznic lângă ei",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiști în lumină albă, tribune cu lanterne",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiști spre dreapta, paznic la margine",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 6,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artiști mai aproape, cerc de lumină pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 6,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Cântăreața blondă cu microfon, partener și paznic",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Blonda în spot, paznicul ocupă dreapta",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiști despărțiți de paznic în mijloc",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Blonda dansează, paznic în prim-plan dreapta",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 4,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Artiști mici, departe, multă tribună",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Blonda la stânga, paznic în centru",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Plan larg, artiști minusculi pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Scenă largă, artiști foarte mici",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Artiști îndepărtați, mult public în tribune",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Doi artiști împreună, paznic la stânga",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Blonda lângă paznic, fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 4,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Rapper în geacă galbenă, blonda tăiată la margine",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Rapper pe spot alb, paznic dreapta",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Rapper singur în cerc de lumină",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Rapper cu microfon, tribune luminate",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Rapper în spot, încadrare centrată",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Rapper pe scenă, fundal mai întunecat",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Rapper în geacă colorată, bine centrat",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Rapper cântând, lumină clară pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 7,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ambii artiști vizibili, apropiați în spot",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 7,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Duet clar, blonda și rapperul față în față",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 7,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Artiștii dansează apropiat în lumină",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Blonda aplecată lângă rapper",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Coregrafie jos, rapperul cu brațul ridicat",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Blonda ghemuită, rapper în picioare",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 7,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Mișcare de dans apropiată, spot puternic",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 7,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Artiștii împreună, fundal cu lanterne",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 7,
+  "public": 7,
+  "cadru": 8,
+  "motiv": "Încep confetti și fum colorat în spate",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 6,
+  "public": 7,
+  "cadru": 8,
+  "motiv": "Ploaie de confetti deasupra artiștilor aplecați",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 6,
+  "public": 7,
+  "cadru": 7,
+  "motiv": "Confetti peste scenă, artiști dansând",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 5,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Confetti dens, artiști la margini, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 4,
+  "public": 8,
+  "cadru": 7,
+  "motiv": "Plan larg, explozie de confetti colorate",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 4,
+  "public": 8,
+  "cadru": 7,
+  "motiv": "Confetti albastre și portocalii peste stadion",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 3,
+  "public": 8,
+  "cadru": 6,
+  "motiv": "Confetti roșii, artiști mici, cadru întunecat",
+  "ai": true
+ }
+]

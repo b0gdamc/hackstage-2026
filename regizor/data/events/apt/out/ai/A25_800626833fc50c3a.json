@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Doi artiști îmbrățișați, mari, stadion luminat în fundal",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Artiștii aproape, siluete de fani jos în cadru",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 5,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Telefon de fan care filmează acoperă parțial scena",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 7,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Rapper cântând la microfon, telefon de fan în colț",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Cei doi artiști apropiați, tribune pline cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 7,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Ambii artiști dansând separat, bine încadrați pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 7,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Artiști cu brațele ridicate, compoziție echilibrată, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 5,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Telefon ridicat în mijloc blochează un artist",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 6,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Mâini și telefoane de fani peste artiști",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 4,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Un singur artist, telefon de fan în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Artistă tăiată la margine, telefon mare în stânga",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 6,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Blonda cu spatele, telefon de fan sub ea",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 6,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Artiștii împreună, telefon filmând în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 6,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artiști față în față, telefon în colț stânga",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artistă aplecată, rapper în picioare, jumătate jos întunecată",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 3,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artiști mici, departe, mult întuneric jos",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 4,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Artiști mici pe scenă, cadru mult prea întunecat",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Imagine întunecată, telefon de fan acoperă scena",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 4,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Artiști dansând, telefon luminos în dreapta, întuneric",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 6,
+  "public": 2,
+  "cadru": 5,
+  "motiv": "Rapper îngenunchiat aproape, încadrare dezechilibrată, mult negru",
+  "ai": true
+ }
+]

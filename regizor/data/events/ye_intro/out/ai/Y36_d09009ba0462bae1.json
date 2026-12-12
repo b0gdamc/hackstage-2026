@@ -1,0 +1,98 @@
+[
+ {
+  "nr": 1,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Stadion cu lanterne, fum pe scenă, capete în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 0,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Foarte întunecat, nor de fum, telefon ridicat dreapta",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 0,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Fum dens pe scenă, lumini telefoane în tribune",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 0,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Tribune luminate de telefoane, scena acoperită de fum",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 0,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Fum alb, siluete întunecate, telefon tăiat la margine",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 0,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Telefon ridicat în centru-dreapta, fum peste scenă",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 0,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Cadru întunecat, doar fum și lumini îndepărtate",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 0,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Fum gros, capete negre jos, nimic pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 0,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Mâini ridicate, telefon filmând, tribune pline de lumini",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 0,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Telefon ridicat dreapta, mulțime cu brațe sus",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 0,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Ecran de telefon luminos jos distrage, fum pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 0,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Fum peste scenă, siluete, tribune sclipind de lanterne",
+  "ai": true
+ }
+]

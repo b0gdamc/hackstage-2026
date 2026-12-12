@@ -1,0 +1,843 @@
+{
+ "clipuri": {
+  "Y02": {
+   "start": 42.998,
+   "durata": 30.418,
+   "incredere_sync": 1.0
+  },
+  "Y05": {
+   "start": 37.839,
+   "durata": 11.935,
+   "incredere_sync": 0.197
+  },
+  "Y13": {
+   "start": 0.0,
+   "durata": 227.811,
+   "incredere_sync": 0.172
+  },
+  "Y20": {
+   "start": 33.967,
+   "durata": 61.045,
+   "incredere_sync": 0.155
+  },
+  "Y23": {
+   "start": 22.047,
+   "durata": 104.629,
+   "incredere_sync": 0.151
+  }
+ },
+ "respinse": {},
+ "tempo_bpm": 80.7,
+ "interval": [
+  34.0,
+  74.0
+ ],
+ "ferestre": [
+  {
+   "i": 0,
+   "t0": 34.0,
+   "t1": 37.686,
+   "varf": true,
+   "ales": "Y20",
+   "note": {
+    "Y13": {
+     "shake_px": 0.3584487201724045,
+     "dark": true,
+     "artist": 1,
+     "public": 3,
+     "cadru": 4,
+     "motiv": "Glob luminat, laser roșu, ecran mic cu siluetă în colț",
+     "ai": true,
+     "claritate": 5.1,
+     "stabilitate": 9.4,
+     "total": 0.25
+    },
+    "Y20": {
+     "shake_px": 0.04580790174375291,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 6,
+     "motiv": "Glob cu figură roșie, fântâni, telefoane ridicate jos",
+     "ai": true,
+     "claritate": 8.6,
+     "stabilitate": 9.9,
+     "total": 6.17
+    },
+    "Y23": {
+     "shake_px": 0.09558368966395289,
+     "dark": false,
+     "artist": 4,
+     "public": 3,
+     "cadru": 5,
+     "motiv": "Ecran gigant cu artistul, lumini albe, public mic jos",
+     "ai": true,
+     "claritate": 0.0,
+     "stabilitate": 9.8,
+     "total": 0.46
+    }
+   }
+  },
+  {
+   "i": 1,
+   "t0": 37.686,
+   "t1": 40.658,
+   "varf": false,
+   "ales": "Y20",
+   "note": {
+    "Y13": {
+     "shake_px": 0.1353579269327423,
+     "dark": true,
+     "artist": 0,
+     "public": 3,
+     "cadru": 5,
+     "motiv": "Glob cu lumini verticale, mii de telefoane aprinse",
+     "ai": true,
+     "claritate": 4.7,
+     "stabilitate": 9.8,
+     "total": 0.02
+    },
+    "Y20": {
+     "shake_px": 0.03325506854747646,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 6,
+     "motiv": "Scenă glob, jeturi de apă, mâini cu telefoane",
+     "ai": true,
+     "claritate": 9.3,
+     "stabilitate": 9.9,
+     "total": 6.08
+    },
+    "Y23": {
+     "shake_px": 0.09900487906725125,
+     "dark": false,
+     "artist": 5,
+     "public": 3,
+     "cadru": 6,
+     "motiv": "Artistul cu microfon pe ecran, raze și lasere roșii",
+     "ai": true,
+     "claritate": 0.0,
+     "stabilitate": 9.8,
+     "total": 0.96
+    }
+   }
+  },
+  {
+   "i": 2,
+   "t0": 40.658,
+   "t1": 43.63,
+   "varf": false,
+   "ales": "Y20",
+   "note": {
+    "Y05": {
+     "shake_px": 0.058076482669456704,
+     "dark": true,
+     "artist": 1,
+     "public": 4,
+     "cadru": 5,
+     "motiv": "Glob proiectat pe dom, lumini de telefoane, firișoare verticale deranjante",
+     "ai": true,
+     "claritate": 7.2,
+     "stabilitate": 9.9,
+     "total": 0.91
+    },
+    "Y13": {
+     "shake_px": 0.1855489470982792,
+     "dark": true,
+     "artist": 0,
+     "public": 3,
+     "cadru": 5,
+     "motiv": "Glob și laser, ecran gol, sală cu lumini",
+     "ai": true,
+     "claritate": 4.6,
+     "stabilitate": 9.7,
+     "total": -0.02
+    },
+    "Y20": {
+     "shake_px": 0.04402011855457125,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 7,
+     "motiv": "Glob luminat, mulțime densă în arenă, fum ușor",
+     "ai": true,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "total": 6.33
+    },
+    "Y23": {
+     "shake_px": 0.12561695407992426,
+     "dark": false,
+     "artist": 3,
+     "public": 3,
+     "cadru": 4,
+     "motiv": "Ecran roz, artistul neclar, schelă în dreapta",
+     "ai": true,
+     "claritate": 0.0,
+     "stabilitate": 9.8,
+     "total": 4.06
+    }
+   }
+  },
+  {
+   "i": 3,
+   "t0": 43.63,
+   "t1": 46.602,
+   "varf": false,
+   "ales": "Y02",
+   "note": {
+    "Y02": {
+     "shake_px": 0.1534723240892818,
+     "dark": false,
+     "artist": 3,
+     "public": 5,
+     "cadru": 6,
+     "motiv": "Glob pe scenă, laser roșu, artist mic pe ecran",
+     "ai": true,
+     "claritate": 6.1,
+     "stabilitate": 9.7,
+     "total": 5.65
+    },
+    "Y05": {
+     "shake_px": 0.04852506951772397,
+     "dark": true,
+     "artist": 1,
+     "public": 4,
+     "cadru": 6,
+     "motiv": "Dom cu planeta proiectată, rază de reflector, stadion întunecat",
+     "ai": true,
+     "claritate": 7.0,
+     "stabilitate": 9.9,
+     "total": 1.03
+    },
+    "Y13": {
+     "shake_px": 0.6041403082370354,
+     "dark": true,
+     "artist": 0,
+     "public": 3,
+     "cadru": 4,
+     "motiv": "Glob întunecat, laser roșu, ecran aproape gol",
+     "ai": true,
+     "claritate": 5.1,
+     "stabilitate": 9.0,
+     "total": -0.23
+    },
+    "Y20": {
+     "shake_px": 0.034764354483474674,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 7,
+     "motiv": "Figură roșie pe glob, arena plină, ecran sus",
+     "ai": true,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "total": 6.33
+    },
+    "Y23": {
+     "shake_px": 1.0721509150731658,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 5,
+     "motiv": "Glob luminos, fan cu telefonul ridicat în prim-plan",
+     "ai": true,
+     "claritate": 0.0,
+     "stabilitate": 8.4,
+     "total": 4.23
+    }
+   }
+  },
+  {
+   "i": 4,
+   "t0": 46.602,
+   "t1": 49.575,
+   "varf": true,
+   "ales": "Y02",
+   "note": {
+    "Y02": {
+     "shake_px": 0.5849577041828701,
+     "dark": false,
+     "artist": 3,
+     "public": 5,
+     "cadru": 6,
+     "motiv": "Ecran cu artistul, glob luminat, mâini ridicate jos",
+     "ai": true,
+     "claritate": 6.0,
+     "stabilitate": 9.1,
+     "total": 5.62
+    },
+    "Y05": {
+     "shake_px": 0.046863969711456795,
+     "dark": true,
+     "artist": 1,
+     "public": 4,
+     "cadru": 6,
+     "motiv": "Glob luminos centrat, mii de lumini în tribune",
+     "ai": true,
+     "claritate": 7.0,
+     "stabilitate": 9.9,
+     "total": 1.18
+    },
+    "Y13": {
+     "shake_px": 1.0212681766966065,
+     "dark": true,
+     "artist": 2,
+     "public": 4,
+     "cadru": 5,
+     "motiv": "Ecran cu artist mic sus, glob luminat jos",
+     "ai": true,
+     "claritate": 6.6,
+     "stabilitate": 8.4,
+     "total": 0.92
+    },
+    "Y20": {
+     "shake_px": 0.04272197795488218,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 6,
+     "motiv": "Glob tăiat în dreapta, încadrare decalată",
+     "ai": true,
+     "claritate": 9.5,
+     "stabilitate": 9.9,
+     "total": 6.05
+    },
+    "Y23": {
+     "shake_px": 0.1383688758861086,
+     "dark": false,
+     "artist": 1,
+     "public": 6,
+     "cadru": 5,
+     "motiv": "Mulțime în fața globului, scena departe, raze verticale",
+     "ai": true,
+     "claritate": 4.0,
+     "stabilitate": 9.8,
+     "total": 5.06
+    }
+   }
+  },
+  {
+   "i": 5,
+   "t0": 49.575,
+   "t1": 52.547,
+   "varf": false,
+   "ales": "Y02",
+   "note": {
+    "Y02": {
+     "shake_px": 0.18189445186436523,
+     "dark": false,
+     "artist": 3,
+     "public": 5,
+     "cadru": 7,
+     "motiv": "Jeturi de apă luminate în spatele globului",
+     "ai": true,
+     "claritate": 6.3,
+     "stabilitate": 9.7,
+     "total": 5.83
+    },
+    "Y13": {
+     "shake_px": 0.8514292934978184,
+     "dark": true,
+     "artist": 1,
+     "public": 4,
+     "cadru": 5,
+     "motiv": "Telefoane aprinse dens, glob cu bare luminoase",
+     "ai": true,
+     "claritate": 5.9,
+     "stabilitate": 8.7,
+     "total": 0.47
+    },
+    "Y20": {
+     "shake_px": 0.03725461008821965,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 7,
+     "motiv": "Glob centrat, perdea de apă, public dedesubt",
+     "ai": true,
+     "claritate": 9.4,
+     "stabilitate": 9.9,
+     "total": 6.04
+    },
+    "Y23": {
+     "shake_px": 0.08982560425461358,
+     "dark": false,
+     "artist": 1,
+     "public": 6,
+     "cadru": 6,
+     "motiv": "Glob mare, mulțime densă, telefoane ridicate",
+     "ai": true,
+     "claritate": 4.1,
+     "stabilitate": 9.9,
+     "total": 5.0
+    }
+   }
+  },
+  {
+   "i": 6,
+   "t0": 52.547,
+   "t1": 55.519,
+   "varf": true,
+   "ales": "Y23",
+   "note": {
+    "Y02": {
+     "shake_px": 0.12483919705969061,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 7,
+     "motiv": "Perdea de apă înaltă, laser roșu peste mulțime",
+     "ai": true,
+     "claritate": 6.0,
+     "stabilitate": 9.8,
+     "total": 5.91
+    },
+    "Y13": {
+     "shake_px": 0.5553496896956328,
+     "dark": true,
+     "artist": 1,
+     "public": 4,
+     "cadru": 5,
+     "motiv": "Glob cu lumini verticale, ecran neclar sus",
+     "ai": true,
+     "claritate": 5.8,
+     "stabilitate": 9.1,
+     "total": 0.69
+    },
+    "Y20": {
+     "shake_px": 0.0398414356104856,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 7,
+     "motiv": "Similar, glob și jeturi, lumini în tribune",
+     "ai": true,
+     "claritate": 9.0,
+     "stabilitate": 9.9,
+     "total": 6.13
+    },
+    "Y23": {
+     "shake_px": 0.1420921484347102,
+     "dark": false,
+     "artist": 1,
+     "public": 6,
+     "cadru": 6,
+     "motiv": "Glob central, siluete publicului, raze de lumină",
+     "ai": true,
+     "claritate": 3.6,
+     "stabilitate": 9.8,
+     "total": 5.15
+    }
+   }
+  },
+  {
+   "i": 7,
+   "t0": 55.519,
+   "t1": 58.491,
+   "varf": true,
+   "ales": "Y02",
+   "note": {
+    "Y02": {
+     "shake_px": 0.16661540326396193,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 6,
+     "motiv": "Ecran neclar, glob și laser, siluete în prim-plan",
+     "ai": true,
+     "claritate": 6.1,
+     "stabilitate": 9.7,
+     "total": 5.51
+    },
+    "Y13": {
+     "shake_px": 0.3731495708805275,
+     "dark": true,
+     "artist": 1,
+     "public": 3,
+     "cadru": 5,
+     "motiv": "Glob central, ecran mic cu imagine neclară",
+     "ai": true,
+     "claritate": 5.6,
+     "stabilitate": 9.4,
+     "total": 0.47
+    },
+    "Y20": {
+     "shake_px": 0.035118434041878185,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 7,
+     "motiv": "Glob luminos, fum verde, mulțime vizibilă",
+     "ai": true,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "total": 6.28
+    },
+    "Y23": {
+     "shake_px": 0.4535448406711739,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 6,
+     "motiv": "Figuri roșii mici pe scenă, glob, public",
+     "ai": true,
+     "claritate": 3.7,
+     "stabilitate": 9.3,
+     "total": 5.32
+    }
+   }
+  },
+  {
+   "i": 8,
+   "t0": 58.491,
+   "t1": 61.463,
+   "varf": true,
+   "ales": "Y23",
+   "note": {
+    "Y02": {
+     "shake_px": 4.761421058178819,
+     "dark": false,
+     "artist": 3,
+     "public": 5,
+     "cadru": 5,
+     "motiv": "Mult spațiu gol sus, glob jos în cadru",
+     "ai": true,
+     "claritate": 5.7,
+     "stabilitate": 4.5,
+     "total": 4.5
+    },
+    "Y13": {
+     "shake_px": 0.6306918570580655,
+     "dark": true,
+     "artist": 3,
+     "public": 3,
+     "cadru": 6,
+     "motiv": "Artist vizibil pe ecran mic, glob cu laser",
+     "ai": true,
+     "claritate": 6.3,
+     "stabilitate": 9.0,
+     "total": 1.14
+    },
+    "Y20": {
+     "shake_px": 0.04295405763372243,
+     "dark": false,
+     "artist": 1,
+     "public": 5,
+     "cadru": 6,
+     "motiv": "Scenă mai depărtată, ecran mic, mai întunecat",
+     "ai": true,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "total": 5.88
+    },
+    "Y23": {
+     "shake_px": 0.6211632469886745,
+     "dark": false,
+     "artist": 3,
+     "public": 3,
+     "cadru": 5,
+     "motiv": "Artiști în roșu pe glob, cadru înclinat",
+     "ai": true,
+     "claritate": 1.8,
+     "stabilitate": 9.0,
+     "total": 4.32
+    }
+   }
+  },
+  {
+   "i": 9,
+   "t0": 61.463,
+   "t1": 64.435,
+   "varf": false,
+   "ales": "Y23",
+   "note": {
+    "Y02": {
+     "shake_px": 19.344139821957675,
+     "dark": false,
+     "artist": 1,
+     "public": 4,
+     "cadru": 4,
+     "motiv": "Imagine cețoasă, artist minuscul lângă inelul luminos",
+     "ai": true,
+     "claritate": 5.4,
+     "stabilitate": 0.4,
+     "total": -1.41
+    },
+    "Y13": {
+     "shake_px": 3.320043695635169,
+     "dark": true,
+     "artist": 0,
+     "public": 3,
+     "cadru": 4,
+     "motiv": "Glob întunecat, laser roșu, fără ecran vizibil",
+     "ai": true,
+     "claritate": 4.0,
+     "stabilitate": 5.8,
+     "total": -1.04
+    },
+    "Y20": {
+     "shake_px": 17.90840507483923,
+     "dark": false,
+     "artist": 1,
+     "public": 5,
+     "cadru": 5,
+     "motiv": "Fum verde dens acoperă scena parțial",
+     "ai": true,
+     "claritate": 9.9,
+     "stabilitate": 0.5,
+     "total": -0.36
+    },
+    "Y23": {
+     "shake_px": 2.367403104198642,
+     "dark": false,
+     "artist": 2,
+     "public": 6,
+     "cadru": 5,
+     "motiv": "Fan cu telefon, glob, scena roșie îndepărtată",
+     "ai": true,
+     "claritate": 3.2,
+     "stabilitate": 6.7,
+     "total": 4.37
+    }
+   }
+  },
+  {
+   "i": 10,
+   "t0": 64.435,
+   "t1": 67.408,
+   "varf": false,
+   "ales": "Y23",
+   "note": {
+    "Y02": {
+     "shake_px": 9.972285904381453,
+     "dark": false,
+     "artist": 1,
+     "public": 4,
+     "cadru": 4,
+     "motiv": "Fum dens, scenă îndepărtată, detalii pierdute",
+     "ai": true,
+     "claritate": 5.4,
+     "stabilitate": 1.9,
+     "total": -1.11
+    },
+    "Y13": {
+     "shake_px": 0.7055252365358713,
+     "dark": true,
+     "artist": 2,
+     "public": 3,
+     "cadru": 4,
+     "motiv": "Ecran mic cu artist, glob tăiat la margine",
+     "ai": true,
+     "claritate": 4.1,
+     "stabilitate": 8.9,
+     "total": 0.2
+    },
+    "Y20": {
+     "shake_px": 21.219517230548334,
+     "dark": false,
+     "artist": 1,
+     "public": 5,
+     "cadru": 4,
+     "motiv": "Ceață verde, glob tăiat jos, imagine spălată",
+     "ai": true,
+     "claritate": 9.9,
+     "stabilitate": 0.3,
+     "total": -0.55
+    },
+    "Y23": {
+     "shake_px": 7.342872212412306,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 3,
+     "motiv": "Imagine înclinată, ceață albă, fan în prim-plan",
+     "ai": true,
+     "claritate": 1.5,
+     "stabilitate": 2.9,
+     "total": 2.85
+    }
+   }
+  },
+  {
+   "i": 11,
+   "t0": 67.408,
+   "t1": 70.38,
+   "varf": false,
+   "ales": "Y20",
+   "note": {
+    "Y02": {
+     "shake_px": 0.08853536565686972,
+     "dark": false,
+     "artist": 1,
+     "public": 6,
+     "cadru": 6,
+     "motiv": "Fântâni luminate, pumn ridicat, artist abia vizibil",
+     "ai": true,
+     "claritate": 6.2,
+     "stabilitate": 9.9,
+     "total": 5.31
+    },
+    "Y13": {
+     "shake_px": 0.4012158135270864,
+     "dark": true,
+     "artist": 0,
+     "public": 3,
+     "cadru": 2,
+     "motiv": "Imagine mișcată, glob neclar, foarte întunecat",
+     "ai": true,
+     "claritate": 4.1,
+     "stabilitate": 9.4,
+     "total": -0.6
+    },
+    "Y20": {
+     "shake_px": 0.04309968937518975,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 7,
+     "motiv": "Glob clar centrat, jeturi de apă, fundal întunecat",
+     "ai": true,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "total": 6.13
+    },
+    "Y23": {
+     "shake_px": 0.3241166063952724,
+     "dark": false,
+     "artist": 6,
+     "public": 3,
+     "cadru": 6,
+     "motiv": "Artistul cântând pe ecran înclinat, lasere roșii",
+     "ai": true,
+     "claritate": 0.0,
+     "stabilitate": 9.5,
+     "total": 5.2
+    }
+   }
+  },
+  {
+   "i": 12,
+   "t0": 70.38,
+   "t1": 74.0,
+   "varf": false,
+   "ales": "Y20",
+   "note": {
+    "Y13": {
+     "shake_px": 0.3633961850624334,
+     "dark": true,
+     "artist": 0,
+     "public": 3,
+     "cadru": 4,
+     "motiv": "Glob cu laser, lumini verticale, fără ecran",
+     "ai": true,
+     "claritate": 3.6,
+     "stabilitate": 9.4,
+     "total": -0.38
+    },
+    "Y20": {
+     "shake_px": 0.04434964534804568,
+     "dark": false,
+     "artist": 2,
+     "public": 5,
+     "cadru": 7,
+     "motiv": "Figură roșie pe glob, lumini albe la bază",
+     "ai": true,
+     "claritate": 10.0,
+     "stabilitate": 9.9,
+     "total": 6.13
+    },
+    "Y23": {
+     "shake_px": 0.28018228293793895,
+     "dark": false,
+     "artist": 6,
+     "public": 3,
+     "cadru": 6,
+     "motiv": "Artistul cu șapcă și microfon pe ecran roz",
+     "ai": true,
+     "claritate": 0.0,
+     "stabilitate": 9.5,
+     "total": 1.2
+    }
+   }
+  }
+ ],
+ "cadre": [
+  {
+   "clip": "Y20",
+   "t0": 34.0,
+   "t1": 43.63,
+   "windows": [
+    0,
+    1,
+    2
+   ],
+   "de_ce": "Glob luminat, mulțime densă în arenă, fum ușor; cu 2.3 puncte peste următorul unghi"
+  },
+  {
+   "clip": "Y02",
+   "t0": 43.63,
+   "t1": 52.547,
+   "windows": [
+    3,
+    4,
+    5
+   ],
+   "de_ce": "Jeturi de apă luminate în spatele globului"
+  },
+  {
+   "clip": "Y23",
+   "t0": 52.547,
+   "t1": 55.519,
+   "windows": [
+    6
+   ],
+   "de_ce": "Glob central, siluete publicului, raze de lumină"
+  },
+  {
+   "clip": "Y02",
+   "t0": 55.519,
+   "t1": 58.491,
+   "windows": [
+    7
+   ],
+   "de_ce": "Ecran neclar, glob și laser, siluete în prim-plan"
+  },
+  {
+   "clip": "Y23",
+   "t0": 58.491,
+   "t1": 67.408,
+   "windows": [
+    8,
+    9,
+    10
+   ],
+   "de_ce": "Fan cu telefon, glob, scena roșie îndepărtată"
+  },
+  {
+   "clip": "Y20",
+   "t0": 67.408,
+   "t1": 74.0,
+   "windows": [
+    11,
+    12
+   ],
+   "de_ce": "Glob clar centrat, jeturi de apă, fundal întunecat; cu 0.8 puncte peste următorul unghi"
+  }
+ ],
+ "sunet": [
+  {
+   "clip": "Y13",
+   "t0": 34.0,
+   "t1": 74.0
+  }
+ ],
+ "ai_activ": true,
+ "timpi_s": {
+  "sincronizare": 1.1,
+  "analiza_vizuala": 63.4,
+  "ai": 3.1,
+  "montaj": 7.3
+ }
+}

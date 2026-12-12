@@ -1,0 +1,26 @@
+[
+ {
+  "nr": 1,
+  "artist": 1,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Glob proiectat pe dom, lumini de telefoane, firișoare verticale deranjante",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 1,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Dom cu planeta proiectată, rază de reflector, stadion întunecat",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 1,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Glob luminos centrat, mii de lumini în tribune",
+  "ai": true
+ }
+]

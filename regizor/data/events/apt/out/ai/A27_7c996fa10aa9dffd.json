@@ -1,0 +1,122 @@
+[
+ {
+  "nr": 1,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane roz departe, capete și lightstick-uri în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Scenă îndepărtată, fum roz, lightstick-uri jos",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane cu artiști, stadion plin, lightstick-uri vizibile",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane luminoase cu artiști cu șepci, mulțime",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Litere uriașe pe ecrane, capete mari în față",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Ecrane cu perdele roz, cap întunecat jos",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Ecrane roz, public întunecat, siluetă în față",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist cântând pe ecrane mari, stadion luminat",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 4,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Ecrane supraexpuse, cap mare acoperă jumătate",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Ecrane arse de lumină, imagine înclinată, mulțime",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Lumini violet pe scenă, ecrane cu artiști",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artiști în denim pe ecrane, lightstick-uri jos",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Ecrane neclare, mișcate, lightstick-uri în față",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Imagine mișcată, artiști pe ecrane colorate",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 2,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Cadru neclar, fum, scenă greu de distins",
+  "ai": true
+ }
+]

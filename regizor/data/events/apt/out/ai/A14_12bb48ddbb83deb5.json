@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Bodyguard în față acoperă artiștii, lumină arsă",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Doi artiști mici, bodyguard în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 5,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artiști pe scenă, fum și lumini roz",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 5,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artistă în spot, bodyguard lângă partener",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 4,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artiști departe, tribune pline cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Trei siluete mici, tribune roz în fundal",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Artiști foarte mici, mult public în cadru",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 4,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Bodyguard central, artiști în spate",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Bodyguard între cei doi artiști",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 6,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artist cu microfon în cerc de lumină",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 6,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artist singur, încadrare înclinată, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 7,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artist mai aproape, spot luminos pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 7,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist central, partener tăiat la margine",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 8,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Ambii artiști clari, în centrul spotului",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 7,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artista în genunchi lângă partener",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 7,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Interacțiune duo, artistă jos pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 8,
+  "public": 7,
+  "cadru": 8,
+  "motiv": "Duo dansând împreună, bine centrat",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 6,
+  "public": 8,
+  "cadru": 6,
+  "motiv": "Confetti abundent, artistă neclară în mișcare",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 5,
+  "public": 8,
+  "cadru": 6,
+  "motiv": "Confetti colorat, bodyguard în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 5,
+  "public": 9,
+  "cadru": 7,
+  "motiv": "Explozie de confetti colorat peste tribune",
+  "ai": true
+ }
+]

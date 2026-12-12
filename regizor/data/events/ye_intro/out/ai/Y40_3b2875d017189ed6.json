@@ -1,0 +1,98 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Ecran mic cu artist, mulțime cu brațe ridicate, lanterne",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 2,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Ecran îndepărtat, fum albastru, public cu telefoane sus",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 0,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Fum albastru peste scenă, artist nevăzut, mulțime densă",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 0,
+  "public": 7,
+  "cadru": 7,
+  "motiv": "Glob pământesc uriaș aproape, mâini ridicate în față",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 0,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Glob tăiat lateral, capete în prim-plan, încadrare strâmbă",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Ecran cu artist, tribune luminate, tricou roșu-alb",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist pe ecran mic, fum și lanterne în tribune",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 3,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Ecran vizibil, public cu telefoane, fum albastru jos",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 0,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Glob departe în ceață, public static întunecat",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 0,
+  "public": 5,
+  "cadru": 8,
+  "motiv": "Scântei aurii spectaculoase deasupra globului, siluete public",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 0,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Fum colorat peste scenă, public cu telefoane ridicate",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 0,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Nori de fum albaștri, mulțime privind scena",
+  "ai": true
+ }
+]

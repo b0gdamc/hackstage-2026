@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Glob cu figură roșie, fântâni, telefoane ridicate jos",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 2,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Scenă glob, jeturi de apă, mâini cu telefoane",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 2,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Glob luminat, mulțime densă în arenă, fum ușor",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 2,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Figură roșie pe glob, arena plină, ecran sus",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Glob tăiat în dreapta, încadrare decalată",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob centrat, perdea de apă, public dedesubt",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Similar, glob și jeturi, lumini în tribune",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob luminos, fum verde, mulțime vizibilă",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 1,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Scenă mai depărtată, ecran mic, mai întunecat",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 1,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Fum verde dens acoperă scena parțial",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ceață verde, glob tăiat jos, imagine spălată",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob clar centrat, jeturi de apă, fundal întunecat",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Figură roșie pe glob, lumini albe la bază",
+  "ai": true
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 7,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Cântăreț cu șapcă pe ecran gigant, jachetă galben-mov",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Doi artiști mici pe scenă, emoji inimioare în colț",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 2,
+  "public": 2,
+  "cadru": 2,
+  "motiv": "Imagine mișcată, scenă neclară, emoji inimioare jos",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 7,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Cântăreață blondă pe ecran, ușor neclară",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Cântăreț cu microfon pe ecran, bine încadrat",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Artiști acoperiți de grafică roz, emoji inimă",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Ecran roz, artist abia vizibil, neclar",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 0,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Doar ecran roz gol, fără artist",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Cântăreață blondă aplecată, mișcată pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Siluetă mică pe ecran roz, emoji inimă jos",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Artist mic între panouri roz, neclar",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 0,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Ecran roz fără artist, emoji inimioare",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 9,
+  "public": 1,
+  "cadru": 8,
+  "motiv": "Cântăreț cu șapcă, prim-plan clar, energic",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Cântăreață blondă cu microfon, cadru clar",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 5,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Cântăreață blondă în mișcare, imagine încețoșată",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 7,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Cântăreață blondă cântând, lumini violet în fundal",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 0,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Ecran alb supraexpus, nimic vizibil",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Confetti și artist neclar, mișcare puternică",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 4,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Jachetă galben-mov tăiată, artist aplecat",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 2,
+  "cadru": 5,
+  "motiv": "Artist mic pe scenă, confetti, lumini roșii",
+  "ai": true
+ }
+]

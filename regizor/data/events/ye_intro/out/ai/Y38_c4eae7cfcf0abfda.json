@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob luminos pe scenă, artist doar pe ecran mic",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob pământesc, fum albastru, lanterne în tribune",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob tăiat în dreapta, ecran cu artist sus",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Fum albastru deasupra globului, lumini în tribune",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Glob tăiat mult în dreapta, ecran mic sus",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob și fum, artist pe ecran îndepărtat",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Ecran gigant cu artist mic, glob dominant",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Fum colorat, glob jos, lanterne aprinse",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 2,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob mare, artist abia vizibil pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 0,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Glob apropiat, ecranul cu artist ieșit din cadru",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 1,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ecran supraexpus în colț, glob și fum",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 1,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ecran alb ars, glob în partea de jos",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 0,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Plan larg stadion, glob mic, capete în prim-plan",
+  "ai": true
+ }
+]

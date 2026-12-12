@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 9,
+  "public": 0,
+  "cadru": 8,
+  "motiv": "Doi artiști în geci colorate, zâmbind, fundal mov",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Cântăreața blondă cu microfon, siluetă întreagă, fundal întunecat",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 8,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Cântăreața cântă la microfon, plan mediu pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 8,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Artista cu mâna ridicată, ecran mov în spate",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artista cântă, chipul parțial acoperit de microfon",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 8,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Artista cu brațul întins, fundal roz luminos",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artista de spate, geaca Suzuki, braț ridicat",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artista întoarsă, păr blond acoperă fața",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Doi artiști îmbrățișați, fețe ascunse, încadrare strâmbă",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 6,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artista mică în dreapta, perete roz gol",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artista cu braț ridicat, fața ascunsă, întuneric",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artista cântă, părul în mișcare, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 7,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Artista din profil cu microfon, fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 5,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artista tăiată sus, fața acoperită de păr",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 0,
+  "public": 0,
+  "cadru": 1,
+  "motiv": "Cadru întunecat, neclar, doar pete roșii",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 8,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Prim-plan artista cântând, ochi închiși, fundal întunecat",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artista de spate, păr blond, lumini violet",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 5,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Confetti în aer, artista parțial ascunsă",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 2,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Siluetă neclară în întuneric aproape total",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artista minusculă, depărtată, cadru foarte întunecat",
+  "ai": true
+ }
+]

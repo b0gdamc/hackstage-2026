@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 6,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Doi artiști pe scenă luminată, text suprapus sus",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 6,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Duo dansând pe scenă, public jos, text suprapus",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 6,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Artiști în jachete galbene, text suprapus deasupra",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 6,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Duo pe scenă albă, mulțime în jur, text",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Artiști depărtați pe scenă, text pe imagine",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 5,
+  "public": 6,
+  "cadru": 3,
+  "motiv": "Public cu brațe ridicate sus, artiști jos, text",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 5,
+  "public": 6,
+  "cadru": 3,
+  "motiv": "Duo pe scenă, public în fundal, text",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 3,
+  "public": 4,
+  "cadru": 1,
+  "motiv": "Imagine mișcată, artistă mică, text suprapus",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 4,
+  "public": 7,
+  "cadru": 3,
+  "motiv": "Mulțime agitată sus, artiști mici jos, text",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 7,
+  "cadru": 3,
+  "motiv": "Mult public, artiști mici în colț, text",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 1,
+  "public": 6,
+  "cadru": 2,
+  "motiv": "Ecran alb supraexpus, dansatori mici, text",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 1,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecran roz uriaș, fără artist clar, text",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecrane îndepărtate, bandă neagră mare, text",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Scenă departe, mult negru, text sus",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecrane roz mici, cadru gol, text",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Artiști pe ecrane, scenă departe, text",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecrane cu artiști, mult întuneric, text",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecrane roz, scenă îndepărtată, text",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Litere roz pe ecran, text suprapus",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 1,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecran roz mare, scenă mică jos",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 1,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Litere roz uriașe, artiști invizibili",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 1,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecran roz, public întunecat dedesubt",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 1,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Grafică roz pe ecrane, scenă mică",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 6,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Bruno Mars mare pe ecran gigant",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 6,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Bruno cântând la microfon pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecran cu Bruno, încadrare tăiată",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Rosé blondă pe ecran, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 6,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Rosé zâmbind pe ecranul mare",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 5,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Rosé pe ecran, reflectoare albe sus",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 6,
+  "public": 3,
+  "cadru": 7,
+  "motiv": "Rosé cântând expresiv pe ecran, lumini",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 7,
+  "public": 3,
+  "cadru": 7,
+  "motiv": "Rosé mare cu microfon, lumini mov",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 4,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Mișcare puternică, Rosé neclară",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 2,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Lumini scenă, artiști foarte mici",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 5,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ecrane cu duo, confetti, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Dans pe ecrane, confetti colorate",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Confetti abundente, ecrane tăiate",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Jachete pe ecran, confetti, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Scenă cu confetti, artiști mici",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Ecran roz, confetti peste mulțime",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Final cu confetti roșii, scenă departe",
+  "ai": true
+ }
+]

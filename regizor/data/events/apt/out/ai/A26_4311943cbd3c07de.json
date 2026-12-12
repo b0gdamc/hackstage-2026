@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane cu artiști, fum pe scenă, mâini ridicate",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Scenă largă cu fum, artiști mici, public siluetă",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Scenă îndepărtată, fum alb, mâini în aer",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecran cu artistă blondă, fum, mulțime întunecată",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Rapper cu șapcă pe ecran, fum colorat",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane roz, siluete mici de artiști",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Fundal roz puternic, artiști mici pe ecrane",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane roz, mâini ridicate în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane cu artiști în costume albe",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane roz, artiști greu de distins",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane roz, siluete întunecate, mâini",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane roz, artiști mici, imagine întunecată",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 5,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Doi artiști pe ecrane, cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 4,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Artiste blonde pe ecrane, mult negru",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecrane slab luminate, aproape totul întuneric",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 4,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Artistă blondă cu microfon, cadru mic, întunecat",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 0,
+  "public": 1,
+  "cadru": 0,
+  "motiv": "Aproape complet negru, nimic distins",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 0,
+  "public": 0,
+  "cadru": 0,
+  "motiv": "Imagine complet neagră",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 0,
+  "public": 0,
+  "cadru": 0,
+  "motiv": "Imagine complet neagră",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 0,
+  "public": 9,
+  "cadru": 7,
+  "motiv": "Fane dansând și strigând, stadion plin cu lumini",
+  "ai": true
+ }
+]

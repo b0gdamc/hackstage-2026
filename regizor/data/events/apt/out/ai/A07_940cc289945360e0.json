@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 7,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Doi artiști pe ecran gigant, jachete galbene",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 7,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist cu șapcă pe ecran, prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Scenă îndepărtată, artiști mici, întuneric",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 3,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Scenă largă, siluete mici dansând",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Scenă goală aproape, artist mic în colț",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 8,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Cântăreață blondă cu microfon pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 8,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Blonda cântă, prim-plan pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 8,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Fața cântăreței blonde clar pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 8,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artist cu șapcă cântând, ecran clar",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist parțial acoperit de grafică roz",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Grafică roz peste artistul de pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist mișcat, grafică roz dominantă",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Blonda neclară sub grafică roz",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Păr blond mișcat, față nevăzută",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist zâmbind, grafică roz pe margini",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 7,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist cu jachetă galbenă pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist mișcat, față ascunsă",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Grafică roz, artist abia vizibil",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist mic pe ecran roz vibrant",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Siluetă dansând între panouri roz",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist pe scenă cu fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Dansator mic, decor roz puternic",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 5,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist cântând, fundal roz luminos",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 8,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artist cu microfon, prim-plan clar",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 7,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist cântând, ușor încadrat lateral",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist din profil, decupat sus",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 7,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Blonda cântă, privire în jos",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Blonda aplecată, cântând pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 3,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Doar capul blondei jos, mult negru",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Blonda cântă, cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 6,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Blonda cu microfon, imagine întunecată",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda aplecată, față ascunsă",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 0,
+  "public": 0,
+  "cadru": 1,
+  "motiv": "Doar lumini și întuneric, nimeni",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 4,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist mic pe scenă întunecată",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Doi artiști pe scenă, mișcat",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 2,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Jachetă neclară, mișcare puternică",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 2,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Spatele jachetei, imagine mișcată",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 3,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist mic pe ecran cu confetti",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 3,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Scenă largă, confetti, reflectoare",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 3,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Confetti peste scenă, artist mic",
+  "ai": true
+ }
+]

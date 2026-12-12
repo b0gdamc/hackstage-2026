@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 6,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Doi artiști îmbrățișați, telefoane și capete în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist mic în centru, ecran de telefon mare jos",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist cu spatele, tribune roz pline de lumini",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist pe scenă, mână cu telefon în stânga",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artist în centru, lumină mov, telefoane ridicate",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 1,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Telefon mare acoperă scena, imagine mișcată",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 4,
+  "cadru": 1,
+  "motiv": "Imagine complet neclară, artiști abia distinși",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 7,
+  "public": 7,
+  "cadru": 7,
+  "motiv": "Doi artiști dansând clar, tribune luminate în spate",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 6,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artiști la distanță, mâini cu telefoane în față",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 6,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artiști la margini, centrul cadrului gol",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 6,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artistă blondă cu brațul ridicat, reflector puternic",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artistă mică, reflector orbitor sus în dreapta",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 7,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artistă în pas de dans, bine încadrată central",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 7,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Artistă blondă centrală, cizme galbene, tribune pline",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 4,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Artistă aplecată în dreapta, telefoane mari în față",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 7,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artist cântând la microfon, mâini ridicate jos",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 6,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artist cântând, telefoane ridicate în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 5,
+  "public": 9,
+  "cadru": 8,
+  "motiv": "Explozie de confetti deasupra artistului aplecat",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 7,
+  "public": 7,
+  "cadru": 7,
+  "motiv": "Artist în fandare dinamică, confetti pe fundal",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 9,
+  "cadru": 7,
+  "motiv": "Panoramă cu confetti și lumini, artiști minusculi",
+  "ai": true
+ }
+]

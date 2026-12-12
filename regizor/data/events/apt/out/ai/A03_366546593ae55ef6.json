@@ -1,0 +1,114 @@
+[
+ {
+  "nr": 1,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Doi artiști împreună pe scenă, watermark discret prezent",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist cu microfon, cântăreață blondă tăiată, watermark",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist cântând, fum pe scenă, watermark vizibil",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 5,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist mic în cadru, fundal ecran luminos, watermark",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 4,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Artist departe, colț de public jos, watermark",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist arată cu degetul, microfon, watermark peste geacă",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist cântă lângă coloană de fum, watermark",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 8,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Prim-plan bun cu artistul cântând, watermark discret",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist cântă, fundal mov, watermark slab",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 8,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist cu brațul ridicat pe fundal roz, watermark",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist ridică microfonul, fundal roz, watermark",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist întors, față ascunsă, cadru tăiat, watermark",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist cu spatele, braț ridicat, watermark",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 6,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Artist tăiat în colț, cap din public, watermark",
+  "ai": true
+ }
+]

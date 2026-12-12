@@ -1,0 +1,74 @@
+[
+ {
+  "nr": 1,
+  "artist": 3,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Glob pe scenă, laser roșu, artist mic pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ecran cu artistul, glob luminat, mâini ridicate jos",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Jeturi de apă luminate în spatele globului",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 2,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Perdea de apă înaltă, laser roșu peste mulțime",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Ecran neclar, glob și laser, siluete în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Mult spațiu gol sus, glob jos în cadru",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 1,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Imagine cețoasă, artist minuscul lângă inelul luminos",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 1,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Fum dens, scenă îndepărtată, detalii pierdute",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 1,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Fântâni luminate, pumn ridicat, artist abia vizibil",
+  "ai": true
+ }
+]

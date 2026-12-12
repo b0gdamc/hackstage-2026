@@ -1,0 +1,377 @@
+{
+ "notes": "# Ghid pentru textul și montajul recap-urilor verticale de concert (1080×1920)\n\n**Ce am găsit și ce nu.** Am atins limita de căutări după prima rundă. Am găsit surse pentru zonele sigure, tipografie, animație, sincronizare pe beat, hook și aftermovie-uri. **Nu am găsit** documente sau interviuri ale echipelor Coachella, Tomorrowland, Primavera sau ale caselor de discuri. Regulile marcate „dedus” vin din practica uzuală de motion design, nu din aceste surse. Numerele pentru zone sigure vin din instrumente ale unor terți și diferă între ele. Nu am găsit specificația oficială TikTok sau Meta.\n\nLegendă: **[S]** = confirmat din surse · **[D]** = practică uzuală dedusă\n\n---\n\n## 1. Ierarhie și layout\n\n**1.1 Zonele sigure [S].** Valorile diferă în funcție de sursă:\n- **TikTok:**\n  - Socialync: zona utilă e de 840×1020, începe la 120 px de stânga și 240 px de sus.\n  - Reviral: 240 px sus, 660 px jos, 120 px pe laterale și 300 px în dreapta de la y=840 în jos (coloana de butoane).\n  - Filmscribe: 130 sus, 484 jos, 140 dreapta, 44 stânga.\n- **Reels:**\n  - Lilach Bullock: aproximativ 270 sus, 672 jos, 65 pe laterale.\n  - Kreatli: 297 sus, 422 jos, 49 pe laterale.\n  - AICarousels: 211 sus, 461 jos, 65 stânga, 173 dreapta.\n- **Title-safe clasic din broadcast:** 10% margine pe fiecare latură (dev.to / Adobe).\n\n**1.2 Zona comună pentru editor [D].** Am combinat valorile de mai sus într-o singură zonă pentru ambele aplicații:\n- **Zona verde:** x 100–900, y 280–1300. Aici pui titlul și orice text important.\n- **Zona galbenă:** y 1300–1440. Doar pentru elemente scurte (locație, dată). Riscul e ca descrierea lungă să le acopere.\n- Sub y=1440 și la dreapta lui x=900 (de la y≈800 în jos) nu pui niciodată text.\n\n**1.3 Niveluri de text [D]:**\n\n| Nivel | Exemplu | Mărime (px, 1080 lățime) | Cuvinte max. | Stil |\n|---|---|---|---|---|\n| Kicker | `LIVE AT` / `ERAS TOUR` | 30–40 | 1–3 | MAJUSCULE, tracking larg |\n| Titlu | `BUCHAREST` / numele artistului | 110–180 | 1–3 (max. 2 rânduri) | bold sau condensed |\n| Locație și dată | `ARENA NAȚIONALĂ · 14.06.2025` | 34–44 | 2–6 | majuscule sau regular, tracking mediu |\n| Credite | `shot by @fan` | 26–32 | 2–4 | regular, opacitate 70–80% |\n| End card | numele turneului + următoarea dată sau CTA | titlu 90–130 | max. 8 în total | același sistem |\n\n- Raportul titlu/kicker e cam **3,5–4,5:1**. Raportul titlu/locație e cam **3:1**. Un contrast mare de mărime arată mai profesionist decât trepte apropiate [D].\n- Distanța dintre kicker și titlu e de **0,3–0,5× înălțimea majusculei titlului** [D].\n\n**1.4 Aliniere [D]:**\n- Folosește **stânga** pentru titlul din intro și pentru locație și dată. E aspectul editorial, „de revistă”.\n- Marginea stângă e fixă, de **90–120 px**, la fel în tot clipul. Aceeași margine pentru toate nivelurile e cel mai ieftin semn de profesionalism.\n- Centrul îl folosești doar pentru end card, cu un singur element.\n- Ancorează textul pe un **grid**: titlul în treimea de sus (y≈300–700) sau în treimea de jos (y≈1000–1300). Nu în centrul exact, unde stă de obicei fața artistului.\n\n## 2. Tipografie\n\n**2.1 Tracking [S]:**\n- Butterick (Practical Typography) recomandă **5–12% spațiere suplimentară la majuscule**. Asta înseamnă 0,05–0,1 em, adică 50–100 în unitățile After Effects. Alte ghiduri dau același interval.\n- **[D]** Pentru kicker-ul mic, stilul editorial merge mai larg: **0,15–0,3 em (150–300)**.\n- **[D]** Titlurile mari: tracking **0 până la −0,02 em**. Literele mari se strâng, nu se răresc.\n\n**2.2 Grosimi și combinații [D]:**\n- Folosește **o singură familie de fonturi cu 2 grosimi**, de exemplu Bold sau Black pentru titlu și Regular sau Medium pentru restul.\n- Altă variantă: maximum 2 familii:\n  - un sans condensed sau grotesk pentru titlu (Druk, Founders Grotesk Condensed, Inter Tight);\n  - un sans neutru sau un mono pentru metadate (Inter, Neue Haas, JetBrains Mono pentru dată).\n- Fără fonturi script și fără mai mult de 3 grosimi.\n\n**2.3 Outline vs umbră:**\n- **[S]** La subtitrări, ordinea lizibilității e: casetă de fundal > outline > umbră (Blitzcut). Derek Lieu, editor profesionist de trailere, recomandă culoare, outline și o **umbră discretă**, separat sau combinate. QuickReel recomandă alb aproape pur, nu #FFFFFF, și spune că umbra arată bine pe imagine întunecată sau luminată uniform.\n- **[D]** Pentru titluri editoriale, nu pentru subtitrări, renunță la outline, pentru că e principalul semn de amatorism. Folosește în schimb:\n  - umbră moale: 0 offset, blur 30–60 px, negru la 25–40% opacitate;\n  - sau un gradient (scrim) pe zona textului: negru de la 0 la 35–50% pe 500–700 px.\n- Culoare: alb **#F5F5F5** sau o culoare de accent luată din luminile scenei.\n- Credite și elemente secundare: opacitate **70–85%**.\n\n## 3. Animația textului\n\n**3.1 Durate și easing:**\n- **[S]** Intrarea textului durează **0,2–0,3 s**:\n  - ease-out la intrare;\n  - ease-in la ieșire;\n  - **niciodată linear** (ghid de motion pentru digital signage).\n- **[S]** Material Design 3: intrare cu decelerare de 400 ms, ieșire cu accelerare de 200 ms. Ieșirea e cam pe jumătate din durata intrării.\n- **[D]** Valori pentru editor:\n  - intrare titlu 0,4–0,6 s;\n  - intrare metadate 0,25–0,35 s;\n  - ieșire 0,15–0,25 s;\n  - curbe tip cubic-bezier: (0.16, 1, 0.3, 1) la intrare și (0.7, 0, 0.84, 0) la ieșire.\n  - Elementele din același grup intră decalat (stagger) la 60–100 ms unul de altul.\n\n**3.2 Cât stă pe ecran [S]:** cel puțin **max(1,2 s; 0,35 s × nr. de cuvinte + 0,5 s)**, socotit de la sfârșitul animației (MaestroCut). Ghidurile de subtitrare adaugă un buffer de aproximativ 0,5 s după ce se termină fraza.\n\n**3.3 Tipuri de animație [D]:**\n- **Mask reveal:** textul urcă dintr-o mască, cu deplasare de 20–40 px. Merge pentru titlu.\n- **Fade + blur:** de la 8–12 px blur la 0. Merge pentru metadate.\n- **Tracking in:** de la 0,3 em la 0,05 em pe 0,8–1,5 s. Doar pentru kicker sau end card, maximum o dată pe clip.\n- **Apariție pe beat:** keyframe-ul de final al intrării (nu cel de start) cade pe downbeat.\n- **Hard cut:** textul apare instant pe beat. Arată foarte profesionist în recap-urile energice.\n- Fără bounce sau elastic și fără typewriter.\n\n**3.4 Sincronizarea cu muzica [S]:**\n- La 120 BPM, un beat durează 0,5 s (Vibesdrop).\n- Schimbările mari se aliniază cu drop-ul sau cu frazele muzicale.\n- **[D]** Textul apare sau dispare la granița unei fraze de 4 sau 8 beat-uri, nu la mijlocul ei.\n\n## 4. Tranziții\n\n**4.1 [S]** Beat2Cut leagă tipul tranziției de muzică:\n- tăietură seacă pe elementele staccato;\n- flash pe impact;\n- swoosh sau whip pe crescendo de cinel;\n- dissolve pe notele ținute.\n\nFirstcut, despre editarea de concert: pui tranzițiile pe beat și elimini fără milă clipurile întunecate, neclare sau cu sunet distorsionat.\n\n**4.2 Frecvență [D]:**\n- **Peste 85–90% din tăieturi sunt seci, pe beat.**\n- Flash: 1–3 pe clip, doar pe drop sau pe artificii. Durează 2–4 cadre, alb la 60–100%, cu ieșire exponențială.\n- Whip sau zoom: maximum 1–2, doar între momente de energie diferită.\n- Lungimea clipurilor:\n  - 1–2 beat-uri (0,4–1 s) în secțiunile intense;\n  - 2–4 beat-uri (1–2 s) la momentele emoționale.\n- **[S]** Un „pattern interrupt” vizual sau audio la fiecare 2–3 s (Prepublish).\n\n**4.3 Ce trădează un edit amator [D]:**\n- text centrat cu outline gros;\n- câte o tranziție diferită la fiecare tăietură;\n- tăieturi ușor decalate față de beat (chiar și 2–3 cadre se văd);\n- clipuri tremurate sau ars, păstrate „pentru că sunt ale noastre”;\n- logo sau intro înainte de muzică;\n- text în zona butoanelor;\n- fade linear;\n- 3 sau mai multe fonturi;\n- final abrupt sau o cădere spre negru.\n\n## 5. Structura unui recap de 20–40 s\n\n1. **0–2 s [S]:** primul cadru e chiar hook-ul. Fără intro și fără logo, altfel spectatorul dă swipe (GoFaceless, Prepublish). **[D]** Pune cel mai spectaculos cadru (mulțime cu lumini, artificii, refrenul cântat de public), cu sunetul live peste.\n2. **Titlul [D]:** kicker + oraș, la 0,5–2 s, pe primul downbeat puternic, peste un cadru larg. Stă cam 2–2,5 s. Locația și data pot veni în același bloc sau la 4–6 s.\n3. **Mijlocul [S]:** Ticketfairy recomandă să lași momentele să respire, cu sunet natural și clipuri spontane. **[D]** Alternează plan larg, apropiat de artist și fețe din public, la un ritm de 2–3 s.\n4. **Final [S]:** cele mai bune momente vin la sfârșit, iar montajul se intensifică în ultima parte (Robin Piree). Finalul trebuie să se lege cu începutul, ca să se repete în buclă (Prepublish). **[D]** End card de 1,5–2,5 s pe ultimul accent muzical. Ultimul cadru se potrivește vizual sau sonor cu primul, pentru bucla perfectă.\n\n---\n\n### Parametri de pornire pentru cod [D]\n```\nSAFE = {x:[100,900], y:[280,1300], y_soft_max:1440}\nMARGIN_LEFT = 100\nSIZES = {kicker:36, title:150, meta:40, credit:28, endcard:120}\nTRACKING_EM = {kicker:0.2, title:-0.01, meta:0.08}\nSHADOW = {blur:45, opacity:0.32, offset:0}  # fără outline\nIN = 0.45s ease-out(0.16,1,0.3,1); OUT = 0.2s ease-in; STAGGER = 0.08s\nHOLD = max(1.2, 0.35*words + 0.5)\nCUTS: on downbeat; flash ≤3/clip (3 frames); whip ≤2/clip\n```\n\n### Surse\n- Zone sigure: socialync.io/tools/safe-zones/tiktok · reviral.ai/tools/tiktok-safe-zone · filmscribe.ai (TikTok și Reels) · lilachbullock.com/instagram-reels-safe-zone · kreatli.com · aicarousels.com · dev.to/utilitylab (title-safe 10%)\n- Tipografie: practicaltypography.com/letterspacing.html · madegooddesigns.com/typography-spacing-guide · pimpmytype.com\n- Contur și umbră: derek-lieu.com (ghid de subtitrări) · blitzcutai.com · quickreel.io\n- Animație: digitalsignage.com (motion graphics) · m3.material.io/styles/motion/easing-and-duration · maestrocut.com (timp de citire) · syllaby.io\n- Montaj: beat2cut.com · vibesdrop.com · firstcutstudio.xyz (editare de concert) · robinpiree.com și ticketfairy.com (aftermovie)\n- Hook și buclă: gofaceless.ai · prepublish.ai\n\nRecomand două lucruri înainte de a fixa regulile [D]: verifică zonele sigure cu overlay-urile oficiale din TikTok Ads Manager și Meta, și analizează cadru cu cadru 3–5 recap-uri oficiale de turneu.",
+ "sources": [
+  {
+   "url": "https://www.vidio.ai/blog/article/efficient-event-highlight-video-editing",
+   "title": "From 2-Hour Event Footage to 3-Minute Recap: Auto Cutting ..."
+  },
+  {
+   "url": "https://beat2cut.com/blog/beat-sync-video-editing-complete-guide/",
+   "title": "Beat-Sync Video Editing: Professional Results Complete Guide"
+  },
+  {
+   "url": "https://firstcutstudio.xyz/blog/how-to-edit-concert-videos",
+   "title": "How to Edit Concert Videos: Turn Shaky Phone Clips Into a Reel You Actually Rewatch"
+  },
+  {
+   "url": "https://vibesdrop.com/ultimate-beat-synced-video-editing-guide/",
+   "title": "Beat-Synced Video Editing Guide"
+  },
+  {
+   "url": "https://kudoflix.com/blog/2026/07/22/music-sync-video-editing-techniques/",
+   "title": "Music Sync Video Editing Techniques for Pro Results"
+  },
+  {
+   "url": "https://editfixer.com/2026/07/23/%F0%9F%8E%B5-how-to-sync-video-cuts-and-effects-to-the-beat-of-music-in-capcut-complete-guide/",
+   "title": "How to Sync Video Cuts and Effects to the Beat of Music in CapCut (Complete Guide) - EditFixer"
+  },
+  {
+   "url": "https://chatcut.io/blog/how-to-make-a-video-montage",
+   "title": "How to Make a Video Montage: Music, Pacing & Beat Sync"
+  },
+  {
+   "url": "https://violetflare.ai/blog/sync-video-clips-to-music-beats/",
+   "title": "How to Sync Video Clips to Music Beats — A Complete Guide — VioletFlare"
+  },
+  {
+   "url": "https://vediting.home.blog/2025/10/28/%F0%9F%8E%B6-how-to-sync-transitions-with-music-beats-in-capcut-beat-sync-tutorial/",
+   "title": "🎶 How to Sync Transitions with Music Beats in CapCut (Beat Sync Tutorial)"
+  },
+  {
+   "url": "https://www.gofaceless.ai/en/blog/mastering-first-impressions-two-second-rule",
+   "title": "How to Hook Viewers in the First 2 Seconds"
+  },
+  {
+   "url": "https://prepublish.ai/guides/youtube-shorts-retention",
+   "title": "YouTube Shorts Retention: What Is Good and How to Fix It"
+  },
+  {
+   "url": "https://blog.redhub.ai/video-hooks/",
+   "title": "Video Hooks: How to Win the First Two Seconds"
+  },
+  {
+   "url": "https://videoadsstudio.com/short-form-hooks-2024-attention-economy-wins/",
+   "title": "2024 Short-Form Hooks: Win Attention & Drive Engagement"
+  },
+  {
+   "url": "https://www.jmltechstudios.com/blog/why-first-3-seconds-decide-your-video",
+   "title": "Why the First 3 Seconds Decide Your Video's Retention"
+  },
+  {
+   "url": "https://www.socialtub.co/viewer-retention-in-youtube-shorts-explained",
+   "title": "Viewer Retention in YouTube Shorts Explained (2026)"
+  },
+  {
+   "url": "https://faceless.so/blog/17-hook-formulas-for-short-video-retention",
+   "title": "17 Hook Formulas for Short Video Retention"
+  },
+  {
+   "url": "https://clipo.pro/blog/how-to-write-hooks-for-short-form-video",
+   "title": "How to Write a Hook for Short-Form Video"
+  },
+  {
+   "url": "https://yiha.ai/blogs/data-for-storytelling-metrics-that-improve-video-hook-and-retention",
+   "title": "Data for Storytelling: Metrics That Improve Video Hooks"
+  },
+  {
+   "url": "https://www.automateed.com/content-hooks-for-short-form-videos",
+   "title": "hook, storytelling, pacing, cta for short viral videos +ROI"
+  },
+  {
+   "url": "https://vidpros.com/vertical-video-safe-zone",
+   "title": "Vertical Video Safe Zone: 2026 Specs for TikTok & Reels"
+  },
+  {
+   "url": "https://shotstack.io/learn/vertical-video-safe-zones/",
+   "title": "Vertical video safe zones for TikTok, Reels, Stories, Shorts — Shotstack"
+  },
+  {
+   "url": "https://dev.to/utilitylab/how-to-calculate-title-safe-and-action-safe-margins-for-video-1ifj",
+   "title": "How to Calculate Title-Safe and Action-Safe Margins for Video - DEV Community"
+  },
+  {
+   "url": "https://helpx.adobe.com/premiere-elements/using/designing-titles-tv.html",
+   "title": "Designing titles for TV"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Safe_area_(television)",
+   "title": "Safe area (television)"
+  },
+  {
+   "url": "https://webiano.digital/knowledge-base/video/video-fundamentals/safe-area-video/",
+   "title": "Safe area"
+  },
+  {
+   "url": "https://screenresolutionchecker.com/safe-area-calculator",
+   "title": "Safe Area Calculator: Title Safe & Action Safe Areas"
+  },
+  {
+   "url": "https://clickyapps.com/creator/video/guides/vertical-framing-safe-zones",
+   "title": "Vertical Framing & Safe Zones for Creators (2025) — ClickyApps"
+  },
+  {
+   "url": "https://bratify.app/blog/tiktok-reels-safe-zones-lyric-video-guide",
+   "title": "TikTok & Reels Safe Zones: Margin Guides & UI Overlay Prevention for Lyric Videos"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2311.11031",
+   "title": "Having Difficulty Understanding Manuals? Automatically Converting User Manuals into Instructional Videos"
+  },
+  {
+   "url": "https://www.quora.com/How-much-screen-time-should-be-given-to-a-text-card-in-a-video",
+   "title": "How much screen time should be given to a text card in a video? - Quora"
+  },
+  {
+   "url": "https://syllaby.io/blog/subtitle-styling-burn-in-caption-timing-guide/",
+   "title": "Subtitle Styling, Burn-In & Caption Timing Guide"
+  },
+  {
+   "url": "https://maestrocut.com/guides/on-screen-text-reading-time",
+   "title": "How Long Should Text Stay on Screen in Video? · MaestroCut"
+  },
+  {
+   "url": "https://blog.lunabloomai.com/text-for-video-editing/",
+   "title": "Master Text for Video Editing: A Guide to Creating Stunning Videos"
+  },
+  {
+   "url": "https://frameos.studio/blog/how-to-add-text-to-video",
+   "title": "How to Add Text to Video That People Actually Read (2026)"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11782592",
+   "title": "Method and apparatus for managing display of readable data presented in a portion of a display"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8346049",
+   "title": "Captioned video playback apparatus and recording medium"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8989551",
+   "title": "Captioned video playback apparatus and recording medium"
+  },
+  {
+   "url": "https://www.derek-lieu.com/blog/2019/10/27/guide-for-captions-and-subtitles",
+   "title": "Guide For Captions and Subtitles — Derek Lieu Creative - Game Trailer Editor"
+  },
+  {
+   "url": "https://blitzcutai.com/blog/caption-background-vs-outline-vs-shadow",
+   "title": "Caption Background vs Outline vs Shadow: Which Is More ..."
+  },
+  {
+   "url": "https://quickreel.io/blog/caption-color-contrast-readability",
+   "title": "Caption Color and Contrast for Readability - QuickReel"
+  },
+  {
+   "url": "https://blog.lunabloomai.com/good-subtitle-font/",
+   "title": "How to Pick a Good Subtitle Font for Better Engagement"
+  },
+  {
+   "url": "https://www.vidpal.ai/blog/best-fonts-for-subtitles",
+   "title": "12 Best Fonts for Subtitles & Captions in 2026"
+  },
+  {
+   "url": "https://openclip.app/guides/caption-color-guide",
+   "title": "Best Caption Colors for Subtitles - OpenClip"
+  },
+  {
+   "url": "https://dublab.app/blog/087-subtitle-styling-that-people-actually-read",
+   "title": "Subtitle Styling Best Practices for Dubbed Video"
+  },
+  {
+   "url": "https://fixthephoto.com/best-color-for-subtitles.html",
+   "title": "Best Subtitle Color Trends for Reels & TikTok in 2026"
+  },
+  {
+   "url": "https://www.designyourway.net/blog/best-fonts-for-subtitles/",
+   "title": "The Best Fonts for Subtitles That Are Easy to Follow"
+  },
+  {
+   "url": "https://www.capcut.com/create/festival-video-maker",
+   "title": "Best Festival Video Maker for Creators"
+  },
+  {
+   "url": "https://robinpiree.com/blog/how-to-make-the-perfect-music-festival-after-movie",
+   "title": "How To Make The Perfect Music Festival Aftermovie"
+  },
+  {
+   "url": "https://www.ticketfairy.com/blog/the-festival-after-movie-that-feels-like-home-editing-and-rights",
+   "title": "The Festival After-Movie That Feels Like Home: Editing and Rights"
+  },
+  {
+   "url": "https://blog.tunetank.com/10-tips-for-shooting-an-event-aftermovie",
+   "title": "10 Tips For Shooting an Event Aftermovie - Tunetank's Blog"
+  },
+  {
+   "url": "https://www.tulipfilms.ch/en/post/event-aftermovie",
+   "title": "Rank Shots, Deliver in 72 Hours: Event Aftermovie for Organizers"
+  },
+  {
+   "url": "https://www.madmediamadrid.com/en/aftermovie-que-es/",
+   "title": "Aftermovie: qué es y por qué deberías crear uno para tu evento - Mad Media Madrid"
+  },
+  {
+   "url": "https://vvideo.co/blog/ai-music-festival-aftermovie-48m-views",
+   "title": "Case Study: The AI Music Festival Aftermovie That Attracted 48M Views"
+  },
+  {
+   "url": "https://vidova.ai/blog/how-to-make-a-cinematic-aftermovie-with-ai",
+   "title": "How to make a cinematic aftermovie with AI: story, pace and feel"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/In-camera_editing",
+   "title": "In-camera editing"
+  },
+  {
+   "url": "https://digitalsignage.com/digital_signage/docs/content/motion-graphics/",
+   "title": "Motion Graphics for Digital Signage"
+  },
+  {
+   "url": "https://m3.material.io/styles/motion/easing-and-duration",
+   "title": "Easing and duration"
+  },
+  {
+   "url": "https://better-design.com/principles/ui/animation",
+   "title": "Animation & Motion: UI principle for coding agents"
+  },
+  {
+   "url": "https://maviklabs.com/blog/motion-design-systems-2026",
+   "title": "Motion Design Systems in 2026: Animation Tokens and Standards · Mavik Labs"
+  },
+  {
+   "url": "https://wikivibe.ru/en/vibe-design/motion-i-animatsiya/osnovy-motion-dizayna-dlya-ui/",
+   "title": "Motion Design That Helps, Not Irritates: Principles"
+  },
+  {
+   "url": "https://blakecrosley.com/blog/motion-grammar-when-animation-earns-its-frames",
+   "title": "Motion Grammar: When Animation Earns Its Frames"
+  },
+  {
+   "url": "https://empire-ui.com/blog/motion-design-tokens",
+   "title": "Motion Design Tokens: Systematising Easing, Duration and Delay"
+  },
+  {
+   "url": "https://empire-ui.com/blog/animation-design-system",
+   "title": "Animation in Design Systems: Tokens, Reduced Motion, Choreography"
+  },
+  {
+   "url": "https://www.layoutscene.com/animation-specifications-designers-document/index.html",
+   "title": "The Essential Animation Specifications UI/UX Designers Must Document for Flawless Implementation - Layout Scene"
+  },
+  {
+   "url": "https://www.aicarousels.com/free-tools/instagram-safe-zone-checker",
+   "title": "Instagram Reels Safe Zone Template Checker"
+  },
+  {
+   "url": "https://www.lilachbullock.com/instagram-reels-safe-zone/",
+   "title": "Instagram Reels Safe Zone: The Exact Margins in Pixels"
+  },
+  {
+   "url": "https://kreatli.com/safe-zone-checker/instagram-safe-zone-checker",
+   "title": "Instagram Reels Safe Zone in Pixels + Overlay PNG"
+  },
+  {
+   "url": "https://filmscribe.ai/en/tools/instagram-reels-safe-zone",
+   "title": "Instagram Reels Safe Zone Overlay 2026 (PNG)"
+  },
+  {
+   "url": "https://www.captioncraft.studio/tools/instagram-reels-safe-zone",
+   "title": "Instagram Reels & Story Safe Zone Checker"
+  },
+  {
+   "url": "https://www.imageresizers.net/instagram-reels-dimensions",
+   "title": "Instagram Reels Dimensions — 1080x1920, Safe Zone & Cover Size (2026)"
+  },
+  {
+   "url": "https://adkit.so/tools/safe-zones/instagram",
+   "title": "Instagram Safe Zone Checker -Free, No Signup (2026)"
+  },
+  {
+   "url": "https://pixfit.ai/ad-sizes/instagram-reels-and-stories-safe-zone",
+   "title": "Instagram Reels & Stories Safe Zone 2026 + Template"
+  },
+  {
+   "url": "https://www.markstudios.com/tools/instagram-reels-safe-zone",
+   "title": "Instagram Reels Safe Zone Template (Free PNG Overlay, 2026)"
+  },
+  {
+   "url": "https://camclo3d.com/tools/instagram-reels-safe-zone",
+   "title": "Instagram Reels Safe Zone Checker and Template"
+  },
+  {
+   "url": "https://www.socialync.io/tools/safe-zones/tiktok",
+   "title": "TikTok Safe Zone: Template and Checker"
+  },
+  {
+   "url": "https://brandeal.ai/en/blog/tiktok-safe-zone-guide",
+   "title": "TikTok Safe Zone Template & Dimensions Guide (2026)"
+  },
+  {
+   "url": "https://reviral.ai/tools/tiktok-safe-zone",
+   "title": "TikTok Safe Zone: Pixel Margins for 1080 x 1920"
+  },
+  {
+   "url": "https://filmscribe.ai/en/tools/tiktok-safe-zone",
+   "title": "TikTok Safe Zone 2026: PNG Template and Overlay"
+  },
+  {
+   "url": "https://cadenus.io/resources/blog/tiktok-safe-zone/",
+   "title": "TikTok safe zone: the exact 2026 template in pixels · Cadenus"
+  },
+  {
+   "url": "https://pixfit.ai/ad-sizes/tiktok-safe-zones",
+   "title": "TikTok Safe Zone 2026: px Margins + Free Template"
+  },
+  {
+   "url": "https://clear-cortex.com/insights/tiktok-safe-zones",
+   "title": "TikTok safe zones: where the app covers your ad, in pixels — Clear Cortex"
+  },
+  {
+   "url": "https://postboost.co/learn/tiktok-safe-zones",
+   "title": "TikTok Safe Zone 2026: Exact Pixels for a 1080×1920 Video"
+  },
+  {
+   "url": "https://adchecklab.com/articles/tiktok-safe-zone-dimensions-2026",
+   "title": "TikTok Safe Zone 2026: Dimensions and Template"
+  },
+  {
+   "url": "https://www.ezugc.ai/blog/tiktok-safe-zones-guide",
+   "title": "TikTok Safe Zone Guide 2026"
+  },
+  {
+   "url": "https://practicaltypography.com/letterspacing.html",
+   "title": "Letterspacing"
+  },
+  {
+   "url": "https://pimpmytype.com/spacing-all-caps/",
+   "title": "How tracking and kerning improves all caps text - Pimp my Type"
+  },
+  {
+   "url": "https://madegooddesigns.com/typography-spacing-guide/",
+   "title": "Typography Spacing: Kerning, Tracking & Leading"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Spacing_(typography)",
+   "title": "Spacing (typography)"
+  },
+  {
+   "url": "https://jargon-buster.sivaram.dev/typography/tracking/",
+   "title": "Tracking (letter-spacing) · Jargon Buster"
+  },
+  {
+   "url": "https://khair.ink/writing/tracking-letterspacing-typography-422/",
+   "title": "Tracking and Letterspacing: The Details That Define Typography"
+  },
+  {
+   "url": "https://www.typographymaster.com/guide/kerning-tracking-letterspacing",
+   "title": "Kerning, Tracking & Letterspacing"
+  },
+  {
+   "url": "https://loremforge.com/learn/kerning-tracking-letter-spacing",
+   "title": "Kerning, Tracking & Letter-Spacing Demystified - Lorem Forge"
+  },
+  {
+   "url": "https://madegooddesigns.com/line-height-letter-spacing/",
+   "title": "Line Height & Letter Spacing: Readability Rules"
+  }
+ ]
+}

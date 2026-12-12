@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecran roz mare, scena departe, public jos",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Ecran cu artist alb-negru, mult întuneric sus",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Ecran înclinat, scenă îndepărtată, cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane roz cu artist, tribune pline",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artist pe ecran, scenă rotundă, mulțime vizibilă",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecran cu artist, text pe fundal scenă",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Prim-plan pe ecran, public dens dedesubt",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist mare pe ecran alb-negru, mulțime jos",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist cântând pe ecran, tribune pline",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artistă pe ecran, lumini mov, dansatori",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Fum alb, artistă pe ecran, mulțime",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Fum acoperă parțial ecranul cu artista",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Ecran neclar, public luminat în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 5,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artist cu șapcă pe ecran, fum, public",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecran estompat de fum, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Fum peste ecran, artiști greu de distins",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist în geacă galbenă pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Coloane de fum, scenă largă, artiști mici",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Fum dens acoperă ecranul și scena",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Fum peste ecran, scena abia vizibilă",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Lumini albastre, fum, artiști invizibili",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Două artiste cu microfon pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă blondă pe ecran, fum mult",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artiste cântând pe ecran, fum lateral",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artist cu microfon pe ecran, mulțime",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Grafică roz acoperă artiștii de pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Forme roz și fum peste ecran",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 2,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Ecran roz, artist abia vizibil",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Grafică roz, artist parțial pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 2,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Ecran aproape complet roz, fum",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 4,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Artist cu șapcă între forme roz",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 6,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Artist în geacă clar pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 5,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Artist pe ecran, text roz scenic",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Forme roz mari, artist mic pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Grafică roz dominantă, artist parțial",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 2,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Ecran roz, artist abia schițat",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artist mic între panouri roz",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 1,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Ecran roz neclar, fără artist distinct",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artist parțial după forme roz",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 7,
+  "public": 4,
+  "cadru": 7,
+  "motiv": "Artist cu microfon clar pe ecran",
+  "ai": true
+ }
+]
