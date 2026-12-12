@@ -16,6 +16,8 @@ Proiect construit la Hackstage 2026 (București, 12–13 decembrie), challenge-u
 Pornire, teste și contractul API: [`backend/README.md`](backend/README.md).
 Regizorul AI și montajele din filmări reale de fani (Ye, Bruno Mars): [`regizor/README.md`](regizor/README.md). Interfața: [`frontend/README.md`](frontend/README.md).
 
+**Video de demo** (1:08): [`docs/demo/crowdcut_demo.mp4`](docs/demo/crowdcut_demo.mp4). Trece prin upload, apoi prin consola organizatorului (ziua 3, Bruno Mars × ROSÉ), arată montajul AI și butoanele „Postează” și „Trimite artistului”.
+
 ## Echipa
 - Bogdan (b0gdamc): motorul (sincronizare, notare AI, montaj)
 - Lucas (LucasBondaret8): aplicația (upload, rezultat, QR) și demo-ul
@@ -34,9 +36,11 @@ Cerință din regulament: biblioteci, componente open-source, unelte AI și ce p
 **Biblioteci open-source**
 - Python: FastAPI, Uvicorn, NumPy, SciPy, librosa, OpenCV, segno (QR), pytest.
 - Unelte: ffmpeg (audio, cadre, randare), cloudflared (tunel public pentru demo).
+- Video-ul de demo: HyperFrames (HTML randat în video), Playwright (înregistrarea site-ului), GSAP (animații).
 - Fonturi: Montserrat și Anton (Google Fonts).
 
 **Conținut**
 - Filmarea de test cu licență liberă: Layal Abboud, Maimes Festival 2017, de pe Wikimedia Commons (folosită doar local, la teste; nu e în repo).
 - `frontend/demo/media/montaj_demo.mp4`: imagini generate cu AI, artist fictiv; marcat ca atare în aplicație.
+- `docs/demo/crowdcut_demo.mp4`: înregistrare reală a machetei, montată cu Claude Code în HyperFrames. Sunetul din scena cu montajul e piesa APT. (Bruno Mars × ROSÉ), cu drepturi, folosită doar pentru jurizare.
 - Interfața imită stilul aplicației Beach, Please! doar ca machetă de demo; nu folosește logo-ul sau materialele lor.
