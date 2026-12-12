@@ -1,0 +1,141 @@
+{
+ "cadre": [
+  {
+   "nr": 1,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 2,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 3,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 4,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 5,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 6,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 7,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 8,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  }
+ ],
+ "blocuri": [
+  {
+   "tip": "titlu",
+   "la_secunda": 1.2,
+   "kicker": "LIVE · LOS ANGELES",
+   "titlu": "APT.",
+   "subtitlu": "BRUNO MARS × ROSÉ",
+   "ancora": "stanga_sus",
+   "animatie": "mask_reveal"
+  },
+  {
+   "tip": "meta",
+   "la_secunda": 5.6,
+   "kicker": "SURPRISE GUEST",
+   "titlu": "SOFI STADIUM",
+   "subtitlu": "07.13.2025",
+   "ancora": "stanga_jos",
+   "animatie": "fade_blur"
+  },
+  {
+   "tip": "credit",
+   "la_secunda": 10.3,
+   "kicker": "",
+   "titlu": "FILMED BY",
+   "subtitlu": "@enchanted2meetu · @m.scenediary · @yovani.castillo06 · @eunjeeez · @ukimee · @ahmadhassanfaisal · @alb4lone",
+   "ancora": "stanga_jos",
+   "animatie": "fade_blur"
+  },
+  {
+   "tip": "end_card",
+   "la_secunda": 30.0,
+   "kicker": "",
+   "titlu": "APT.",
+   "subtitlu": "BLACKPINK DEADLINE TOUR · LA",
+   "ancora": "centru",
+   "animatie": "tracking_in"
+  }
+ ],
+ "descriere_postare": "Nimeni nu se aștepta la asta: Bruno Mars a urcat pe scenă lângă ROSÉ pentru APT. pe SoFi Stadium, la BLACKPINK Deadline Tour, pe 13 iulie 2025. Tot stadionul a cântat „apateu” până au căzut confetti. Momentul e văzut prin telefoanele fanilor care au fost acolo: @enchanted2meetu, @m.scenediary, @yovani.castillo06, @eunjeeez, @ukimee, @ahmadhassanfaisal și @alb4lone. Mulțumim!",
+ "hashtaguri": [
+  "#BrunoMars",
+  "#ROSE",
+  "#APT",
+  "#BLACKPINK",
+  "#DeadlineTour",
+  "#SoFiStadium",
+  "#LosAngeles",
+  "#live"
+ ],
+ "mesaj_artist": "Bruno, ți-am pregătit recap-ul vertical de 32 de secunde cu apariția surpriză de la SoFi, cu APT. alături de ROSÉ, montat pe beat din filmările a șapte fani, cu credit pentru fiecare. Are look de film roz, tăieturi seci și se încheie cu confetti, ca să meargă în buclă pe TikTok și Reels. E gata de postat, iar textul pe ecran e minimal și stă în afara zonelor de butoane.",
+ "explicatie": "Profilul permite doar tăietura și fade-ul spre negru și exclude flash-urile, zoom-urile și glitch-ul. De aceea toate cele 8 intrări sunt tăieturi seci pe beat, conform regulii de peste 85–90% din manual. Am renunțat și la fade-ul spre negru de la final, pe care manualul îl trece la semne de amatorism. Push-ul lent apare doar pe trei cadre: deschiderea largă, artistul în cercul de lumină și confetti. Astfel apare un pattern interrupt discret, fără efecte digitale. Primul cadru, cu cei doi artiști și tribunele roz, e chiar hook-ul. Titlul APT. intră la 1,2 s cu mask reveal, în stânga sus, peste tribunele întunecate, ca să nu acopere artiștii, care stau jos. Locația și data intră pe cadrul 2, în stânga jos, în zona întunecată de sub ecran. Creditele vin cu fade blur pe cadrul 3 și au destul timp pe ecran pentru cele șapte handle-uri. End card-ul centrat, cu singurul tracking in din clip, cade pe confetti, culminarea din ritmul profilului. Toate blocurile folosesc majusculele condensate din profil și nu se suprapun în timp.",
+ "blocuri_randate": [
+  {
+   "tip": "titlu",
+   "la_secunda": 1.2,
+   "kicker": "LIVE · LOS ANGELES",
+   "titlu": "APT.",
+   "subtitlu": "BRUNO MARS × ROSÉ",
+   "ancora": "stanga_sus",
+   "animatie": "mask_reveal",
+   "t_on": 1.494,
+   "t_off": 6.681
+  },
+  {
+   "tip": "meta",
+   "la_secunda": 5.6,
+   "kicker": "SURPRISE GUEST",
+   "titlu": "SOFI STADIUM",
+   "subtitlu": "07.13.2025",
+   "ancora": "stanga_jos",
+   "animatie": "fade_blur",
+   "t_on": 6.781,
+   "t_off": 9.839
+  },
+  {
+   "tip": "credit",
+   "la_secunda": 10.3,
+   "kicker": "",
+   "titlu": "FILMED BY",
+   "subtitlu": "@enchanted2meetu · @m.scenediary · @yovani.castillo06 · @eunjeeez · @ukimee · @ahmadhassanfaisal · @alb4lone",
+   "ancora": "stanga_jos",
+   "animatie": "fade_blur",
+   "t_on": 10.968,
+   "t_off": 17.734
+  },
+  {
+   "tip": "end_card",
+   "la_secunda": 30.0,
+   "kicker": "",
+   "titlu": "APT.",
+   "subtitlu": "BLACKPINK DEADLINE TOUR · LA",
+   "ancora": "centru",
+   "animatie": "tracking_in",
+   "t_on": 28.95,
+   "t_off": 32.0
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "artist": 4,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecran gigant cu artistul, lumini albe, public mic jos",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistul cu microfon pe ecran, raze și lasere roșii",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Ecran roz, artistul neclar, schelă în dreapta",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 2,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Glob luminos, fan cu telefonul ridicat în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 1,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Mulțime în fața globului, scena departe, raze verticale",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 1,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Glob mare, mulțime densă, telefoane ridicate",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 1,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Glob central, siluete publicului, raze de lumină",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Figuri roșii mici pe scenă, glob, public",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 3,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artiști în roșu pe glob, cadru înclinat",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 2,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Fan cu telefon, glob, scena roșie îndepărtată",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 2,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Imagine înclinată, ceață albă, fan în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 6,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistul cântând pe ecran înclinat, lasere roșii",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 6,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistul cu șapcă și microfon pe ecran roz",
+  "ai": true
+ }
+]

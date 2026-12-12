@@ -13,7 +13,8 @@ Proiect construit la Hackstage 2026 (București, 12–13 decembrie), challenge-u
 4. Se alege cel mai bun unghi pe fiecare moment, fără tăieturi prea dese, și se randează un clip vertical 9:16 cu sunetul piesei.
 5. Pagina arată montajul și „de ce a ales AI-ul unghiul ăsta”.
 
-Pornire, teste și contractul API: [`backend/README.md`](backend/README.md). Interfața: [`frontend/README.md`](frontend/README.md).
+Pornire, teste și contractul API: [`backend/README.md`](backend/README.md).
+Regizorul AI și montajele din filmări reale de fani (Ye, Bruno Mars): [`regizor/README.md`](regizor/README.md). Interfața: [`frontend/README.md`](frontend/README.md).
 
 ## Echipa
 - Bogdan (b0gdamc): motorul (sincronizare, notare AI, montaj)

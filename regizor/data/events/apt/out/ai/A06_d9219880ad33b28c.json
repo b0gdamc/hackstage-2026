@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 9,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Doi artiști aproape, cântăreața blondă la microfon; watermark HOT TOPIC",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo îmbrățișat, întuneric, watermark vizibil",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artist neclar, mișcat, tăiat în margine, watermark",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 6,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Ambii artiști în picioare, departe, watermark",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 6,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Rapper cu mâna la față, tribune roz, watermark",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Artist mic la margine, tribune luminate, watermark",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 4,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Duo mic pe scenă, stadion în fundal, watermark",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 6,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Rapper dansând, centrat, întuneric, watermark",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 4,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Rapper mic, mișcat, mult negru, watermark",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 2,
+  "public": 1,
+  "cadru": 1,
+  "motiv": "Silueta artistului abia vizibilă, aproape negru",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Doar tribune întunecate, niciun artist, watermark",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Cântăreața blondă din spate, jachetă colorată, watermark",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda din spate, rapperul tăiat în dreapta",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo față în față, slab luminat, watermark",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 5,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Blonda aplecată, rapper în umbră, watermark",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 4,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artiști în colțul stâng, aplecați, foarte întunecat",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 5,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda scuturând părul, mică și mișcată",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo dansând împreună, departe, watermark",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 3,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Rapper tăiat la margine stânga, restul negru",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 5,
+  "public": 6,
+  "cadru": 3,
+  "motiv": "Confetti roșii, artiști mici, bețe luminoase public",
+  "ai": true
+ }
+]

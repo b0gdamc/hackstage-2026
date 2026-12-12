@@ -23,3 +23,7 @@ samples/real/
 renders/
 songs/
 tunnel_url.txt
+
+# Regizorul AI: clipurile fanilor, montajele și editurile finale (Ye, Bruno Mars) intră în repo
+!regizor/data/**/*.mp4
+regizor/**/*.frames.npz

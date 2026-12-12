@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 8,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo îmbrățișat aproape, fundal negru, watermark HOT TOPIC",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 8,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Cei doi cântă alături, bine luminați, watermark vizibil",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 8,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo cântând împreună, jachete colorate, watermark prezent",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 6,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artiști întorși cu spatele, mai întunecat, watermark",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artist parțial ieșit din cadru, întuneric, watermark",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Bărbat cu braț ridicat, femeia tăiată, watermark",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo mergând pe scenă, cadru larg, watermark",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 5,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artiști mici, departe, mult negru, watermark",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 7,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Bărbat pe scenă, stadion luminat mov în spate",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 7,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Pumn ridicat, tribune pline în fundal, watermark",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Artist tăiat la margine, tribune mov, watermark",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 3,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Artistă mică la margine, stadion în fundal",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Duo mic pe scenă, tribune luminate, watermark",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 4,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Bărbat cu brațul întins, departe, stadion vizibil",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 3,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artist mic, întunecat, mult spațiu gol",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Bărbat dansând, femeia tăiată la margine",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo energic, femeia cu jacheta galbenă, watermark",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 0,
+  "cadru": 1,
+  "motiv": "Siluetă abia vizibilă în întuneric, watermark",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 1,
+  "public": 0,
+  "cadru": 1,
+  "motiv": "Artist aproape invizibil, imagine foarte întunecată",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Bărbat mic, slab luminat, cadru gol",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Doar scenă întunecată, fără artist",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 5,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Artistă la margine cântând, tribune în spate",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 7,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda cu microfon mergând, bine luminată",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda cu spatele, jacheta cu inscripții",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artista cu spatele, păr blond lung",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda și bărbatul, ea cu spatele",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 5,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artista acoperă partenerul, cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Duo pe scenă, ea cântând din profil",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 5,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artista aplecată, bărbatul în picioare, întuneric",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 5,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Bărbat arătând, artista aplecată jos",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 4,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artista aplecată, fețe greu de văzut",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 4,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Similar, artista aplecată, imagine întunecată",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda scuturând părul, mișcare dinamică",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artista dansând, braț întins, jachetă colorată",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 6,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Blonda atinge bărbatul aplecat, moment jucăuș",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 4,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Duo neclar, mișcat, întunecat",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 4,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Artiști alergând, imagine blurată",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 2,
+  "public": 0,
+  "cadru": 1,
+  "motiv": "Mișcare puternică, artist neclar, blur",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 4,
+  "public": 6,
+  "cadru": 3,
+  "motiv": "Confetti roșii, scenă colorată, artist mic",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 3,
+  "public": 6,
+  "cadru": 3,
+  "motiv": "Confetti și ecran roz, artist tăiat",
+  "ai": true
+ }
+]

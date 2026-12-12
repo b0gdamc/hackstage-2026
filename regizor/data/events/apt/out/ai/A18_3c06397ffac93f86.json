@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 7,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Doi artiști apropiați pe scenă, lumini roz pe tribune",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 7,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Artistă blondă clară, agent de pază în dreapta",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 7,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artistă blondă de spate, tribune pline cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 4,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Agent de pază în centru, artiști tăiați la margini",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artiști mici departe, reflectoare și tribune roz",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Două fascicule de lumină, artiști mici jos",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artiști mici pe scenă, reflectoare diagonale frumoase",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Un artist mic sub reflectoare, stadion plin",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Doi artiști dansând departe, fascicule albe",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă blondă mică, lumini violet în tribune",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Doi artiști la margini, pază în mijloc",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artist pe scenă, pază și spectator în colț",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artist în centru, agent de pază în dreapta",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artist stânga, pază în prim-plan dreapta",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 3,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Artist mic sub reflector, scenă întunecată",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Artiști minusculi jos, cadru mult întunecat",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Artiști abia vizibili, capete de spectatori jos",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 1,
+  "public": 7,
+  "cadru": 3,
+  "motiv": "Confetti mișcat, imagine neclară, artist tăiat jos",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 2,
+  "public": 8,
+  "cadru": 6,
+  "motiv": "Explozie de confetti colorat, artiști mici",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 8,
+  "cadru": 7,
+  "motiv": "Ploaie de confetti luminat, artist pe scenă",
+  "ai": true
+ }
+]

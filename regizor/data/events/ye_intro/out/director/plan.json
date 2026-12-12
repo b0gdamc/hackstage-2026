@@ -1,0 +1,144 @@
+{
+ "cadre": [
+  {
+   "nr": 1,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 2,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 3,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 4,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 5,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 6,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 7,
+   "efect": "push_lent",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 8,
+   "efect": "nimic",
+   "tranzitie_intrare": "taietura"
+  },
+  {
+   "nr": 9,
+   "efect": "push_lent",
+   "tranzitie_intrare": "fade_negru"
+  }
+ ],
+ "blocuri": [
+  {
+   "tip": "titlu",
+   "la_secunda": 1.25,
+   "kicker": "LIVE · CHICAGO",
+   "titlu": "HOMECOMING",
+   "subtitlu": "",
+   "ancora": "stanga_jos",
+   "animatie": "mask_reveal"
+  },
+  {
+   "tip": "meta",
+   "la_secunda": 5.0,
+   "kicker": "",
+   "titlu": "SOLDIER FIELD · CHICAGO",
+   "subtitlu": "",
+   "ancora": "stanga_sus",
+   "animatie": "fade_blur"
+  },
+  {
+   "tip": "credit",
+   "la_secunda": 9.4,
+   "kicker": "FILMED BY",
+   "titlu": "@mikeroccovioli · @bmcb96 · @moshpitmel",
+   "subtitlu": "",
+   "ancora": "stanga_jos",
+   "animatie": "fade_blur"
+  },
+  {
+   "tip": "end_card",
+   "la_secunda": 30.13,
+   "kicker": "",
+   "titlu": "YE",
+   "subtitlu": "HOMECOMING",
+   "ancora": "centru",
+   "animatie": "tracking_in"
+  }
+ ],
+ "descriere_postare": "Homecoming acasă, pe Soldier Field. Globul, fumul și un stadion întreg cu lanternele sus, filmate de fani și montate în alb-negru. Chicago, mersi pentru seara asta.",
+ "hashtaguri": [
+  "#Ye",
+  "#Homecoming",
+  "#Chicago",
+  "#SoldierField",
+  "#BULLY",
+  "#Live"
+ ],
+ "mesaj_artist": "Vă trimitem recap-ul de 32 de secunde de la Soldier Field, montat din filmările a trei fani pe Homecoming. L-am lucrat în alb-negru dur, cu cadre lungi și tăieturi seci, iar la final închidem pe wordmark-ul YE. Fanii sunt creditați în clip.",
+ "explicatie": "Profilul permite doar tăietura și fade-ul la negru, fără flash, glitch sau zoom. De aceea toate trecerile sunt tăieturi seci pe beat. Singurul fade_negru intră pe ultimul cadru, cum cere profilul, ca să pregătească wordmark-ul final. Pe planurile largi cu globul, fumul și scânteile am pus push_lent, ca imaginea să respire în ritmul lent al lui Censori. Cadrele cu artistul și cu publicul rămân fixe. Primul cadru e chiar hook-ul: globul luminos în stadion, care intră direct cu tăietură. Textul respectă manualul: titlul HOMECOMING apare cu mask_reveal la ~1,25 s, peste cadrul larg, în stânga jos. Acolo zona e întunecată, departe de ecranul cu artistul din stânga sus și de glob. Locația apare în stânga sus peste cerul negru din cadrul 2, iar creditul cu handle-urile exacte apare în stânga jos pe cadrul 3, ambele cu fade_blur. Marginea stângă e aceeași pentru toate. End card-ul YE / HOMECOMING e centrat pe ultimele ~1,9 s și folosește singurul tracking_in din clip. E minimalist, ca un wordmark sans-serif cu majuscule. Blocurile nu se suprapun, iar data nu am inventat-o, pentru că nu a fost dată.",
+ "blocuri_randate": [
+  {
+   "tip": "titlu",
+   "la_secunda": 1.25,
+   "kicker": "LIVE · CHICAGO",
+   "titlu": "HOMECOMING",
+   "subtitlu": "",
+   "ancora": "stanga_jos",
+   "animatie": "mask_reveal",
+   "t_on": 2.099,
+   "t_off": 5.057
+  },
+  {
+   "tip": "meta",
+   "la_secunda": 5.0,
+   "kicker": "",
+   "titlu": "SOLDIER FIELD · CHICAGO",
+   "subtitlu": "",
+   "ancora": "stanga_sus",
+   "animatie": "fade_blur",
+   "t_on": 5.157,
+   "t_off": 7.565
+  },
+  {
+   "tip": "credit",
+   "la_secunda": 9.4,
+   "kicker": "FILMED BY",
+   "titlu": "@mikeroccovioli · @bmcb96 · @moshpitmel",
+   "subtitlu": "",
+   "ancora": "stanga_jos",
+   "animatie": "fade_blur",
+   "t_on": 9.622,
+   "t_off": 15.088
+  },
+  {
+   "tip": "end_card",
+   "la_secunda": 30.13,
+   "kicker": "",
+   "titlu": "YE",
+   "subtitlu": "HOMECOMING",
+   "ancora": "centru",
+   "animatie": "tracking_in",
+   "t_on": 29.55,
+   "t_off": 32.0
+  }
+ ]
+}

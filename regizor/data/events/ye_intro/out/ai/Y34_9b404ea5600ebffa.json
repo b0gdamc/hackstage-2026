@@ -1,0 +1,74 @@
+[
+ {
+  "nr": 1,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Scenă glob luminos, artist minuscul pe ecran îndepărtat",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Glob pe scenă, fum albastru, stadion plin de lumini",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Glob central, mulțime cu telefoane, cer negru mult",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Același unghi larg, fum colorat, artist abia vizibil",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Glob tăiat ușor la dreapta, stadion întunecat",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Ecran mic cu artistul, mâini ridicate în față",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Ecran luminos sus, telefoane ridicate, glob centrat",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Glob bine centrat, ecran artist clar mai luminos",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Glob la dreapta, fum, public cu lumini telefoane",
+  "ai": true
+ }
+]

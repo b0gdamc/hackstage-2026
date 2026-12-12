@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane îndepărtate, mulțime cu lightsticks în întuneric",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane cu fum roz, artist mic pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Mișcare bruscă, totul neclar și tremurat",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecran supraexpus și mișcat, detalii pierdute",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecran luminos cu fum, mulțime densă dedesubt",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 5,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Zoom pe ecran roz, artist în costum colorat",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 5,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Ecran roz cu artistul, fum deasupra scenei",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Ecrane depărtate, capete și telefoane în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 2,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Lightsticks roz ridicate, scena departe și întunecată",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 2,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Fani cu lightsticks și telefoane, ecrane mici",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 1,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Cadru întunecat, ecrane minuscule în depărtare",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 2,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Capete în prim-plan acoperă jumătate din imagine",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Scenă supraexpusă, spatele unei fane în față",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecrane cu artistul, fani filmând în față",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 7,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistă blondă cântând pe ecran, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 7,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistă blondă cu microfon pe ecran mare",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 1,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Ecran complet alb, artist invizibil",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 0,
+  "public": 3,
+  "cadru": 1,
+  "motiv": "Imagine total mișcată, lumini întinse",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 3,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Mâini ridicate, scenă mică și neclară",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 0,
+  "public": 8,
+  "cadru": 4,
+  "motiv": "Lightsticks roz agitate, tribune pline, fără scenă",
+  "ai": true
+ }
+]

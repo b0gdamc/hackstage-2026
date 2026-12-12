@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 5,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artist pe ecran gigant, fum, mulțime jos",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Fum acoperă ecranul, artiști mici pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Scena plină de fum, ecran cu artiști mici",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 3,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Fum dens peste ecran, artist abia vizibil",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecran violet cu artist parțial acoperit de fum",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecran roz cu fum, fără artist clar",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Ecran roz, picioare artist, obiect roșu în colț",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecran roz, artist parțial, fum sus",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecran cu haine artist, fum, mulțime jos",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 1,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Ecran roz gol, obiect roșu în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 1,
+  "public": 7,
+  "cadru": 4,
+  "motiv": "Arena și pasarela, mulțime mare, artist minuscul",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 0,
+  "public": 6,
+  "cadru": 1,
+  "motiv": "Obiect roșu acoperă mult din imagine",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 1,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Pasarelă luminată, tribune pline, lumini roz",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 4,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Ecran tăiat, artist neclar, mulțime jos",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 8,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Artistă blondă cu microfon clar pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 8,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Artistă cântând pe ecran, lumini scenă",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 7,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artist în geacă galbenă pe ecran, întreg",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 4,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Confetti peste ecran, artist neclar",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 1,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Ecran alb, confetti colorate în aer",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 8,
+  "cadru": 3,
+  "motiv": "Confetti peste arenă, obiect roșu jos",
+  "ai": true
+ }
+]

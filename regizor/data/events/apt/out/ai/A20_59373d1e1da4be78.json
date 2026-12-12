@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 2,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Fum pe scenă, artiști mici jos, ecran parțial",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Ecran cu scena și public, fum lateral",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecran larg cu scena și mulțimea din față",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Cântăreața blondă pe ecran, prim-plan clar",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Cântăreț cu microfon pe ecran, tăiat lateral",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Cântăreț neclar pe ecran roz cu litera A",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Imagine mișcată, artista greu de distins pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Cântăreț parțial pe ecran, mult spațiu negru",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 5,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artista blondă mișcată pe ecran înclinat",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist mic în centrul ecranului roz",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Artist mic pe ecran, lightstick roșu în față",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 6,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Cântăreț zâmbind, lightstick roșu acoperă jos",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 9,
+  "public": 0,
+  "cadru": 8,
+  "motiv": "Cântăreț cu șapcă și microfon, mare și clar",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 8,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artista blondă cântând, prim-plan ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 7,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artista blondă cu microfon, mișcare și blur",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 8,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Artista blondă cu microfon, lumini mov frumoase",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 7,
+  "public": 0,
+  "cadru": 7,
+  "motiv": "Cântăreț în picioare pe ecran, corp întreg",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Confetti și mișcare, artistul abia se vede",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 0,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Grafică roz cu logo pe ecran, fără artist",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 2,
+  "cadru": 6,
+  "motiv": "Artist mic pe scenă sub ploaie de confetti",
+  "ai": true
+ }
+]

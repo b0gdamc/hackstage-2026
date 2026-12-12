@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 8,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Două artiste îmbrățișate aproape, lumină puternică, bodyguard lângă",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 8,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Două artiste cântând la microfon, aproape de margine",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 7,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artiste parțial acoperite de bodyguard în dreapta",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 6,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă blondă din spate, bodyguard acoperă cealaltă",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă blondă din spate, cadru tăiat",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Artistă tăiată la margine stânga, mult public roz",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 6,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artistă cu jachetă colorată lângă bodyguard, public luminos",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 6,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Două artiste pe scenă, bodyguard între ele",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 3,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Artiste mici, tribune roz pline, reflectoare",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 7,
+  "cadru": 5,
+  "motiv": "Plan larg, artiste mici, stadion roz",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Reflectoare diagonale, artiste mici jos",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 2,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "Artistă minusculă, capete în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Două artiste mici sub reflectoare",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiste mici dansând, tribune pline",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 3,
+  "public": 6,
+  "cadru": 4,
+  "motiv": "O artistă mică, bodyguard, întuneric jos",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artistă mică, fascicule de lumină",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Două artiste mici pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiste mici, tribune cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Două artiste vizibile, reflectoare albe",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiste lângă bodyguard, lumină laterală",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artistă pe scenă, fascicul luminos frumos",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiste lângă bodyguard, cap spectator jos",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiste mijlocii, spectator în colț",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 5,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Artistă mergând, tribune roz aprinse",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă mică, cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă în stânga, bodyguard dreapta",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă cântând, bodyguard alături",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artistă mică, fascicul diagonal",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artiste mici, mult întuneric",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 3,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artistă arătând, cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 2,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Artiste minuscule, jumătate neagră",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Artiste mici, spectator în față",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Artiste mici, reflector, întuneric jos",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 4,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Fum roz, artiste pe scenă, tribune luminate",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 1,
+  "public": 8,
+  "cadru": 6,
+  "motiv": "Explozie de confetti, artiste aproape invizibile",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 3,
+  "public": 8,
+  "cadru": 7,
+  "motiv": "Confetti abundent, lumină albastră, artistă jos",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 3,
+  "public": 8,
+  "cadru": 7,
+  "motiv": "Ploaie de confetti, artiste mici",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 4,
+  "public": 8,
+  "cadru": 7,
+  "motiv": "Confetti colorat, artistă cu brațe întinse",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 4,
+  "public": 9,
+  "cadru": 8,
+  "motiv": "Confetti dens strălucitor, reflectoare, artistă centrală",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 4,
+  "public": 9,
+  "cadru": 8,
+  "motiv": "Final cu confetti, artistă luminată central",
+  "ai": true
+ }
+]

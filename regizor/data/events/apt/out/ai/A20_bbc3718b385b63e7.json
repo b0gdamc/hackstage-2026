@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 3,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Fum roz pe ecran, dansatori mici pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist pe ecran parțial acoperit de fum",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 2,
+  "cadru": 4,
+  "motiv": "Scenă largă, artistă mică, coloane de fum",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 3,
+  "public": 2,
+  "cadru": 5,
+  "motiv": "Ecran luminos cu artistă departe, câteva capete",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 2,
+  "cadru": 4,
+  "motiv": "Ecran mare cu imagine neclară, public în față",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Ecran supraexpus, artistă albă neclară",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artistă blondă pe ecran, ușor neclară",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artistă tăiată la marginea ecranului",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artist cu microfon pe ecran, geacă galbenă",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 6,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artist pe ecran supraexpus, alb puternic",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 5,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Ecran roz cu artist dansând, mișcat",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artist mișcat pe ecran roz, neclar",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artistă neclară pe ecran roz",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 2,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Doar păr blond mișcat pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 5,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist mic pe ecran roz, încadrare decentă",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist pe ecran, cadru întunecat lateral",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 4,
+  "public": 0,
+  "cadru": 4,
+  "motiv": "Artistă neclară pe ecran în colț",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Ecran alb supraexpus, artist abia vizibil",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist mic pe ecran roz",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 4,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist în mers pe ecran roz",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 4,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Artist pe ecran, obiect roșu jos",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 4,
+  "public": 2,
+  "cadru": 4,
+  "motiv": "Lightstick roșu în prim-plan peste scenă",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 6,
+  "public": 2,
+  "cadru": 5,
+  "motiv": "Artist întreg pe ecran, lightstick în față",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 8,
+  "public": 2,
+  "cadru": 6,
+  "motiv": "Artist cântând clar pe ecran, lightstick jos",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Artist cu microfon, mare și clar",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 6,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artist din profil, tăiat de margine",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artistă blondă cântând aproape pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 4,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artistă blondă foarte neclară, mișcată",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 3,
+  "public": 0,
+  "cadru": 3,
+  "motiv": "Artistă mică jos în cadru întunecat",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 7,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artistă cântând expresiv pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 6,
+  "public": 0,
+  "cadru": 6,
+  "motiv": "Artistă blondă cu lumini mov",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 5,
+  "public": 0,
+  "cadru": 5,
+  "motiv": "Artistă aplecată, lumini mov",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 0,
+  "public": 0,
+  "cadru": 2,
+  "motiv": "Doar structuri și lumini, fără artist",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 5,
+  "public": 1,
+  "cadru": 5,
+  "motiv": "Artist pe scenă cu microfon, departe",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 4,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Mână ridicată în față, artistă neclară",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 3,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Cap de spectator acoperă ecranul",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 5,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Geacă artist pe ecran, cadru înclinat",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 3,
+  "public": 2,
+  "cadru": 5,
+  "motiv": "Confetti pe scenă, artist mic",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 3,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Ploaie de confetti, lumini, artist departe",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 3,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Confetti și artist mic pe scenă",
+  "ai": true
+ }
+]

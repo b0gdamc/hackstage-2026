@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 4,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Ecran cu rapper în galben, mult întuneric deasupra",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 2,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Scenă îndepărtată cu fum, artiști minusculi",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 2,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Scenă largă cu fum, ecran mic, fără prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 4,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Cântăreață blondă pe ecran, cer negru dominant",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Rapper cu microfon pe ecran, lumini mov",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 3,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecrane roz cu imagini fragmentate ale rapperului",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Ecran roz neclar, fragmente de artist",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 3,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Panouri roz vii, artist parțial vizibil",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 3,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Ecran cu artist mișcat, neclar",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 3,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Dansatori pe panouri roz, scenă departe",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Panouri roz cu siluete mici întunecate",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Rapper pe ecran roz, contrast bun",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Ecran cu rapper, mulțime cu lumini jos",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecran mic cu blondă, stadion întunecat",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Blondă cântând pe ecran, public luminat",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Cântăreață blondă pe ecran, mulțime cu beţe luminoase",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 1,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecran alb gol, lumină violetă, artiști minusculi",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artificii și confetti peste scenă, artist neclar",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 5,
+  "public": 6,
+  "cadru": 7,
+  "motiv": "Rapper pe ecran, jeturi colorate și confetti",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Explozie de confetti roșu-albastru, scenă aglomerată",
+  "ai": true
+ }
+]

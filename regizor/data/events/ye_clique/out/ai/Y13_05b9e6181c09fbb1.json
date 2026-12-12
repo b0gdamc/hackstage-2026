@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "artist": 1,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Glob luminat, laser roșu, ecran mic cu siluetă în colț",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 0,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Glob cu lumini verticale, mii de telefoane aprinse",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 0,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Glob și laser, ecran gol, sală cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 0,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Glob întunecat, laser roșu, ecran aproape gol",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Ecran cu artist mic sus, glob luminat jos",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 1,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Telefoane aprinse dens, glob cu bare luminoase",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 1,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Glob cu lumini verticale, ecran neclar sus",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 1,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Glob central, ecran mic cu imagine neclară",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 3,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artist vizibil pe ecran mic, glob cu laser",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 0,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Glob întunecat, laser roșu, fără ecran vizibil",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 2,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Ecran mic cu artist, glob tăiat la margine",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 0,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Imagine mișcată, glob neclar, foarte întunecat",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 0,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Glob cu laser, lumini verticale, fără ecran",
+  "ai": true
+ }
+]

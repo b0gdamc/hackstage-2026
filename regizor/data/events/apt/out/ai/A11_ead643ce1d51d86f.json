@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 6,
+  "public": 2,
+  "cadru": 4,
+  "motiv": "Ecran mare cu cântăreț, fum, partea de jos întunecată",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 1,
+  "public": 1,
+  "cadru": 1,
+  "motiv": "Imagine foarte întunecată, ecran neclar, aproape nimic vizibil",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Artist mic pe ecran, fum, mult negru jos",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 8,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Cântăreață blondă clar pe ecran, fum alături",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 8,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Cântăreț cu microfon mare pe ecran, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 5,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Ecran roz cu litere APT, fum, artist parțial",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 3,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Litere APT pe ecran, jumătate inferioară neagră",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Scenă îndepărtată APT, capete de spectatori în față",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane îndepărtate cu artiști, mulțime întunecată dedesubt",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "APT roz departe, siluete de public în prim-plan",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecran APT luminos, beţe luminoase roz în public",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecran APT cu artiști, stadion plin, lumini roz",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Cântăreț dublat pe ecrane, lightstick-uri roz aprinse",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Cântăreață blondă pe trei ecrane, public cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 5,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Ecrane mari cu cântăreața, lumini puternice, mulțime",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Cântăreața cântând pe ecrane, scenă strălucitoare",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 5,
+  "public": 4,
+  "cadru": 6,
+  "motiv": "Cântăreț în galben pe ecrane, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Imagine mișcată, ecrane neclare, lumini scenă",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 2,
+  "public": 7,
+  "cadru": 6,
+  "motiv": "Ecrane roz uriașe, stadion plin, dansatori mici",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 2,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Telefon al altui fan acoperă cadrul, ecran roz",
+  "ai": true
+ }
+]

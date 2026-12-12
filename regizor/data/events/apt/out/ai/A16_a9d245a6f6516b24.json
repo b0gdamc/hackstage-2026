@@ -1,0 +1,162 @@
+[
+ {
+  "nr": 1,
+  "artist": 4,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Ecran mare cu artistă, fum pe scenă, mulțime mică jos",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 3,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Coloane de fum, artist mic pe scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 2,
+  "public": 3,
+  "cadru": 4,
+  "motiv": "Scenă largă, ecran întunecat, artiști minusculi",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Artistă blondă pe ecran, prim-plan cu geacă colorată",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Artist cu șapcă cântând la microfon pe ecran",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 4,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Artist parțial acoperit de panou roz",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 2,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Siluetă neclară, mișcată, pe fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 0,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Doar ecran roz gol, nimic pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 7,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Cei doi artiști îmbrățișați pe ecran, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 4,
+  "public": 1,
+  "cadru": 4,
+  "motiv": "Artist mic în picioare pe fundal roz",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 3,
+  "public": 1,
+  "cadru": 3,
+  "motiv": "Artist mic, întunecat, lângă panou roz",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 0,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Ecran roz complet gol",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 8,
+  "public": 1,
+  "cadru": 7,
+  "motiv": "Artist cu șapcă și geacă galbenă cântând",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 7,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Artista blondă cântând, ușor estompată",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 6,
+  "public": 1,
+  "cadru": 5,
+  "motiv": "Artista blondă cu microfon, imagine neclară",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 9,
+  "public": 1,
+  "cadru": 8,
+  "motiv": "Prim-plan clar, artista cântând cu microfon",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 0,
+  "public": 2,
+  "cadru": 1,
+  "motiv": "Ecran supraexpus alb, nimic vizibil",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 5,
+  "public": 1,
+  "cadru": 5,
+  "motiv": "Confetti zburând, artiști neclari în mișcare",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 6,
+  "public": 1,
+  "cadru": 6,
+  "motiv": "Artist aplecat, geacă galbenă, confetti",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 1,
+  "cadru": 5,
+  "motiv": "Artist mic îngenuncheat pe scenă, confetti",
+  "ai": true
+ }
+]

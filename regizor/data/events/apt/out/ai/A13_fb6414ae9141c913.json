@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 5,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Ecrane cu artiști, text roz suprapus, benzi negre mari",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Artiști pe ecrane laterale, fum, text roz deasupra",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 3,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Scenă îndepărtată cu fum, ecrane mici, text",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 3,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Fum acoperă ecranele, lumină mov, text suprapus",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 3,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Confetti și fum peste scenă, text roz",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 6,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Prim-plan blond pe ecrane, fum, benzi negre",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 5,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Blondă pe ecran, scenă în fum, text",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 6,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Artiste pe ecrane laterale, fum central",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 6,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Bruno Mars cântând pe ecrane, text suprapus",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 4,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecran roz dominant, artist parțial la stânga",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 4,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Perete roz, artist mic în colț",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecrane roz, artist pe margine stângă",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 4,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Roz uniform, artist tăiat la stânga",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecran roz gol, fum, artist abia vizibil",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 4,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Artist în colț, panouri roz mari",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 6,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Bruno Mars pe trei ecrane, mulțime jos",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 5,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Artiști pe ecrane, litere roz pe mijloc",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Litere APT roz, aproape fără artist",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Litere APT, artiști mici dansând",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Panou roz, artist mic la stânga",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Litere uriașe roz, figuri mici",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Ecran roz, artist parțial stânga",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 3,
+  "public": 3,
+  "cadru": 2,
+  "motiv": "Panouri roz, artist dansând în colț",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 7,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Bruno Mars clar pe ecrane, cântând",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 7,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Bruno pe ecrane, logo roz central",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 6,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Bruno cu șapcă pe ecrane, roz",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 7,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Artiste blonde în prim-plan pe ecrane",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 6,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Blondă pe ecrane, lumini albe",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 4,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Capete blonde aplecate, lumini scenă",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 5,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Artistă cu păr roșcat pe ecrane",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 6,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Blondă cântând pe ecrane, mulțime",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 6,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Prim-plan blond pe ecrane, lumini",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 1,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Doar reflectoare mov, scenă goală",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 5,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Bruno pe ecrane, artificii pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 6,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Artiști pe ecrane, fum și scântei",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 5,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Bruno cu pălărie pe ecrane, fum",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 5,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Ecrane înclinate, Bruno, text galben",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 2,
+  "public": 4,
+  "cadru": 2,
+  "motiv": "Fum roz acoperă scena, artiști minusculi",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 3,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Scenă îndepărtată, fum, figuri mici",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 3,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Confetti, artist mic pe scenă",
+  "ai": true
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "artist": 5,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Ecran gigant cu artiștii, jumătatea de jos întunecată",
+  "ai": true
+ },
+ {
+  "nr": 2,
+  "artist": 5,
+  "public": 2,
+  "cadru": 3,
+  "motiv": "Ecran cu artiști în galben, mult negru jos",
+  "ai": true
+ },
+ {
+  "nr": 3,
+  "artist": 2,
+  "public": 1,
+  "cadru": 1,
+  "motiv": "Imagine foarte întunecată, siluete mici pe scenă",
+  "ai": true
+ },
+ {
+  "nr": 4,
+  "artist": 2,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Scenă îndepărtată, aproape totul negru",
+  "ai": true
+ },
+ {
+  "nr": 5,
+  "artist": 2,
+  "public": 1,
+  "cadru": 2,
+  "motiv": "Scenă mică sus, restul cadrului negru",
+  "ai": true
+ },
+ {
+  "nr": 6,
+  "artist": 8,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistă blondă cântând, mare pe ecran, fum roz",
+  "ai": true
+ },
+ {
+  "nr": 7,
+  "artist": 8,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Prim-plan pe ecran cu artista și microfonul",
+  "ai": true
+ },
+ {
+  "nr": 8,
+  "artist": 7,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Artistă blondă pe ecran, fum și lumini",
+  "ai": true
+ },
+ {
+  "nr": 9,
+  "artist": 8,
+  "public": 3,
+  "cadru": 6,
+  "motiv": "Rapper cu șapcă pe ecran, jachetă galbenă",
+  "ai": true
+ },
+ {
+  "nr": 10,
+  "artist": 6,
+  "public": 3,
+  "cadru": 5,
+  "motiv": "Artist pe ecran parțial acoperit de fum",
+  "ai": true
+ },
+ {
+  "nr": 11,
+  "artist": 5,
+  "public": 4,
+  "cadru": 5,
+  "motiv": "Ecran roz cu artiști tăiați la margine",
+  "ai": true
+ },
+ {
+  "nr": 12,
+  "artist": 4,
+  "public": 4,
+  "cadru": 4,
+  "motiv": "Ecran roz dominant, artist tăiat stânga",
+  "ai": true
+ },
+ {
+  "nr": 13,
+  "artist": 3,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Ecrane roz mici, multă zonă neagră sus",
+  "ai": true
+ },
+ {
+  "nr": 14,
+  "artist": 2,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Ecrane îndepărtate, public întunecat jos",
+  "ai": true
+ },
+ {
+  "nr": 15,
+  "artist": 2,
+  "public": 4,
+  "cadru": 3,
+  "motiv": "Arenă de departe, ecrane mici roz",
+  "ai": true
+ },
+ {
+  "nr": 16,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Vedere largă a arenei, ecrane cu artiști",
+  "ai": true
+ },
+ {
+  "nr": 17,
+  "artist": 3,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Arenă plină, ecrane luminoase mici",
+  "ai": true
+ },
+ {
+  "nr": 18,
+  "artist": 2,
+  "public": 5,
+  "cadru": 4,
+  "motiv": "Ecrane albe strălucitoare, mulțime întunecată",
+  "ai": true
+ },
+ {
+  "nr": 19,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Arenă roz, mulțime cu lightstick-uri",
+  "ai": true
+ },
+ {
+  "nr": 20,
+  "artist": 3,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Panorama arenei cu ecrane roz",
+  "ai": true
+ },
+ {
+  "nr": 21,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Lightstick-uri roz în prim-plan, ecrane roz",
+  "ai": true
+ },
+ {
+  "nr": 22,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Arenă roz, lightstick-uri fanilor vizibile",
+  "ai": true
+ },
+ {
+  "nr": 23,
+  "artist": 3,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecrane roz și public cu lumini",
+  "ai": true
+ },
+ {
+  "nr": 24,
+  "artist": 5,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Trei ecrane cu artiștii cântând, arenă plină",
+  "ai": true
+ },
+ {
+  "nr": 25,
+  "artist": 5,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artiști pe ecrane, scenă luminată",
+  "ai": true
+ },
+ {
+  "nr": 26,
+  "artist": 4,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecrane cu artiști, lightstick-uri roșii jos",
+  "ai": true
+ },
+ {
+  "nr": 27,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Artiste blonde pe ecrane, fani cu lightstick",
+  "ai": true
+ },
+ {
+  "nr": 28,
+  "artist": 5,
+  "public": 6,
+  "cadru": 5,
+  "motiv": "Ecrane cu artiste dansând, public luminos",
+  "ai": true
+ },
+ {
+  "nr": 29,
+  "artist": 4,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane largi, scenă îndepărtată",
+  "ai": true
+ },
+ {
+  "nr": 30,
+  "artist": 6,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Artistă blondă pe ecran, fascicule de lumină",
+  "ai": true
+ },
+ {
+  "nr": 31,
+  "artist": 6,
+  "public": 5,
+  "cadru": 7,
+  "motiv": "Ecrane cu artista, reflectoare violet",
+  "ai": true
+ },
+ {
+  "nr": 32,
+  "artist": 6,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artistă blondă dansând, lumini violet",
+  "ai": true
+ },
+ {
+  "nr": 33,
+  "artist": 1,
+  "public": 3,
+  "cadru": 3,
+  "motiv": "Ecran cu puncte luminoase, fără artiști",
+  "ai": true
+ },
+ {
+  "nr": 34,
+  "artist": 5,
+  "public": 5,
+  "cadru": 6,
+  "motiv": "Artiști în galben pe ecrane, lumini albe",
+  "ai": true
+ },
+ {
+  "nr": 35,
+  "artist": 5,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Artiști dansând pe ecran, ușor neclar",
+  "ai": true
+ },
+ {
+  "nr": 36,
+  "artist": 4,
+  "public": 5,
+  "cadru": 3,
+  "motiv": "Cadru mișcat, ecrane și scenă neclare",
+  "ai": true
+ },
+ {
+  "nr": 37,
+  "artist": 3,
+  "public": 5,
+  "cadru": 2,
+  "motiv": "Imagine puternic mișcată, ecran înclinat",
+  "ai": true
+ },
+ {
+  "nr": 38,
+  "artist": 2,
+  "public": 5,
+  "cadru": 5,
+  "motiv": "Ecrane roz mari, scenă cu fum",
+  "ai": true
+ },
+ {
+  "nr": 39,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist pe scenă, confetti și fum",
+  "ai": true
+ },
+ {
+  "nr": 40,
+  "artist": 4,
+  "public": 6,
+  "cadru": 6,
+  "motiv": "Artist în galben pe scenă, ecran roz",
+  "ai": true
+ }
+]
