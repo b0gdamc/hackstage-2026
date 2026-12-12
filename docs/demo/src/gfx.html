@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><title>CrowdCut demo graphics</title>
+<style>
+@font-face{font-family:"Geist";font-weight:100 900;src:url(fonts/geist-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+0300-036F,U+1E00-1EFF}
+@font-face{font-family:"Geist";font-weight:100 900;src:url(fonts/geist-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"LG";font-stretch:75% 100%;src:url(fonts/lg-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+0300-036F,U+1E00-1EFF}
+@font-face{font-family:"LG";font-stretch:75% 100%;src:url(fonts/lg-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{--bg:#070a07;--g:#1fe83f;--p:#ff3d8b;--t:#f2f4f0;--m:rgba(242,244,240,.6)}
+*{box-sizing:border-box;margin:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--t);font-family:Geist,sans-serif}
+.scene{position:absolute;inset:0;display:none;overflow:hidden}
+.scene.on{display:block}
+.d{font-family:LG,Impact,sans-serif;font-stretch:90%;text-transform:uppercase;line-height:.86;-webkit-text-stroke:.02em currentColor;letter-spacing:.005em}
+.g{color:var(--g)}.p{color:var(--p)}
+.paused *{animation-play-state:paused!important}
+.wall{position:absolute;inset:-60px;display:grid;grid-template-rows:repeat(3,1fr);gap:14px;transform:rotate(-6deg) scale(1.18);filter:saturate(0) brightness(.55) contrast(1.2)}
+.wall video{width:100%;height:100%;object-fit:cover}
+.tint{position:absolute;inset:0;background:radial-gradient(70% 80% at 30% 60%,rgba(7,10,7,.35),rgba(7,10,7,.92)),linear-gradient(0deg,rgba(31,232,63,.28),rgba(31,232,63,.08))}
+.grain{position:absolute;inset:-50%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");opacity:.09;animation:gr .4s steps(3) infinite}
+@keyframes gr{to{transform:translate(4%,-3%)}}
+.vign{position:absolute;inset:0;box-shadow:inset 0 0 260px 60px #000}
+.kick{position:absolute;left:120px;top:96px;font:800 22px Geist;letter-spacing:.22em;text-transform:uppercase;color:var(--g);display:flex;align-items:center;gap:14px;opacity:0}
+.kick:before{content:"";width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-top:13px solid var(--g)}
+.logo{display:flex;align-items:center;gap:22px}
+.mark{display:flex;align-items:center;gap:7px;height:150px}
+.mark i{width:16px;border-radius:8px;background:var(--g);box-shadow:0 0 30px rgba(31,232,63,.7)}
+.mark i:nth-child(3){background:var(--p);box-shadow:0 0 30px rgba(255,61,139,.8)}
+
+/* INTRO (~6.2 s) */
+#intro .wall{opacity:0;animation:fadein .5s .1s forwards}
+@keyframes fadein{to{opacity:1}}
+.slam{position:absolute;left:120px;right:120px;top:50%;transform:translateY(-50%);font-size:300px;opacity:0}
+.slam small{display:block;font:700 34px Geist;letter-spacing:.02em;text-transform:none;-webkit-text-stroke:0;color:var(--m);margin-top:26px}
+.s1{animation:slam 1.5s .15s both}
+.s2{animation:slam 1.5s 1.55s both}
+.s3{animation:slam 1.7s 2.95s both}
+@keyframes slam{0%{opacity:0;transform:translateY(-50%) scale(1.35);filter:blur(18px)}
+  12%{opacity:1;transform:translateY(-50%) scale(1);filter:blur(0)}
+  86%{opacity:1;transform:translateY(-50%) scale(.985);filter:blur(0)}
+  100%{opacity:0;transform:translateY(-50%) scale(.96);filter:blur(10px)}}
+.strike{position:relative;display:inline-block}
+.strike:after{content:"";position:absolute;left:-2%;right:-2%;top:52%;height:22px;background:var(--p);transform-origin:left;transform:scaleX(0);animation:strike .35s 3.55s cubic-bezier(.7,0,.2,1) forwards;box-shadow:0 0 30px var(--p)}
+@keyframes strike{to{transform:scaleX(1)}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .5s 4.55s}
+@keyframes flash{0%{opacity:0}15%{opacity:.85}100%{opacity:0}}
+.reveal{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:28px;opacity:0;animation:fadein .01s 4.62s forwards}
+.reveal .logo .mark i{transform:scaleY(0);animation:bar .5s cubic-bezier(.2,1.6,.4,1) forwards}
+.reveal .logo .mark i:nth-child(1){height:60px;animation-delay:4.65s}.reveal .logo .mark i:nth-child(2){height:140px;animation-delay:4.72s}
+.reveal .logo .mark i:nth-child(3){height:90px;animation-delay:4.79s}.reveal .logo .mark i:nth-child(4){height:118px;animation-delay:4.86s}
+@keyframes bar{to{transform:scaleY(1)}}
+.word{font-size:260px;display:flex;overflow:hidden}
+.word span{display:inline-block;transform:translateY(110%);animation:up .55s cubic-bezier(.2,.9,.2,1) forwards}
+@keyframes up{to{transform:none}}
+.tagline{font:600 40px Geist;color:var(--t);opacity:0;animation:rise .6s 5.35s forwards;letter-spacing:-.01em}
+.tagline b{color:var(--g)}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+/* SYNC (~5.4 s) */
+#sync .head{position:absolute;left:120px;top:140px;font-size:150px;opacity:0;animation:rise .5s .1s forwards}
+#sync .kick{animation:rise .4s 0s forwards}
+.lanes{position:absolute;left:120px;right:120px;top:400px;display:grid;gap:26px}
+.lane{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:center;opacity:0;animation:rise .4s forwards}
+.lane:nth-child(1){animation-delay:.25s}.lane:nth-child(2){animation-delay:.35s}.lane:nth-child(3){animation-delay:.45s}.lane:nth-child(4){animation-delay:.55s}
+.lane label{font:700 26px Geist;color:var(--m);display:flex;align-items:center;gap:12px}
+.lane label i{width:14px;height:14px;border-radius:50%}
+.track{position:relative;height:96px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);overflow:hidden}
+.wf{position:absolute;top:0;bottom:0;display:flex;align-items:center;gap:4px;padding:0 10px;animation:align 1.25s 1.0s cubic-bezier(.65,0,.2,1) forwards}
+.wf b{display:block;width:6px;border-radius:3px}
+@keyframes align{to{transform:translateX(0)}}
+.pick{position:absolute;top:6px;bottom:6px;border-radius:12px;opacity:0;background:linear-gradient(180deg,rgba(31,232,63,.55),rgba(31,232,63,.25));border:2px solid var(--g);box-shadow:0 0 30px rgba(31,232,63,.5);animation:pk .25s forwards}
+.pick.ai{background:linear-gradient(180deg,rgba(255,61,139,.6),rgba(255,61,139,.25));border-color:var(--p);box-shadow:0 0 30px rgba(255,61,139,.6)}
+@keyframes pk{from{opacity:0;transform:scaleY(.6)}to{opacity:1;transform:none}}
+.play{position:absolute;top:380px;bottom:150px;width:4px;left:374px;background:#fff;box-shadow:0 0 24px #fff;opacity:0;animation:fadein .1s 2.35s forwards,sweep 2.7s 2.35s linear forwards}
+@keyframes sweep{to{left:1800px}}
+.ok{position:absolute;right:120px;top:190px;font:800 26px Geist;letter-spacing:.12em;color:#071007;background:var(--g);padding:14px 22px;border-radius:999px;opacity:0;animation:pop .35s 2.15s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+.why{position:absolute;left:120px;bottom:70px;font:700 34px Geist;opacity:0;animation:rise .45s 3.2s forwards}
+.why em{font-style:normal;color:var(--p)}
+
+/* OUTRO (~7 s) */
+#outro .wall{opacity:0;animation:fadein .8s forwards}
+.quote{position:absolute;left:120px;right:160px;top:50%;transform:translateY(-58%);font-size:170px}
+.quote .ln{display:block;overflow:hidden}
+.quote .ln span{display:inline-block;transform:translateY(105%);animation:up .6s cubic-bezier(.2,.9,.2,1) forwards}
+.sign{position:absolute;left:120px;right:120px;bottom:90px;display:flex;align-items:flex-end;justify-content:space-between;opacity:0;animation:rise .6s 2.9s forwards}
+.sign .logo .mark{height:76px;gap:5px}.sign .logo .mark i{width:9px}
+.sign .logo .mark i:nth-child(1){height:30px}.sign .logo .mark i:nth-child(2){height:72px}.sign .logo .mark i:nth-child(3){height:46px}.sign .logo .mark i:nth-child(4){height:60px}
+.sign .nm{font-size:110px}
+.sign .meta{text-align:right;font:600 28px Geist;color:var(--m);line-height:1.45}
+.sign .meta b{color:var(--t)}
+</style></head>
+<body class="paused">
+
+<section class="scene" id="intro">
+  <div class="wall"><video src="strip1.mp4" muted loop playsinline></video><video src="strip2.mp4" muted loop playsinline></video><video src="strip3.mp4" muted loop playsinline></video></div>
+  <div class="tint"></div><div class="vign"></div><div class="grain"></div>
+  <div class="slam d s1">10.870 de telefoane<small>au filmat aceeași piesă, la același concert.</small></div>
+  <div class="slam d s2 g">10.870 de unghiuri<small>din față, din lateral, de pe umerii cuiva.</small></div>
+  <div class="slam d s3"><span class="strike">0 clipuri</span> folosite<small>Rămân pierdute prin telefoane.</small></div>
+  <div class="flash"></div>
+  <div class="reveal">
+    <div class="logo">
+      <div class="mark"><i></i><i></i><i></i><i></i></div>
+      <div class="word d"><span style="animation-delay:4.7s">C</span><span style="animation-delay:4.74s">R</span><span style="animation-delay:4.78s">O</span><span style="animation-delay:4.82s">W</span><span style="animation-delay:4.86s">D</span><span class="g" style="animation-delay:4.95s">C</span><span class="g" style="animation-delay:4.99s">U</span><span class="g" style="animation-delay:5.03s">T</span></div>
+    </div>
+    <div class="tagline">Concertul, montat de <b>AI</b> din telefoanele publicului.</div>
+  </div>
+</section>
+
+<section class="scene" id="sync">
+  <div class="grain"></div>
+  <div class="kick">Sub capotă</div>
+  <div class="head d">Sincronizare <span class="g">după sunet</span></div>
+  <div class="ok">ALINIAT · ±5 MS</div>
+  <div class="lanes" id="lanes"></div>
+  <div class="play"></div>
+  <div class="why">AI-ul notează fiecare unghi: <em>artist în cadru · public · claritate · stabilitate</em></div>
+</section>
+
+<section class="scene" id="outro">
+  <div class="wall"><video src="strip2.mp4" muted loop playsinline></video><video src="strip3.mp4" muted loop playsinline></video><video src="strip1.mp4" muted loop playsinline></video></div>
+  <div class="tint"></div><div class="vign"></div><div class="grain"></div>
+  <div class="quote d">
+    <span class="ln"><span style="animation-delay:.15s">Concertul, filmat din</span></span>
+    <span class="ln"><span style="animation-delay:.3s">toate telefoanele publicului,</span></span>
+    <span class="ln"><span class="g" style="animation-delay:.9s">montat automat de AI.</span></span>
+  </div>
+  <div class="sign">
+    <div class="logo"><div class="mark"><i></i><i></i><i></i><i></i></div><div class="nm d">Crowd<span class="g">cut</span></div></div>
+    <div class="meta"><b>Hackstage 2026 · Live &amp; Festivals</b><br>Bogdan &amp; Lucas · pentru Beach, Please! și NIBIRU</div>
+  </div>
+</section>
+
+<script>
+const lanes = document.getElementById('lanes');
+const cols = ['#1fe83f', '#ff3d8b', '#4fc3ff', '#ffd23f'];
+const offs = [120, -180, 260, -90];
+const picks = [[0, 0.00, 0.17], [2, 0.17, 0.33, 1], [1, 0.33, 0.47], [3, 0.47, 0.6], [2, 0.6, 0.78, 1], [0, 0.78, 1]];
+let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+const env = i => 0.25 + 0.75 * Math.abs(Math.sin(i * 0.21) * Math.sin(i * 0.047 + 1));
+for (let k = 0; k < 4; k++) {
+  const lane = document.createElement('div'); lane.className = 'lane';
+  lane.innerHTML = `<label><i style="background:${cols[k]}"></i>Telefonul ${k + 1}</label><div class="track"><div class="wf" style="transform:translateX(${offs[k]}px)"></div></div>`;
+  const wf = lane.querySelector('.wf');
+  for (let i = 0; i < 150; i++) { const b = document.createElement('b'); b.style.height = (10 + 74 * env(i) * (0.6 + 0.4 * rnd())) + 'px'; b.style.background = cols[k]; b.style.opacity = .55; wf.append(b); }
+  lanes.append(lane);
+}
+const tracks = [...document.querySelectorAll('.track')];
+picks.forEach(([lane, a, b, ai]) => {
+  const p = document.createElement('div'); p.className = 'pick' + (ai ? ' ai' : '');
+  p.style.left = (a * 100) + '%'; p.style.width = ((b - a) * 100) + '%';
+  p.style.animationDelay = (2.35 + a * 2.7) + 's';
+  tracks[lane].append(p);
+});
+const sc = new URLSearchParams(location.search).get('scene') || 'intro';
+document.getElementById(sc).classList.add('on');
+window.go = () => { document.querySelectorAll('video').forEach(v => { v.currentTime = 0; v.play(); }); document.body.classList.remove('paused'); };
+</script>
+</body></html>
