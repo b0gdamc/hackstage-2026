@@ -4,6 +4,7 @@ import { $, el, say, MOMENTS, base, load } from './core.js';
 import { initDetail, showDetail, pauseDetail } from './detail.js';
 import { mountUpload } from './upload.js';
 import { mountOrg } from './org.js';
+import { mountWall } from './wall.js';
 
 // ---------------------------------------------------------------- decor inert, meniu, countdown
 document.addEventListener('click', e => {
@@ -139,3 +140,5 @@ function route() {
 initDetail();
 window.addEventListener('hashchange', route);
 route();
+
+mountWall($('.cc-hero'));

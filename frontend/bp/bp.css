@@ -327,3 +327,10 @@ em{font-style:normal;color:var(--green)}
 .a-actions{display:flex;flex-wrap:wrap;gap:10px}
 .a-moments{display:inline-flex;width:auto;margin-bottom:18px}
 .btn-ghost:disabled{opacity:.35;cursor:not-allowed}
+/* peretele de clipuri al fanilor, în spatele titlului CrowdCut */
+.cc-hero{position:relative;overflow:hidden;isolation:isolate}
+.cc-hero>.wall{position:absolute;inset:-8% -6%;width:112%;height:116%;z-index:-2;transform:rotate(-4deg);opacity:.75;pointer-events:none}
+.cc-hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,rgba(7,10,7,.96) 0%,rgba(7,10,7,.86) 38%,rgba(7,10,7,.5) 70%,rgba(7,10,7,.3) 100%),
+             linear-gradient(180deg,rgba(7,10,7,.55) 0%,transparent 22%,transparent 70%,var(--bg) 100%)}
+@media (max-width:760px){.cc-hero::before{background:linear-gradient(180deg,rgba(7,10,7,.75),rgba(7,10,7,.88) 60%,var(--bg))}}
