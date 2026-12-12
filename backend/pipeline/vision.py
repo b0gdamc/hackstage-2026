@@ -146,7 +146,7 @@ def ask_claude(client, frames: list[tuple[str, bytes]]) -> dict[str, dict]:
     text = next((b.text for b in resp.content if b.type == "text"), "")
     data = json.loads(text)
     return {c["label"]: {"artist": _clamp(c["artist"]), "public": _clamp(c["public"]),
-                         "cadru": _clamp(c["cadru"]), "motiv": str(c["motiv"])[:160]}
+                         "cadru": _clamp(c["cadru"]), "motiv": str(c["motiv"]).strip(" \"«»\x27")[:160]}
             for c in data.get("clips", [])}
 
 
@@ -200,7 +200,7 @@ def score_windows(windows, paths: dict, starts: dict, warnings: list, client=Non
             for f, n in notes.items():
                 m = w.candidates[f]
                 ai = (n["artist"] + n["public"] + n["cadru"]) / 30.0
-                m.update(artist=n["artist"], public=n["public"], cadru=n["cadru"], motiv=n["motiv"],
+                m.update(artist=n["artist"], public=n["public"], cadru=n["cadru"], motiv=str(n["motiv"]).strip(" \"«»\x27"),
                          score_cv=m["score"], score=round((1 - AI_WEIGHT) * m["score"] + AI_WEIGHT * ai, 3))
             if notes:
                 stats["windows"] += 1

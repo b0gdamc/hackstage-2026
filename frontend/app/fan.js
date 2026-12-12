@@ -26,7 +26,7 @@ function render() {
     ...[['home', '⌂', 'Acasă'], ['upload', '＋', 'Încarcă'], ['mine', '▶', 'Clipurile mele'], ['points', '★', 'Puncte']]
       .map(([id, icon, label]) => h('button', {type: 'button', 'aria-pressed': String(tab === id || (tab === 'result' && id === 'mine')),
         onclick: () => goTab(id)}, h('span', {'aria-hidden': 'true', text: icon}), label)));
-  clear(root, page, nav);
+  clear(root, nav, page);
   window.scrollTo({top: 0});
   views[tab](page);
 }
@@ -50,27 +50,43 @@ function showNotifications() {
 // ---------------------------------------------------------------- S1 home
 async function viewHome(page) {
   const mine = api.myUploads();
+  const wave = (n, cls) => h('div', {class: 'wave ' + (cls || ''), 'aria-hidden': 'true'},
+    Array.from({length: n}, (_, i) => h('i', {style: {height: (20 + Math.abs(Math.sin(i * 1.7)) * 80) + '%', animationDelay: (i * 0.07) + 's'}})));
   page.append(
-    h('div', {class: 'ticker', 'aria-hidden': 'true'}, h('span', {text: ' CROWDCUT ▼ FILMEAZĂ DIN PUBLIC ▼ PRIMEȘTI MONTAJUL DIN TOATE UNGHIURILE ▼ CREDIT PENTRU FIECARE CADRU FOLOSIT ▼'.repeat(2)})),
     h('section', {class: 'hero'},
-      h('div', {class: 'when'}, h('span', {text: '8 – 12 iulie 2026'}), h('span', {text: 'CrowdCut · nou în aplicație'})),
-      h('div', {class: 'where', text: 'Costinești, Black Sea Coast'}),
-      h('h1', {text: 'Filmează. Încarcă. Primește montajul.'}),
-      h('p', {class: 'lead', text: 'Clipul tău se sincronizează după sunet cu ale celorlalți. AI-ul alege cel mai bun unghi la fiecare moment.'}),
-      h('button', {class: 'big-cta', type: 'button', onclick: () => goTab('upload')}, 'Încarcă un clip'),
-      h('div', {class: 'hero-actions'},
-        h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => goTab('mine')}, 'Clipurile mele'),
-        h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => goTab('result')}, 'Montajul meu'))),
-    topBar(),
-    h('div', {class: 'live-banner'}, h('span', {class: 'dot'}),
-      h('span', {}, h('b', {text: 'Don Toliver cântă acum pe Main Stage. '}), 'Încarcă ce filmezi.'), h('span', {class: 'spacer'}), demoTag('Demo')),
+      h('div', {},
+        h('span', {class: 'kicker'}, h('span', {class: 'dot'}), 'Live la festival'),
+        h('h1', {}, 'Tu filmezi. ', h('span', {class: 'hl', text: 'Sala montează.'})),
+        h('p', {class: 'lead', text: 'Urcă clipul de la concert. Îl potrivim după sunet cu ce au filmat ceilalți, iar AI-ul alege cel mai bun unghi la fiecare moment. Primești un clip vertical, gata de postat, cu credit pentru cadrele tale.'}),
+        h('div', {class: 'hero-actions'},
+          h('button', {class: 'btn btn-primary', type: 'button', onclick: () => goTab('upload')}, 'Încarcă un clip'),
+          h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => goTab('result')}, 'Montajul meu'))),
+      h('div', {class: 'visual', 'aria-hidden': 'true'},
+        h('div', {class: 'phones'},
+          h('div', {class: 'ph-s'}, h('span', {text: 'Fan 1'})),
+          h('div', {class: 'ph-s'}, h('span', {text: 'Fan 2'})),
+          h('div', {class: 'ph-s'}, h('span', {text: 'Fan 3'})),
+          h('span', {class: 'merge', text: '→'}),
+          h('div', {class: 'ph-out'}, h('b', {text: 'crowdcut.mp4'}), h('em', {text: 'AI: unghiul 2, artist centrat'}), wave(14))),
+        wave(48, 'wave-line'))),
+    h('section', {class: 'how'},
+      h('div', {}, h('i', {text: '1'}), h('b', {text: 'Filmezi din public'}), h('span', {text: '15–60 s din piesa care îți place, de unde stai.'})),
+      h('div', {}, h('i', {text: '2'}), h('b', {text: 'Sincronizăm după sunet'}), h('span', {text: 'Toate clipurile din sală ajung pe aceeași linie de timp.'})),
+      h('div', {}, h('i', {text: '3'}), h('b', {text: 'AI-ul face montajul'}), h('span', {text: 'Alege unghiul cel mai bun și îți arată de ce.'}))));
+  const grid = h('div', {class: 'home-grid'});
+  page.append(grid);
+  grid.append(
+    h('section', {},
+      h('div', {class: 'live-banner'}, h('span', {class: 'dot'}),
+        h('span', {}, h('b', {text: 'Don Toliver cântă acum pe Main Stage. '}), 'Încarcă ce filmezi.'), h('span', {class: 'spacer'}), demoTag('Demo')),
+      topBar()),
     h('section', {class: 'glass card'},
-      h('div', {class: 'row'}, h('b', {text: 'Clipurile tale'}), h('span', {class: 'spacer'}), mine.length ? realTag('De pe acest telefon') : null),
+      h('div', {class: 'row'}, h('b', {text: 'Clipurile tale'}), h('span', {class: 'spacer'}), mine.length ? realTag('De pe acest dispozitiv') : null),
       mine.length ? h('div', {class: 'list'}, mine.slice(0, 3).map(mineRow)) :
-        h('p', {class: 'small muted', text: 'Încă nu ai încărcat nimic de pe telefonul ăsta.'}),
+        h('p', {class: 'small muted', text: 'Încă nu ai încărcat nimic de pe acest dispozitiv.'}),
       mine.length ? h('button', {class: 'btn btn-ghost btn-sm', type: 'button', style: {marginTop: '10px'}, onclick: () => goTab('mine')}, 'Vezi toate') : null));
   const r = await api.getRewards();
-  page.append(h('section', {class: 'glass card'},
+  grid.append(h('section', {class: 'glass card'},
     h('div', {class: 'row'}, h('b', {text: 'Punctele tale'}), h('span', {class: 'spacer'}), demoTag()),
     h('div', {class: 'points'}, h('b', {text: r.points}), h('span', {class: 'muted small', text: `puncte · locul ${r.rank_tonight} în seara asta`})),
     h('button', {class: 'btn btn-ghost btn-sm', type: 'button', onclick: () => goTab('points')}, 'Recompense')));
@@ -87,11 +103,13 @@ function mineRow(u) {
 let addFiles = () => {};
 
 function viewUpload(page) {
+  const left = h('div'), side = h('aside', {class: 'glass up-side'});
   page.append(topBar('Încarcă', 'home'),
     h('h1', {text: 'Alege clipurile'}),
-    h('p', {class: 'small muted', text: 'Clipuri de 15–60 s, filmate în 1080p (nu 4K). Maxim 100 MB pe clip.'}));
+    h('p', {class: 'small muted', text: 'Clipuri de 15–60 s, filmate în 1080p (nu 4K). Maxim 100 MB pe clip.'}),
+    h('div', {class: 'up-grid'}, left, side));
   const onFiles = e => { addFiles(e.target.files); e.target.value = ''; };
-  page.append(h('div', {class: 'src'},
+  left.append(h('div', {class: 'src'},
     h('label', {}, h('span', {'aria-hidden': 'true', text: '📷'}), 'Filmează acum',
       h('input', {type: 'file', accept: 'video/*', capture: 'environment', onchange: onFiles})),
     h('label', {}, h('span', {'aria-hidden': 'true', text: '🖼'}), 'Din galerie',
@@ -101,7 +119,7 @@ function viewUpload(page) {
   const setSel = h('select', {'aria-label': 'Concertul'}, SETS.map(s => h('option', {value: s.id}, s.label)));
   const consent = h('input', {type: 'checkbox', id: 'consent'});
   const send = h('button', {class: 'btn btn-primary', type: 'button', style: {width: '100%', marginTop: '12px', padding: '15px'}});
-  const doneBox = h('div', {class: 'glass card', hidden: true},
+  const doneBox = h('div', {class: 'confirm', hidden: true, style: {marginTop: '12px'}},
     h('b', {text: 'Clipurile au ajuns.'}),
     h('p', {class: 'small muted', text: 'Le potrivim după sunet cu clipurile din sală când organizatorul face montajul.'}),
     h('button', {class: 'btn btn-primary btn-sm', type: 'button', onclick: () => goTab('result')}, 'Vezi statusul'));
@@ -142,8 +160,9 @@ function viewUpload(page) {
     }
     draw();
   };
-  page.append(list,
-    h('label', {class: 'small muted', style: {display: 'block', marginTop: '14px'}, text: 'Concertul'}), setSel,
+  left.append(list);
+  side.append(
+    h('label', {class: 'small muted', style: {display: 'block'}, text: 'Concertul'}), setSel,
     h('p', {class: 'tiny muted', text: 'Detectarea concertului din ora clipului vine în curând. Până atunci alege-l din listă.'}),
     h('label', {class: 'consent', for: 'consent'}, consent, h('span', {text: CONSENT_TEXT})),
     h('p', {class: 'tiny muted', text: 'Acordul e cerut pe acest telefon înainte de trimitere. Serverul de demo nu îl salvează încă.'}),
@@ -167,12 +186,14 @@ async function uploadOne(p, draw, set) {
 // ---------------------------------------------------------------- S5 my clips
 function viewMine(page) {
   const mine = api.myUploads();
-  page.append(topBar(), h('h1', {text: 'Clipurile mele'}),
+  const two = h('div', {class: 'two'});
+  page.append(topBar(), h('h1', {text: 'Clipurile mele'}), two);
+  two.append(
     h('section', {class: 'glass card'},
-      h('div', {class: 'row'}, h('b', {text: 'De pe acest telefon'}), h('span', {class: 'spacer'}), realTag()),
+      h('div', {class: 'row'}, h('b', {text: 'De pe acest dispozitiv'}), h('span', {class: 'spacer'}), realTag()),
       mine.length ? h('div', {class: 'list'}, mine.map(mineRow)) : h('p', {class: 'small muted', text: 'Nimic încă. Încarcă un clip din sală.'}),
       h('button', {class: 'btn btn-primary btn-sm', type: 'button', style: {marginTop: '10px'}, onclick: () => goTab('result')}, 'Vezi montajul')));
-  api.getRewards().then(r => page.append(h('section', {class: 'glass card'},
+  api.getRewards().then(r => two.append(h('section', {class: 'glass card'},
     h('div', {class: 'row'}, h('b', {text: 'Cum arată statusurile'}), h('span', {class: 'spacer'}), demoTag('Exemple')),
     h('div', {class: 'list'}, r.uploads.map(u => h('div', {class: 'li'},
       u.thumb_url ? h('img', {class: 'th', src: api.MEDIA + u.thumb_url, alt: ''}) : h('div', {class: 'th', 'aria-hidden': 'true', text: u.status === 'rejected' ? '✕' : '⏳'}),
@@ -229,15 +250,17 @@ function personal(job, mineSet) {
     : rejected.length ? 'Clipul tău nu a putut fi potrivit cu sala de data asta.' : 'De data asta AI-ul a ales alte unghiuri.';
   const phones = r.clips.filter(c => c.used_s > 0).length;
   return h('div', {},
-    h('h1', {text: 'Clipul tău, upgradat'}), h('div', {class: 'row', style: {marginTop: '6px'}}, realTag('Montaj real')),
-    steps(4, null),
+    h('div', {class: 'row wrap'}, h('h1', {text: 'Clipul tău, montat'}), realTag('Montaj real'), r.ai && r.ai.used ? h('span', {class: 'tag tag-ai', text: 'Ales de AI'}) : null),
+    h('div', {class: 'res-grid'},
     h('video', {class: 'player', src: job.video_url, controls: true, playsinline: true}),
-    h('p', {style: {fontWeight: 650, marginBottom: '4px'}, text: headline}),
+    h('div', {},
+    steps(4, null),
+    h('p', {style: {fontWeight: 650, margin: '20px 0 4px', fontSize: '18px'}, text: headline}),
     tl, h('p', {class: 'tiny muted', text: `Magenta = momentele cu unghiul tău. Montajul are ${r.segments.length} cadre din ${phones} ${phones === 1 ? 'telefon' : 'telefoane'}.`}),
     rejected.length ? h('p', {class: 'tiny muted', text: 'Nefolosit: ' + rejected.map(c => `${shortName(c.file)} (${statusRo(c.status)})`).join(', ')}) : null,
     h('div', {class: 'row wrap'},
       h('a', {class: 'btn btn-primary', href: job.video_url, download: 'crowdcut.mp4'}, 'Descarcă'),
-      h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => share(job.video_url)}, 'Distribuie')));
+      h('button', {class: 'btn btn-ghost', type: 'button', onclick: () => share(job.video_url)}, 'Distribuie')))));
 }
 
 async function share(url) {
@@ -257,6 +280,7 @@ function demoResult() {
 async function viewPoints(page) {
   const r = await api.getRewards();
   page.append(topBar(), h('div', {class: 'row'}, h('h1', {text: 'Puncte'}), h('span', {class: 'spacer'}), demoTag('Funcție demo')),
+    h('div', {class: 'two'},
     h('section', {class: 'glass card'},
       h('div', {class: 'points'}, h('b', {text: r.points}), h('span', {class: 'muted small', text: `@${r.handle} · locul ${r.rank_tonight} în seara asta`})),
       h('div', {class: 'list'}, r.history.map(x => h('div', {class: 'li', style: {gridTemplateColumns: '1fr auto'}},
@@ -265,5 +289,5 @@ async function viewPoints(page) {
       h('div', {class: 'list'}, r.perks.map(p => h('div', {class: 'li', style: {gridTemplateColumns: '1fr auto'}},
         h('span', {class: 'small', text: p.title}),
         h('button', {class: 'btn btn-ghost btn-sm', type: 'button', disabled: true}, `${p.cost} p`)))),
-      h('p', {class: 'tiny muted', text: 'Schimbul de puncte nu e activ în demo.'})));
+      h('p', {class: 'tiny muted', text: 'Schimbul de puncte nu e activ în demo.'}))));
 }

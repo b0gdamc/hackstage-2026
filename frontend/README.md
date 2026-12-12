@@ -1,6 +1,6 @@
 # frontend
 
-CrowdCut app UI, served by `backend/main.py` at `/`. Pitched as a new section of the Beach, Please! app (mock-up for the pitch). No build step, no dependencies: plain ES modules.
+CrowdCut app UI, served by `backend/main.py` at `/`. Own look in the festival palette (black, neon green, magenta for AI): full-width web layout on desktop, vertical app with a bottom tab bar on phones. No build step, no dependencies: plain ES modules.
 
 - `index.html`: shell with the **Spectator / Organizator** switch. Phones (< 760 px) open the spectator side, laptops the organizer side; `?rol=spectator` or `?rol=organizator` forces one. The choice is remembered.
 - `app/services.js`: the only place that decides real vs. demo data (see below).
