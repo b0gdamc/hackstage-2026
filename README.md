@@ -4,9 +4,9 @@
 
 Hackstage 2026 (București, 12–13 decembrie) · challenge **Live & Festivals** · echipa: Bogdan și Lucas
 
-[![Video de demo CrowdCut, 1:08](docs/demo/thumbnail.jpg)](docs/demo/video-demo.mp4)
+[![Video de demo CrowdCut, 1:08](docs/demo/thumbnail.jpg)](https://cdn.jsdelivr.net/gh/b0gdamc/hackstage-2026@c4c3579f87162bfa4a83513a7bd60c0df21efa0f/docs/demo/video-demo.mp4)
 
-▶ **[Vezi video-ul de demo (1:08)](docs/demo/video-demo.mp4)**: upload de fan, consola organizatorului (ziua 3, Bruno Mars × ROSÉ), montajul AI și butoanele „Postează” / „Trimite artistului”.
+▶ **[Vezi video-ul de demo (1:08)](https://cdn.jsdelivr.net/gh/b0gdamc/hackstage-2026@c4c3579f87162bfa4a83513a7bd60c0df21efa0f/docs/demo/video-demo.mp4)**: upload de fan, consola organizatorului (ziua 3, Bruno Mars × ROSÉ), montajul AI și butoanele „Postează” / „Trimite artistului”. Fișierul e și în repo: [`docs/demo/video-demo.mp4`](docs/demo/video-demo.mp4).
 
 ---
 
