@@ -341,3 +341,5 @@ em{font-style:normal;color:var(--green)}
 /* titluri: League Gothic la lățimea și grosimea fontului site-ului (font-variation-settings nu e resetat de shorthand-ul font:) */
 body{font-variation-settings:"wdth" 90}
 h1,h2,h3,.logo-t,.mobile-menu a,.countdown b,.lineup,.mq-track,.price,.cc-stats div b,.step b,.drop b,.plus,.done h3,.live-count b,.kpis div b,.day b,.a-nums b{-webkit-text-stroke:.02em currentColor;paint-order:stroke fill}
+/* prima pagină: același perete de clipuri, în look-ul termic verde al festivalului */
+.hero>.wall{position:absolute;inset:-10% -8%;width:116%;height:120%;transform:rotate(-4deg);filter:grayscale(1) contrast(1.35) brightness(1.15);pointer-events:none}

@@ -107,8 +107,6 @@ function show(view) {
   document.querySelectorAll('.cc-link').forEach(a => (cc ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   mm.hidden = true;
   burger.setAttribute('aria-expanded', 'false');
-  const hv = $('.hero-vid');
-  if (view === 'acasa') hv.play().catch(() => {}); else hv.pause();
 }
 
 function route() {
@@ -141,4 +139,5 @@ initDetail();
 window.addEventListener('hashchange', route);
 route();
 
+mountWall($('.hero'));
 mountWall($('.cc-hero'));
