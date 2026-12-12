@@ -67,3 +67,19 @@ def test_webm_accepted(client):
     c, _ = client
     r = c.post("/upload", files={"file": ("x.webm", b"\x1a\x45\xdf\xa3" + b"\x00" * 50, "video/webm")})
     assert r.status_code == 201
+
+
+def test_qr_only_when_tunnel_url_known(client, tmp_path, monkeypatch):
+    c, _ = client
+    import main
+    monkeypatch.setattr(main, "TUNNEL_URL_FILE", tmp_path / "none.txt")
+    assert c.get("/public-url").json() == {"url": None}
+    assert c.get("/qr.svg").status_code == 404
+    f = tmp_path / "url.txt"
+    f.write_text("https://abc-def.trycloudflare.com\n")
+    monkeypatch.setattr(main, "TUNNEL_URL_FILE", f)
+    assert c.get("/public-url").json() == {"url": "https://abc-def.trycloudflare.com"}
+    r = c.get("/qr.svg")
+    assert r.status_code == 200 and r.text.startswith("<svg") and "xmlns=" in r.text
+    f.write_text("https://evil.example.com")          # only tunnel addresses are trusted from the file
+    assert c.get("/public-url").json() == {"url": None}

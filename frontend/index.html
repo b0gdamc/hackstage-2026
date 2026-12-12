@@ -110,8 +110,12 @@ select{width:100%;font:inherit;font-size:14px;padding:11px 12px;border-radius:12
 .file-row{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:6px}.file-row .fname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-row .bar{grid-column:1/-1;height:4px}
 .file-row.done em{color:#14a998}.file-row.done .bar i{background:#36c9b8}.file-row.fail em{color:#d6455f}.file-row.fail .bar i{background:#ff7189}
 .retry{grid-column:1/-1;justify-self:start;border:1px solid rgba(93,74,153,.2);background:rgba(255,255,255,.7);border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;color:#3b3254}
+.qr-card{margin-top:18px;display:flex;gap:24px;align-items:center;border:1px solid rgba(255,255,255,.92);border-radius:26px;padding:22px 26px;background:radial-gradient(ellipse at 0 0,rgba(82,222,207,.16),transparent 45%),linear-gradient(140deg,rgba(255,255,255,.86),rgba(255,255,255,.58));box-shadow:0 16px 44px rgba(67,49,121,.07);backdrop-filter:blur(20px)}
+.qr-card img{flex:none;width:180px;height:180px;border-radius:14px;background:#fff;padding:6px}.qr-card h3{margin:6px 0;font-size:22px;letter-spacing:-.04em}.qr-card p{margin:0}
+.qr-url{margin-top:10px!important;font-size:15px;font-weight:650;color:#7250ea;word-break:break-all}
+.row-btns{display:flex;gap:8px;flex-wrap:wrap}
 @media(max-width:850px){.process-panel{grid-template-columns:1fr}}
-@media(max-width:560px){.process-col{padding:20px 17px;border-radius:22px}.seg-row{grid-template-columns:1fr auto}.seg-row .seg-score{grid-column:1/-1}.timeline.real .track{grid-template-columns:64px 1fr}.axis{margin-left:74px}.empty-card{padding:22px}}
+@media(max-width:560px){.qr-card{flex-direction:column;text-align:center}.process-col{padding:20px 17px;border-radius:22px}.seg-row{grid-template-columns:1fr auto}.seg-row .seg-score{grid-column:1/-1}.timeline.real .track{grid-template-columns:64px 1fr}.axis{margin-left:74px}.empty-card{padding:22px}}
 </style>
 </head>
 <body>
@@ -131,9 +135,10 @@ select{width:100%;font:inherit;font-size:14px;padding:11px 12px;border-radius:12
 <div class="segments" id="segments"></div><div class="unused" id="unused"></div></div></section>
 
 <section id="upload" class="wrap upload-section"><button class="back-home" type="button" data-appback>← Înapoi la CrowdCut</button><div class="upload-panel"><div><div class="kicker">Încarcă filmările</div><h2>Ai filmări din aceeași piesă?<br>Încarcă-le aici.</h2><p>Selectează una sau mai multe filmări. Se încarcă pe rând; păstrează pagina deschisă până se termină transferul.</p><p class="small">Fișierul audio al piesei e opțional, dar ajută la aliniere și dă un sunet curat.</p></div>
-<div class="upload-control"><div class="cloud">↑</div><strong>Alege filmările</strong><small>MP4, MOV sau WebM · mai multe fișiere odată · max 300 MB</small><label class="btn btn-primary" for="videoFiles">Selectează clipuri</label><input id="videoFiles" type="file" accept="video/*,.mov,.m4v,.mp4,.webm" multiple><div class="files" id="fileList" aria-live="polite"></div></div></div>
+<div class="upload-control"><div class="cloud">↑</div><strong>Alege filmările</strong><small>MP4, MOV sau WebM · mai multe fișiere odată · max 100 MB fiecare</small><label class="btn btn-primary" for="videoFiles">Selectează clipuri</label><input id="videoFiles" type="file" accept="video/*,.mov,.m4v,.mp4,.webm" multiple><div class="files" id="fileList" aria-live="polite"></div></div></div>
 
-<div class="process-panel"><div class="process-col"><h3>Clipuri pentru montaj</h3><p class="small">Toate clipurile primite de server, inclusiv de pe alte telefoane. Cele încărcate de tine sunt bifate.</p><div id="serverClips" class="clip-pick"><p class="small">Se încarcă lista…</p></div><button class="btn btn-glass btn-sm" type="button" id="refreshClips">↻ Reîmprospătează lista</button></div>
+<div class="qr-card" id="qrCard" hidden><img id="qrImg" alt="Cod QR pentru pagina de încărcare" width="180" height="180"><div><div class="kicker">De pe telefon</div><h3>Scanează și încarcă</h3><p class="small">Deschide camera telefonului și scanează codul. Clipurile apar aici în câteva secunde.</p><p class="qr-url" id="qrUrl"></p></div></div>
+<div class="process-panel"><div class="process-col"><h3>Clipuri pentru montaj</h3><p class="small">Toate clipurile primite de server, inclusiv de pe alte telefoane. Cele încărcate de tine sunt bifate.</p><div id="serverClips" class="clip-pick"><p class="small">Se încarcă lista…</p></div><div class="row-btns"><button class="btn btn-glass btn-sm" type="button" id="checkAll">Bifează toate</button><button class="btn btn-glass btn-sm" type="button" id="refreshClips">↻ Reîmprospătează</button></div></div>
 <div class="process-col"><h3>Piesa (opțional)</h3><select id="songSelect" aria-label="Piesa oficială"><option value="">Fără piesă: aliniez clipurile între ele</option></select><label class="btn btn-glass btn-sm" for="songFile">Încarcă fișierul piesei</label><input id="songFile" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg" hidden><div id="songStatus" class="small" aria-live="polite"></div>
 <button class="btn btn-primary btn-wide" type="button" id="processBtn" disabled>Fă montajul</button><div id="jobBox" class="job" hidden aria-live="polite"><div class="job-top"><span id="jobStage">În așteptare</span><span id="jobPct">0%</span></div><div class="bar"><i id="jobBar"></i></div><div id="jobError" class="job-error" hidden></div></div></div></div></section>
 </main><footer class="wrap foot"><span class="foot-brand">crowdcut</span><span>Un montaj din clipurile filmate de public.</span><span>Hackstage 2026 · Live & Festivals</span></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -152,7 +157,7 @@ function showAppView(id) {
   });
   nav.classList.remove('is-open'); menuBtn.setAttribute('aria-expanded', 'false');
   window.scrollTo({top: 0});
-  if (target === 'upload') { loadClips(); loadSongs(); }
+  if (target === 'upload') { loadClips(); loadSongs(); loadQr(); }
 }
 document.addEventListener('click', e => {
   const link = e.target.closest('a[href^="#"]');
@@ -176,7 +181,7 @@ async function api(url, opts) {
 }
 
 // ---------- upload (POST /upload), one file at a time, per-file progress and errors
-const MAX_MB = 300, mine = new Set(), queue = []; let uploading = false;
+const MAX_MB = 100, mine = new Set(), queue = []; let uploading = false;
 const input = $('videoFiles'), list = $('fileList');
 input.addEventListener('change', () => { for (const f of input.files) addFile(f); input.value = ''; runQueue(); });
 function addFile(file) {
@@ -242,6 +247,20 @@ async function loadClips() {
   updateBtn();
 }
 $('refreshClips').onclick = loadClips;
+$('checkAll').onclick = () => { document.querySelectorAll('#serverClips input').forEach(b => { b.checked = true; }); updateBtn(); };
+// on the laptop screen, new clips from phones show up by themselves
+setInterval(() => { if (!busy && !uploading && document.querySelector('#upload.active-view')) loadClips(); }, 4000);
+
+// QR code: only on the laptop (localhost) and only when tools/tunnel.py is running
+const onLaptop = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+async function loadQr() {
+  if (!onLaptop) return;
+  try {
+    const {url} = await api('/public-url');
+    $('qrCard').hidden = !url;
+    if (url) { $('qrImg').src = '/qr.svg?u=' + encodeURIComponent(url); $('qrUrl').textContent = url.replace('https://', ''); }
+  } catch (_) { $('qrCard').hidden = true; }
+}
 const selected = () => [...document.querySelectorAll('#serverClips input:checked')].map(i => i.value);
 let busy = false;
 function updateBtn() { const n = selected().length; const b = $('processBtn'); b.disabled = busy || !n; b.textContent = busy ? 'Se face montajul…' : n ? `Fă montajul (${n} ${n === 1 ? 'clip' : 'clipuri'})` : 'Fă montajul'; }

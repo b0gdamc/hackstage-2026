@@ -12,6 +12,8 @@ Routes:
     POST /process             start a montage job from uploaded clip names
     GET  /jobs/{job_id}       job status; result (segments, scores) when done
     GET  /jobs/{job_id}/video the rendered MP4 (only when the job is done)
+    GET  /public-url          tunnel address (from tools/tunnel.py) or null
+    GET  /qr.svg              QR code of that address
     GET  /health              liveness check
 See backend/README.md for the request/response shapes.
 """
@@ -29,7 +31,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from pydantic import BaseModel, Field
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,8 +39,10 @@ FRONTEND_DIR = ROOT / "frontend"
 UPLOAD_DIR = Path(os.environ.get("CROWDCUT_UPLOAD_DIR", ROOT / "uploads"))
 SONG_DIR = Path(os.environ.get("CROWDCUT_SONG_DIR", ROOT / "songs"))
 RENDER_DIR = Path(os.environ.get("CROWDCUT_RENDER_DIR", ROOT / "renders"))
+TUNNEL_URL_FILE = Path(os.environ.get("CROWDCUT_TUNNEL_FILE", ROOT / "tunnel_url.txt"))
 
-MAX_BYTES = int(os.environ.get("CROWDCUT_MAX_MB", "300")) * 1024 * 1024
+# Cloudflare tunnels reject request bodies over 100 MB, so that is the default limit.
+MAX_BYTES = int(os.environ.get("CROWDCUT_MAX_MB", "100")) * 1024 * 1024
 CHUNK = 1024 * 1024
 ALLOWED_EXT = {".mp4", ".mov", ".m4v", ".webm", ".3gp", ".mkv"}
 SONG_EXT = {".wav", ".mp3", ".m4a", ".aac", ".flac", ".ogg"}
@@ -261,6 +265,36 @@ def job_video(job_id: str) -> FileResponse:
     if job["status"] != "done" or not job.get("video") or not Path(job["video"]).is_file():
         raise HTTPException(404, "Montajul nu e gata.")
     return FileResponse(job["video"], media_type="video/mp4", filename=f"crowdcut-{job_id}.mp4")
+
+
+PUBLIC_URL_RE = re.compile(r"^https://[a-z0-9-]+\.trycloudflare\.com$")
+
+
+def _public_url() -> str | None:
+    url = os.environ.get("CROWDCUT_PUBLIC_URL")
+    if not url and TUNNEL_URL_FILE.is_file():
+        url = TUNNEL_URL_FILE.read_text(encoding="utf-8").strip()
+    if url and (PUBLIC_URL_RE.match(url) or os.environ.get("CROWDCUT_PUBLIC_URL") == url):
+        return url
+    return None
+
+
+@app.get("/public-url")
+def public_url() -> JSONResponse:
+    return JSONResponse({"url": _public_url()}, headers={"Cache-Control": "no-store"})
+
+
+@app.get("/qr.svg")
+def qr_svg() -> Response:
+    url = _public_url()
+    if not url:
+        raise HTTPException(404, "Tunelul nu e pornit.")
+    import io
+
+    import segno
+    buf = io.BytesIO()
+    segno.make(url, error="m").save(buf, kind="svg", scale=8, border=2, dark="#211b36", xmldecl=False)
+    return Response(buf.getvalue(), media_type="image/svg+xml", headers={"Cache-Control": "no-store"})
 
 
 @app.get("/")

@@ -40,7 +40,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 ```
 
 Open http://localhost:8000. Data folders (repo root, gitignored): `uploads/`, `songs/`, `renders/<job_id>/`.
-Env: `CROWDCUT_UPLOAD_DIR`, `CROWDCUT_SONG_DIR`, `CROWDCUT_RENDER_DIR`, `CROWDCUT_MAX_MB` (default 300).
+Env: `CROWDCUT_UPLOAD_DIR`, `CROWDCUT_SONG_DIR`, `CROWDCUT_RENDER_DIR`, `CROWDCUT_MAX_MB` (default 100: Cloudflare tunnels reject bodies over 100 MB), `CROWDCUT_PUBLIC_URL` (override the QR address).
 Jobs run one at a time in a background thread. Job state is in memory: a restart forgets jobs (files stay on disk).
 
 ### Endpoints
@@ -55,6 +55,8 @@ Jobs run one at a time in a background thread. Job state is in memory: a restart
 | POST | `/process` | JSON `{clips: [file, ...], song: file or null}`, names from `/uploads` and `/songs`, max 12 clips | `202 {job_id, status: "queued"}`; `400` bad name or empty list, `404` unknown file |
 | GET | `/jobs/{job_id}` | | job object (below); `404` unknown |
 | GET | `/jobs/{job_id}/video` | | `video/mp4` when done, else `404` |
+| GET | `/public-url` | | `{url}`: tunnel address from `tunnel_url.txt`, or `null` |
+| GET | `/qr.svg` | | QR code (SVG) of that address; `404` when no tunnel |
 | GET | `/health` | | `{ok: true}` |
 
 Clip and song names must match a file the server stored exactly; paths are never accepted.
@@ -79,6 +81,24 @@ Job object:
 
 `t0`/`t1` are timeline seconds (song time when a song is given); `src_t0`/`src_t1` are seconds inside the clip.
 `score`, `sharpness_n`, `stability_n` are 0..1, normalized over the whole job.
+
+### Demo with phones (tunnel + QR)
+
+Two terminals, both in `backend/`:
+
+```
+uvicorn main:app --host 127.0.0.1 --port 8000
+python -m tools.tunnel
+```
+
+`tools/tunnel.py` starts a Cloudflare quick tunnel (no account), prints the public `https://<random>.trycloudflare.com`
+address and writes it to `tunnel_url.txt`. On the laptop, open http://localhost:8000 and go to "Încarcă clipuri":
+the QR card shows that address (it is shown only on localhost). Phones scan it, upload, and their clips appear in
+the list within 4 s; press "Bifează toate", pick the song, "Fă montajul".
+
+- The address changes on every tunnel start. Anyone who has it can upload: stop the tunnel (Ctrl+C) after the demo.
+- Max 100 MB per clip through the tunnel: film 15-30 s in 1080p, not 4K.
+- Tested 12 Dec: upload, process and video download through the tunnel; 5 MB upload in about 5 s.
 
 ### Manual end-to-end check (no phone needed)
 
