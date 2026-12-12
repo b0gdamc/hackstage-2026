@@ -332,12 +332,13 @@ em{font-style:normal;color:var(--green)}
 .a-moments{display:inline-flex;width:auto;margin-bottom:18px}
 .btn-ghost:disabled{opacity:.35;cursor:not-allowed}
 /* peretele de clipuri al fanilor, verde „termic” ca pe prima pagină: CrowdCut și pagina de upload */
-.cc-hero,.up-hero{position:relative;overflow:hidden;isolation:isolate}
-.cc-hero>.wall,.up-hero>.wall{position:absolute;inset:-8% -6%;width:112%;height:116%;z-index:-3;transform:rotate(-4deg);filter:grayscale(1) contrast(1.35) brightness(1.15);pointer-events:none}
-.cc-hero::after,.up-hero::after{content:"";position:absolute;inset:0;z-index:-2;background:#1fe83f;mix-blend-mode:multiply;pointer-events:none}
-.cc-hero::before,.up-hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+.cc-hero,.up-hero,.org-head{position:relative;overflow:hidden;isolation:isolate}
+.cc-hero>.wall,.up-hero>.wall,.org-head>.wall{position:absolute;inset:-8% -6%;width:112%;height:116%;z-index:-3;transform:rotate(-4deg);filter:grayscale(1) contrast(1.35) brightness(1.15);pointer-events:none}
+.cc-hero::after,.up-hero::after,.org-head::after{content:"";position:absolute;inset:0;z-index:-2;background:#1fe83f;mix-blend-mode:multiply;pointer-events:none}
+.cc-hero::before,.up-hero::before,.org-head::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:linear-gradient(90deg,rgba(7,10,7,.9) 0%,rgba(7,10,7,.7) 35%,rgba(7,10,7,.25) 70%,rgba(7,10,7,.05) 100%),
              linear-gradient(180deg,rgba(7,10,7,.45) 0%,transparent 22%,transparent 65%,var(--bg) 100%)}
-@media (max-width:760px){.cc-hero::before,.up-hero::before{background:linear-gradient(180deg,rgba(7,10,7,.6),rgba(7,10,7,.82) 60%,var(--bg))}}
+@media (max-width:760px){.cc-hero::before,.up-hero::before,.org-head::before{background:linear-gradient(180deg,rgba(7,10,7,.6),rgba(7,10,7,.82) 60%,var(--bg))}}
 /* prima pagină: același perete de clipuri, în look-ul termic verde al festivalului */
 .hero>.wall{position:absolute;inset:-10% -8%;width:116%;height:120%;transform:rotate(-4deg);filter:grayscale(1) contrast(1.35) brightness(1.15);pointer-events:none}
+.org-head{padding-bottom:44px}

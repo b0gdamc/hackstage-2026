@@ -142,3 +142,4 @@ route();
 mountWall($('.hero'));
 mountWall($('.cc-hero'));
 mountWall($('.up-hero'));
+mountWall($('.org-head'));
