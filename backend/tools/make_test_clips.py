@@ -35,6 +35,12 @@ FONT = "C\\:/Windows/Fonts/arial.ttf"
 SCENARIOS = {
     "overlap": [(1, 1.5, 20), (2, 6.37, 20), (3, 11.81, 20), (4, 4.52, 20)],
     "spread": [(1, 2.0, 6), (2, 12.4, 6), (3, 22.73, 6), (4, 33.1, 6)],
+    "quality": [(1, 2.0, 16), (2, 2.5, 16), (3, 3.0, 16)],
+}
+# extra video filters per cam for the "quality" scenario: cam2 blurred, cam3 shaky
+QUALITY_VF = {
+    2: "boxblur=8:2",
+    3: "crop=iw-80:ih-80:40+38*sin(t*9):40+38*cos(t*7),scale=640:360",
 }
 SCENARIOS["edge"] = SCENARIOS["overlap"] + [(5, None, 8), (6, None, 8), (7, None, 8), (8, 9.0, 2)]
 EDGE_KIND = {5: "other_song", 6: "silent", 7: "no_audio"}
@@ -98,7 +104,7 @@ def write_wav(path: str, x: np.ndarray) -> None:
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
-def make_video(wav: str | None, out: str, cam: int, start: float | None, dur: float) -> None:
+def make_video(wav: str | None, out: str, cam: int, start: float | None, dur: float, vf: str = "") -> None:
     label = f"song %{{pts\\:hms\\:{start}}}" if start is not None else EDGE_KIND.get(cam, "")
     text = (
         f"drawtext=fontfile='{FONT}':text='CAM {cam}':x=20:y=20:fontsize=48:fontcolor=white:box=1:boxcolor=black@0.6,"
@@ -108,7 +114,7 @@ def make_video(wav: str | None, out: str, cam: int, start: float | None, dur: fl
            "-f", "lavfi", "-i", f"testsrc2=size=640x360:rate=30:duration={dur}"]
     if wav:
         cmd += ["-i", wav]
-    cmd += ["-vf", f"hue=h={cam * 80},{text}",
+    cmd += ["-vf", f"hue=h={cam * 80},{text}" + (f",{vf}" if vf else ""),
             "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p"]
     cmd += ["-c:a", "aac", "-b:a", "128k", "-shortest", out] if wav else ["-an", out]
     subprocess.run(cmd, check=True)
@@ -135,7 +141,8 @@ def main(out_dir: str, scenario: str = "overlap") -> dict:
             else:  # no_audio
                 wav = None
             name = f"cam{cam}.mp4"
-            make_video(wav, os.path.join(out_dir, name), cam, start, dur)
+            vf = QUALITY_VF.get(cam, "") if scenario == "quality" else ""
+            make_video(wav, os.path.join(out_dir, name), cam, start, dur, vf)
             truth.append({"file": name, "start_s": start, "kind": kind})
     data = {"scenario": scenario, "song": "song_official.wav", "clips": truth}
     with open(os.path.join(out_dir, "truth.json"), "w") as f:
