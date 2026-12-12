@@ -5,10 +5,14 @@
   unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/geist-latin.woff2) format("woff2");
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* League Gothic (The League of Moveable Type, SIL OFL 1.1, fonts/LeagueGothic-OFL.txt): cel mai apropiat font liber de titlurile site-ului
+   (ABC Gravity de la Dinamo, comercial, nu se copiază). Îngustat la wdth 90 și îngroșat cu un contur, ca să-i potrivească lățimea și grosimea. */
+@font-face{font-family:"League Gothic";font-style:normal;font-weight:400;font-stretch:75% 100%;font-display:swap;src:url(fonts/lg-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"League Gothic";font-style:normal;font-weight:400;font-stretch:75% 100%;font-display:swap;src:url(fonts/lg-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --bg:#070a07; --bg2:#0d120d; --line:rgba(255,255,255,.09); --text:#f2f4f0; --muted:rgba(242,244,240,.62);
   --green:#1fe83f; --green-d:#13b32c; --pink:#ff3d8b; --r:22px;
-  --display:Impact,"HelveticaNeue-CondensedBlack","AvenirNext-CondensedHeavy","sans-serif-condensed","Arial Narrow",sans-serif;
+  --display:"League Gothic",Impact,"HelveticaNeue-CondensedBlack","AvenirNext-CondensedHeavy","sans-serif-condensed","Arial Narrow",sans-serif;
   --cond:"Bahnschrift Condensed","Bahnschrift","HelveticaNeue-CondensedBold","sans-serif-condensed","Arial Narrow",sans-serif;
   --sans:"Geist","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
 }
@@ -334,3 +338,6 @@ em{font-style:normal;color:var(--green)}
   background:linear-gradient(90deg,rgba(7,10,7,.96) 0%,rgba(7,10,7,.86) 38%,rgba(7,10,7,.5) 70%,rgba(7,10,7,.3) 100%),
              linear-gradient(180deg,rgba(7,10,7,.55) 0%,transparent 22%,transparent 70%,var(--bg) 100%)}
 @media (max-width:760px){.cc-hero::before{background:linear-gradient(180deg,rgba(7,10,7,.75),rgba(7,10,7,.88) 60%,var(--bg))}}
+/* titluri: League Gothic la lățimea și grosimea fontului site-ului (font-variation-settings nu e resetat de shorthand-ul font:) */
+body{font-variation-settings:"wdth" 90}
+h1,h2,h3,.logo-t,.mobile-menu a,.countdown b,.lineup,.mq-track,.price,.cc-stats div b,.step b,.drop b,.plus,.done h3,.live-count b,.kpis div b,.day b,.a-nums b{-webkit-text-stroke:.02em currentColor;paint-order:stroke fill}
